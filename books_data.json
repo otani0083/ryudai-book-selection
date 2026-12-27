@@ -1,414 +1,6 @@
 {
-  "lastUpdated": "2026-12-20T03:10:17.424Z",
+  "lastUpdated": "2026-12-27T03:30:40.537Z",
   "books": [
-    {
-      "isbn": "9784871277211",
-      "title": "御後絵の色を追って : 七十八年の沈黙の果て、海を越えて戻った琉球王の肖像",
-      "author": "高安, 藤, 1943-",
-      "publisher": [
-        "高安藤",
-        "沖縄タイムス社"
-      ],
-      "pubDate": 2026.9,
-      "category": "okinawa-ja",
-      "ndc": [
-        "肖像画--沖縄県--歴史--1609-1879",
-        {
-          "#text": "KC126",
-          "@_xsi:type": "dcndl:NDLC"
-        },
-        {
-          "#text": 721.025,
-          "@_xsi:type": "dcndl:NDC10"
-        }
-      ],
-      "description": "<p>高安藤,2026,978-4-87127-721-1<p><ul><li>タイトル：御後絵の色を追って : 七十八年の沈黙の果て、海を越えて戻った琉球王の肖像</li><li>タイトル（読み）：オゴエ ノ イロ オ オッテ : ナナジュウハチネン ノ チンモク ノ ハテ 、 ウミ オ コエテ モドッタ リュウキュウオウ ノ ショウゾウ</li><li>責任表示：高安藤 著</li><li>NDC(10)：721.025</li></ul>",
-      "toc": "",
-      "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034975250",
-      "status": "所蔵あり",
-      "libkey": {
-        "本館": "館内のみ"
-      },
-      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD21826591"
-    },
-    {
-      "isbn": "9784871273299",
-      "title": "おばぁタイムス",
-      "author": "大城, さとし, 1981-",
-      "publisher": "沖縄タイムス社",
-      "pubDate": 2026.1,
-      "category": "okinawa-ja",
-      "ndc": [
-        {
-          "#text": "Y84",
-          "@_xsi:type": "dcndl:NDLC"
-        },
-        {
-          "#text": 726.1,
-          "@_xsi:type": "dcndl:NDC10"
-        }
-      ],
-      "description": "<p>8,沖縄タイムス社,2026,978-4-87127-329-9<p><ul><li>タイトル：おばぁタイムス</li><li>タイトル（読み）：オバァ タイムス</li><li>責任表示：大城さとし 著</li><li>NDC(10)：726.1</li></ul>",
-      "toc": "",
-      "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034996313",
-      "status": "未所蔵",
-      "libkey": {},
-      "reserveurl": ""
-    },
-    {
-      "isbn": "9784871273282",
-      "title": "さきがけ！歴男塾⑤ : 何度でもよみがえる王国の巻",
-      "author": "賀数仁然",
-      "publisher": [
-        "沖縄タイムス社",
-        "沖縄タイムス社"
-      ],
-      "pubDate": "2026-11-30",
-      "category": "okinawa-ja",
-      "ndc": "琉球",
-      "description": "<p>沖縄タイムス社,2026-11-30,9784871273282<p><ul><li>タイトル：さきがけ！歴男塾⑤ : 何度でもよみがえる王国の巻</li><li>タイトル（読み）：サキガケレキオジュク ゴ : ナンドデモヨミガエルオウコクノマキ</li><li>責任表示：賀数仁然 著・文・その他</li></ul>",
-      "toc": "",
-      "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784871273282",
-      "status": "未所蔵",
-      "libkey": {},
-      "reserveurl": ""
-    },
-    {
-      "isbn": "9784871273275",
-      "title": "新沖縄文学",
-      "author": "沖縄タイムス社",
-      "publisher": "沖縄タイムス社",
-      "pubDate": 2026,
-      "category": "okinawa-ja",
-      "ndc": [
-        {
-          "#text": 918.6,
-          "@_xsi:type": "dcndl:NDC"
-        },
-        {
-          "#text": 904,
-          "@_xsi:type": "dcndl:NDC8"
-        }
-      ],
-      "description": "<p>97号,沖縄タイムス社,2026,9784871273275<p><ul><li>タイトル：新沖縄文学</li><li>タイトル（読み）：シン オキナワ ブンガク</li><li>責任表示：沖縄タイムス社 編</li></ul>",
-      "toc": "",
-      "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000001-I25115118820",
-      "status": "未所蔵",
-      "libkey": {},
-      "reserveurl": ""
-    },
-    {
-      "isbn": "9784871277204",
-      "title": "文学は勇気と希望の灯 : 沖縄タイムス「沖縄文芸批評-小説の現在」 : 2016-2025年",
-      "author": "玉代勢, 章, 1947-",
-      "publisher": [
-        "玉代㔟章",
-        "沖縄タイムス社"
-      ],
-      "pubDate": 2026.6,
-      "category": "okinawa-ja",
-      "ndc": [
-        "琉球文学",
-        {
-          "#text": "KG855",
-          "@_xsi:type": "dcndl:NDLC"
-        },
-        {
-          "#text": 910.29,
-          "@_xsi:type": "dcndl:NDC10"
-        }
-      ],
-      "description": "<p>玉代㔟章,2026,978-4-87127-720-4<p><ul><li>タイトル：文学は勇気と希望の灯 : 沖縄タイムス「沖縄文芸批評-小説の現在」 : 2016-2025年</li><li>タイトル（読み）：ブンガク ワ ユウキ ト キボウ ノ トモシビ : オキナワ タイムス 「 オキナワ ブンゲイ ヒヒョウ - ショウセツ ノ ゲンザイ 」 : 2016 - 2025ネン</li><li>責任表示：玉代㔟章</li><li>NDC(10)：910.29</li></ul>",
-      "toc": "",
-      "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034797501",
-      "status": "所蔵あり",
-      "libkey": {
-        "本館": "貸出可"
-      },
-      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD19577235"
-    },
-    {
-      "isbn": "9784871276924",
-      "title": "やんばるの健康問題 : ピンチをチャンスに変えようよ! : 看護学科の若手教員が考えるやんばるの強み",
-      "author": [
-        "清水, かおり, 1968-",
-        "名桜大学"
-      ],
-      "publisher": [
-        "名桜大学",
-        "沖縄タイムス社"
-      ],
-      "pubDate": 2026.6,
-      "category": "okinawa-ja",
-      "ndc": [
-        "地域看護--沖縄県",
-        {
-          "#text": "SC841",
-          "@_xsi:type": "dcndl:NDLC"
-        },
-        {
-          "#text": 492.99,
-          "@_xsi:type": "dcndl:NDC10"
-        }
-      ],
-      "description": "<p>名桜大学,2026,978-4-87127-692-4<p><ul><li>タイトル：やんばるの健康問題 : ピンチをチャンスに変えようよ! : 看護学科の若手教員が考えるやんばるの強み</li><li>タイトル（読み）：ヤンバル ノ ケンコウ モンダイ : ピンチ オ チャンス ニ カエヨウヨ ! : カンゴ ガッカ ノ ワカテ キョウイン ガ カンガエル ヤンバル ノ ツヨミ</li><li>責任表示：清水かおり 編</li><li>シリーズ名：名桜大学やんばるブックレット ; 10</li><li>シリーズ名（読み）：メイオウ ダイガク ヤンバル ブックレット ; 10</li><li>NDC(10)：492.99</li></ul>",
-      "toc": "",
-      "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034842429",
-      "status": "所蔵あり",
-      "libkey": {
-        "本館": "館内のみ"
-      },
-      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD2003760X"
-    },
-    {
-      "isbn": "9784867640357",
-      "title": "おとうさん、もうかえってこないの?",
-      "author": [
-        "川満, 由美, 1968-",
-        "ふくはら, さなえ"
-      ],
-      "publisher": [
-        "琉球新報社",
-        "琉球プロジェクト"
-      ],
-      "pubDate": 2026.9,
-      "category": "okinawa-ja",
-      "ndc": [
-        "強盗",
-        {
-          "#text": "AZ-751",
-          "@_xsi:type": "dcndl:NDLC"
-        },
-        {
-          "#text": 368.65,
-          "@_xsi:type": "dcndl:NDC10"
-        }
-      ],
-      "description": "<p>琉球新報社,2026,978-4-86764-035-7<p><ul><li>タイトル：おとうさん、もうかえってこないの?</li><li>タイトル（読み）：オトウサン 、 モウ カエッテコナイノ ?</li><li>責任表示：かわみつゆみ ぶん,ふくはらさなえ え</li><li>NDC(10)：368.65</li></ul>",
-      "toc": "",
-      "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034978673",
-      "status": "未所蔵",
-      "libkey": {},
-      "reserveurl": ""
-    },
-    {
-      "isbn": "9784867640333",
-      "title": "きょうの沖縄戦1945",
-      "author": "Unknown",
-      "publisher": [
-        "琉球新報社",
-        "琉球プロジェクト"
-      ],
-      "pubDate": 2026.6,
-      "category": "okinawa-ja",
-      "ndc": [
-        "太平洋戦争 (1941-1945)--会戦--沖縄県",
-        {
-          "#text": "GB544",
-          "@_xsi:type": "dcndl:NDLC"
-        },
-        {
-          "#text": 210.75,
-          "@_xsi:type": "dcndl:NDC10"
-        }
-      ],
-      "description": "<p>琉球新報社,2026,978-4-86764-033-3<p><ul><li>タイトル：きょうの沖縄戦1945</li><li>タイトル（読み）：キョウ ノ オキナワセン センキュウヒャクヨンジュウゴ</li><li>NDC(10)：210.75</li></ul>",
-      "toc": "",
-      "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034761215",
-      "status": "所蔵あり",
-      "libkey": {
-        "本館": "館内のみ"
-      },
-      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD20738400"
-    },
-    {
-      "isbn": "9784867640340",
-      "title": "統計データからみた沖縄経済 : 沖縄県版経済指標の見方",
-      "author": "金城, 毅, 1956-",
-      "publisher": [
-        "琉球新報社",
-        "琉球プロジェクト"
-      ],
-      "pubDate": 2026.6,
-      "category": "okinawa-ja",
-      "ndc": [
-        "沖縄県--経済",
-        {
-          "#text": "DC134",
-          "@_xsi:type": "dcndl:NDLC"
-        },
-        {
-          "#text": 332.199,
-          "@_xsi:type": "dcndl:NDC10"
-        }
-      ],
-      "description": "<p>琉球新報社,2026,978-4-86764-034-0<p><ul><li>タイトル：統計データからみた沖縄経済 : 沖縄県版経済指標の見方</li><li>タイトル（読み）：トウケイ データ カラ ミタ オキナワ ケイザイ : オキナワケンバン ケイザイ シヒョウ ノ ミカタ</li><li>責任表示：金城毅 著</li><li>NDC(10)：332.199</li></ul>",
-      "toc": "",
-      "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034866271",
-      "status": "所蔵あり",
-      "libkey": {
-        "本館": "貸出可"
-      },
-      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD20720573"
-    },
-    {
-      "isbn": "9784902412437",
-      "title": "子や孫に伝えたい黄金言葉 : Okinawan proverbs",
-      "author": "座間味, 宗治, 1937-",
-      "publisher": "沖縄文化社",
-      "pubDate": 2026.8,
-      "category": "okinawa-ja",
-      "ndc": [
-        "琉球語",
-        {
-          "#text": "KF131",
-          "@_xsi:type": "dcndl:NDLC"
-        },
-        {
-          "#text": 818.99,
-          "@_xsi:type": "dcndl:NDC10"
-        }
-      ],
-      "description": "<p>沖縄文化社,2026,978-4-902412-43-7<p><ul><li>タイトル：子や孫に伝えたい黄金言葉 : Okinawan proverbs</li><li>タイトル（読み）：コ ヤ マゴ ニ ツタエタイ クガニ クトゥバ : Okinawan proverbs</li><li>責任表示：座間味宗治</li><li>NDC(10)：818.99</li></ul>",
-      "toc": "",
-      "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034917276",
-      "status": "未所蔵",
-      "libkey": {},
-      "reserveurl": ""
-    },
-    {
-      "isbn": "9784898052648",
-      "title": "蔡文溥と『四本堂詩文集』",
-      "author": "前堂, 颯世, 1996-",
-      "publisher": "榕樹書林",
-      "pubDate": 2026.3,
-      "category": "okinawa-ja",
-      "ndc": [
-        "四本堂文集",
-        {
-          "#text": "KG855",
-          "@_xsi:type": "dcndl:NDLC"
-        },
-        {
-          "#text": 919.5,
-          "@_xsi:type": "dcndl:NDC10"
-        }
-      ],
-      "description": "<p>榕樹書林,2026,978-4-89805-264-8<p><ul><li>タイトル：蔡文溥と『四本堂詩文集』</li><li>タイトル（読み）：サイ ブンプ ト 『 シホンドウ シブンシュウ 』</li><li>責任表示：前堂颯世 著</li><li>NDC(10)：919.5</li></ul>",
-      "toc": "",
-      "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034719794",
-      "status": "所蔵あり",
-      "libkey": {
-        "本館": "貸出可"
-      },
-      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD19416961"
-    },
-    {
-      "isbn": "9784898052631",
-      "title": "清代初期中国琉球文人交流の研究 : 程順則と陳元輔を中心として",
-      "author": "季, 龍飛, 1988-",
-      "publisher": "榕樹書林",
-      "pubDate": 2026.3,
-      "category": "okinawa-ja",
-      "ndc": [
-        "琉球文学--歴史--1609-1879",
-        {
-          "#text": "KG855",
-          "@_xsi:type": "dcndl:NDLC"
-        },
-        {
-          "#text": 910.29,
-          "@_xsi:type": "dcndl:NDC10"
-        }
-      ],
-      "description": "<p>榕樹書林,2026,978-4-89805-263-1<p><ul><li>タイトル：清代初期中国琉球文人交流の研究 : 程順則と陳元輔を中心として</li><li>タイトル（読み）：シンダイ ショキ チュウゴク リュウキュウ ブンジン コウリュウ ノ ケンキュウ : テイ ジュンソク ト チン ゲンポ オ チュウシン ト シテ</li><li>責任表示：季龍飛 著</li><li>NDC(10)：910.29</li></ul>",
-      "toc": "",
-      "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034686684",
-      "status": "所蔵あり",
-      "libkey": {
-        "本館": "館内のみ"
-      },
-      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD19814997"
-    },
-    {
-      "isbn": "9784898052662",
-      "title": "人頭税史論 : 年貢・織物からみた近世宮古八重山の社会・経済・民衆",
-      "author": "平良, 勝保, 1954-",
-      "publisher": "榕樹書林",
-      "pubDate": 2026.7,
-      "category": "okinawa-ja",
-      "ndc": [
-        "沖縄県--歴史--1609-1879",
-        {
-          "#text": "GC311",
-          "@_xsi:type": "dcndl:NDLC"
-        },
-        {
-          "#text": 219.905,
-          "@_xsi:type": "dcndl:NDC10"
-        }
-      ],
-      "description": "<p>榕樹書林,2026,978-4-89805-266-2<p><ul><li>タイトル：人頭税史論 : 年貢・織物からみた近世宮古八重山の社会・経済・民衆</li><li>タイトル（読み）：ジントウゼイ シロン : ネング ・ オリモノ カラ ミタ キンセイ ミヤコ ヤエヤマ ノ シャカイ ・ ケイザイ ・ ミンシュウ</li><li>責任表示：平良勝保 著</li><li>シリーズ名：沖縄学術研究双書 ; 24</li><li>シリーズ名（読み）：オキナワ ガクジュツ ケンキュウ ソウショ ; 24</li><li>NDC(10)：219.905</li></ul>",
-      "toc": "",
-      "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034928662",
-      "status": "所蔵あり",
-      "libkey": {
-        "本館": "貸出可"
-      },
-      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD21369966"
-    },
-    {
-      "isbn": "9784898052655",
-      "title": "『羽地仕置』を読む : 現代語訳注と考察",
-      "author": "諸見, 友重",
-      "publisher": "榕樹書林",
-      "pubDate": 2026.6,
-      "category": "okinawa-ja",
-      "ndc": [
-        "沖縄県--歴史--1609-1879",
-        {
-          "#text": "GC311",
-          "@_xsi:type": "dcndl:NDLC"
-        },
-        {
-          "#text": 219.905,
-          "@_xsi:type": "dcndl:NDC10"
-        }
-      ],
-      "description": "<p>榕樹書林,2026,978-4-89805-265-5<p><ul><li>タイトル：『羽地仕置』を読む : 現代語訳注と考察</li><li>タイトル（読み）：『 ハネジ シオキ 』 オ ヨム : ゲンダイゴ ヤクチュウ ト コウサツ</li><li>責任表示：諸見友重 著</li><li>シリーズ名：沖縄学術研究双書 ; 23</li><li>シリーズ名（読み）：オキナワ ガクジュツ ケンキュウ ソウショ ; 23</li><li>NDC(10)：219.905</li></ul>",
-      "toc": "",
-      "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034823629",
-      "status": "未所蔵",
-      "libkey": {},
-      "reserveurl": ""
-    },
-    {
-      "isbn": "9784898052617",
-      "title": "琉球献上馬と倭寇・牧",
-      "author": "長濱, 幸男, 1946-",
-      "publisher": "榕樹書林",
-      "pubDate": 2026.1,
-      "category": "okinawa-ja",
-      "ndc": [
-        "馬--沖縄県--歴史--古琉球・グスク時代",
-        {
-          "#text": "DM434",
-          "@_xsi:type": "dcndl:NDLC"
-        },
-        {
-          "#text": 645.2,
-          "@_xsi:type": "dcndl:NDC10"
-        }
-      ],
-      "description": "<p>榕樹書林,2026,978-4-89805-261-7<p><ul><li>タイトル：琉球献上馬と倭寇・牧</li><li>タイトル（読み）：リュウキュウ ケンジョウバ ト ワコウ ・ マキ</li><li>責任表示：長濱幸男 著</li><li>シリーズ名：沖縄学術研究双書 ; 22</li><li>シリーズ名（読み）：オキナワ ガクジュツ ケンキュウ ソウショ ; 22</li><li>NDC(10)：645.2</li></ul>",
-      "toc": "",
-      "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034557821",
-      "status": "所蔵あり",
-      "libkey": {
-        "本館": "貸出可"
-      },
-      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD1501317X"
-    },
     {
       "isbn": "9781101196298",
       "title": "Okinawa",
@@ -2348,6 +1940,414 @@
       "reserveurl": ""
     },
     {
+      "isbn": "9784871277211",
+      "title": "御後絵の色を追って : 七十八年の沈黙の果て、海を越えて戻った琉球王の肖像",
+      "author": "高安, 藤, 1943-",
+      "publisher": [
+        "高安藤",
+        "沖縄タイムス社"
+      ],
+      "pubDate": 2026.9,
+      "category": "okinawa-ja",
+      "ndc": [
+        "肖像画--沖縄県--歴史--1609-1879",
+        {
+          "#text": "KC126",
+          "@_xsi:type": "dcndl:NDLC"
+        },
+        {
+          "#text": 721.025,
+          "@_xsi:type": "dcndl:NDC10"
+        }
+      ],
+      "description": "<p>高安藤,2026,978-4-87127-721-1<p><ul><li>タイトル：御後絵の色を追って : 七十八年の沈黙の果て、海を越えて戻った琉球王の肖像</li><li>タイトル（読み）：オゴエ ノ イロ オ オッテ : ナナジュウハチネン ノ チンモク ノ ハテ 、 ウミ オ コエテ モドッタ リュウキュウオウ ノ ショウゾウ</li><li>責任表示：高安藤 著</li><li>NDC(10)：721.025</li></ul>",
+      "toc": "Unknown",
+      "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034975250",
+      "status": "所蔵あり",
+      "libkey": {
+        "本館": "館内のみ"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD21826591"
+    },
+    {
+      "isbn": "9784871273299",
+      "title": "おばぁタイムス",
+      "author": "大城, さとし, 1981-",
+      "publisher": "沖縄タイムス社",
+      "pubDate": 2026.1,
+      "category": "okinawa-ja",
+      "ndc": [
+        {
+          "#text": "Y84",
+          "@_xsi:type": "dcndl:NDLC"
+        },
+        {
+          "#text": 726.1,
+          "@_xsi:type": "dcndl:NDC10"
+        }
+      ],
+      "description": "<p>8,沖縄タイムス社,2026,978-4-87127-329-9<p><ul><li>タイトル：おばぁタイムス</li><li>タイトル（読み）：オバァ タイムス</li><li>責任表示：大城さとし 著</li><li>NDC(10)：726.1</li></ul>",
+      "toc": "Unknown",
+      "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034996313",
+      "status": "未所蔵",
+      "libkey": {},
+      "reserveurl": ""
+    },
+    {
+      "isbn": "9784871273282",
+      "title": "さきがけ！歴男塾⑤ : 何度でもよみがえる王国の巻",
+      "author": "賀数仁然",
+      "publisher": [
+        "沖縄タイムス社",
+        "沖縄タイムス社"
+      ],
+      "pubDate": "2026-11-30",
+      "category": "okinawa-ja",
+      "ndc": "琉球",
+      "description": "<p>沖縄タイムス社,2026-11-30,9784871273282<p><ul><li>タイトル：さきがけ！歴男塾⑤ : 何度でもよみがえる王国の巻</li><li>タイトル（読み）：サキガケレキオジュク ゴ : ナンドデモヨミガエルオウコクノマキ</li><li>責任表示：賀数仁然 著・文・その他</li></ul>",
+      "toc": "Unknown",
+      "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784871273282",
+      "status": "未所蔵",
+      "libkey": {},
+      "reserveurl": ""
+    },
+    {
+      "isbn": "9784871273275",
+      "title": "新沖縄文学",
+      "author": "沖縄タイムス社",
+      "publisher": "沖縄タイムス社",
+      "pubDate": 2026,
+      "category": "okinawa-ja",
+      "ndc": [
+        {
+          "#text": 918.6,
+          "@_xsi:type": "dcndl:NDC"
+        },
+        {
+          "#text": 904,
+          "@_xsi:type": "dcndl:NDC8"
+        }
+      ],
+      "description": "<p>97号,沖縄タイムス社,2026,9784871273275<p><ul><li>タイトル：新沖縄文学</li><li>タイトル（読み）：シン オキナワ ブンガク</li><li>責任表示：沖縄タイムス社 編</li></ul>",
+      "toc": "Unknown",
+      "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000001-I25115118820",
+      "status": "未所蔵",
+      "libkey": {},
+      "reserveurl": ""
+    },
+    {
+      "isbn": "9784871277204",
+      "title": "文学は勇気と希望の灯 : 沖縄タイムス「沖縄文芸批評-小説の現在」 : 2016-2025年",
+      "author": "玉代勢, 章, 1947-",
+      "publisher": [
+        "玉代㔟章",
+        "沖縄タイムス社"
+      ],
+      "pubDate": 2026.6,
+      "category": "okinawa-ja",
+      "ndc": [
+        "琉球文学",
+        {
+          "#text": "KG855",
+          "@_xsi:type": "dcndl:NDLC"
+        },
+        {
+          "#text": 910.29,
+          "@_xsi:type": "dcndl:NDC10"
+        }
+      ],
+      "description": "<p>玉代㔟章,2026,978-4-87127-720-4<p><ul><li>タイトル：文学は勇気と希望の灯 : 沖縄タイムス「沖縄文芸批評-小説の現在」 : 2016-2025年</li><li>タイトル（読み）：ブンガク ワ ユウキ ト キボウ ノ トモシビ : オキナワ タイムス 「 オキナワ ブンゲイ ヒヒョウ - ショウセツ ノ ゲンザイ 」 : 2016 - 2025ネン</li><li>責任表示：玉代㔟章</li><li>NDC(10)：910.29</li></ul>",
+      "toc": "Unknown",
+      "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034797501",
+      "status": "所蔵あり",
+      "libkey": {
+        "本館": "貸出可"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD19577235"
+    },
+    {
+      "isbn": "9784871276924",
+      "title": "やんばるの健康問題 : ピンチをチャンスに変えようよ! : 看護学科の若手教員が考えるやんばるの強み",
+      "author": [
+        "清水, かおり, 1968-",
+        "名桜大学"
+      ],
+      "publisher": [
+        "名桜大学",
+        "沖縄タイムス社"
+      ],
+      "pubDate": 2026.6,
+      "category": "okinawa-ja",
+      "ndc": [
+        "地域看護--沖縄県",
+        {
+          "#text": "SC841",
+          "@_xsi:type": "dcndl:NDLC"
+        },
+        {
+          "#text": 492.99,
+          "@_xsi:type": "dcndl:NDC10"
+        }
+      ],
+      "description": "<p>名桜大学,2026,978-4-87127-692-4<p><ul><li>タイトル：やんばるの健康問題 : ピンチをチャンスに変えようよ! : 看護学科の若手教員が考えるやんばるの強み</li><li>タイトル（読み）：ヤンバル ノ ケンコウ モンダイ : ピンチ オ チャンス ニ カエヨウヨ ! : カンゴ ガッカ ノ ワカテ キョウイン ガ カンガエル ヤンバル ノ ツヨミ</li><li>責任表示：清水かおり 編</li><li>シリーズ名：名桜大学やんばるブックレット ; 10</li><li>シリーズ名（読み）：メイオウ ダイガク ヤンバル ブックレット ; 10</li><li>NDC(10)：492.99</li></ul>",
+      "toc": "Unknown",
+      "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034842429",
+      "status": "所蔵あり",
+      "libkey": {
+        "本館": "館内のみ"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD2003760X"
+    },
+    {
+      "isbn": "9784867640357",
+      "title": "おとうさん、もうかえってこないの?",
+      "author": [
+        "川満, 由美, 1968-",
+        "ふくはら, さなえ"
+      ],
+      "publisher": [
+        "琉球新報社",
+        "琉球プロジェクト"
+      ],
+      "pubDate": 2026.9,
+      "category": "okinawa-ja",
+      "ndc": [
+        "強盗",
+        {
+          "#text": "AZ-751",
+          "@_xsi:type": "dcndl:NDLC"
+        },
+        {
+          "#text": 368.65,
+          "@_xsi:type": "dcndl:NDC10"
+        }
+      ],
+      "description": "<p>琉球新報社,2026,978-4-86764-035-7<p><ul><li>タイトル：おとうさん、もうかえってこないの?</li><li>タイトル（読み）：オトウサン 、 モウ カエッテコナイノ ?</li><li>責任表示：かわみつゆみ ぶん,ふくはらさなえ え</li><li>NDC(10)：368.65</li></ul>",
+      "toc": "Unknown",
+      "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034978673",
+      "status": "未所蔵",
+      "libkey": {},
+      "reserveurl": ""
+    },
+    {
+      "isbn": "9784867640333",
+      "title": "きょうの沖縄戦1945",
+      "author": "Unknown",
+      "publisher": [
+        "琉球新報社",
+        "琉球プロジェクト"
+      ],
+      "pubDate": 2026.6,
+      "category": "okinawa-ja",
+      "ndc": [
+        "太平洋戦争 (1941-1945)--会戦--沖縄県",
+        {
+          "#text": "GB544",
+          "@_xsi:type": "dcndl:NDLC"
+        },
+        {
+          "#text": 210.75,
+          "@_xsi:type": "dcndl:NDC10"
+        }
+      ],
+      "description": "<p>琉球新報社,2026,978-4-86764-033-3<p><ul><li>タイトル：きょうの沖縄戦1945</li><li>タイトル（読み）：キョウ ノ オキナワセン センキュウヒャクヨンジュウゴ</li><li>NDC(10)：210.75</li></ul>",
+      "toc": "Unknown",
+      "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034761215",
+      "status": "所蔵あり",
+      "libkey": {
+        "本館": "館内のみ"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD20738400"
+    },
+    {
+      "isbn": "9784867640340",
+      "title": "統計データからみた沖縄経済 : 沖縄県版経済指標の見方",
+      "author": "金城, 毅, 1956-",
+      "publisher": [
+        "琉球新報社",
+        "琉球プロジェクト"
+      ],
+      "pubDate": 2026.6,
+      "category": "okinawa-ja",
+      "ndc": [
+        "沖縄県--経済",
+        {
+          "#text": "DC134",
+          "@_xsi:type": "dcndl:NDLC"
+        },
+        {
+          "#text": 332.199,
+          "@_xsi:type": "dcndl:NDC10"
+        }
+      ],
+      "description": "<p>琉球新報社,2026,978-4-86764-034-0<p><ul><li>タイトル：統計データからみた沖縄経済 : 沖縄県版経済指標の見方</li><li>タイトル（読み）：トウケイ データ カラ ミタ オキナワ ケイザイ : オキナワケンバン ケイザイ シヒョウ ノ ミカタ</li><li>責任表示：金城毅 著</li><li>NDC(10)：332.199</li></ul>",
+      "toc": "Unknown",
+      "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034866271",
+      "status": "所蔵あり",
+      "libkey": {
+        "本館": "館内のみ"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD20720573"
+    },
+    {
+      "isbn": "9784902412437",
+      "title": "子や孫に伝えたい黄金言葉 : Okinawan proverbs",
+      "author": "座間味, 宗治, 1937-",
+      "publisher": "沖縄文化社",
+      "pubDate": 2026.8,
+      "category": "okinawa-ja",
+      "ndc": [
+        "琉球語",
+        {
+          "#text": "KF131",
+          "@_xsi:type": "dcndl:NDLC"
+        },
+        {
+          "#text": 818.99,
+          "@_xsi:type": "dcndl:NDC10"
+        }
+      ],
+      "description": "<p>沖縄文化社,2026,978-4-902412-43-7<p><ul><li>タイトル：子や孫に伝えたい黄金言葉 : Okinawan proverbs</li><li>タイトル（読み）：コ ヤ マゴ ニ ツタエタイ クガニ クトゥバ : Okinawan proverbs</li><li>責任表示：座間味宗治</li><li>NDC(10)：818.99</li></ul>",
+      "toc": "Unknown",
+      "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034917276",
+      "status": "未所蔵",
+      "libkey": {},
+      "reserveurl": ""
+    },
+    {
+      "isbn": "9784898052648",
+      "title": "蔡文溥と『四本堂詩文集』",
+      "author": "前堂, 颯世, 1996-",
+      "publisher": "榕樹書林",
+      "pubDate": 2026.3,
+      "category": "okinawa-ja",
+      "ndc": [
+        "四本堂文集",
+        {
+          "#text": "KG855",
+          "@_xsi:type": "dcndl:NDLC"
+        },
+        {
+          "#text": 919.5,
+          "@_xsi:type": "dcndl:NDC10"
+        }
+      ],
+      "description": "<p>榕樹書林,2026,978-4-89805-264-8<p><ul><li>タイトル：蔡文溥と『四本堂詩文集』</li><li>タイトル（読み）：サイ ブンプ ト 『 シホンドウ シブンシュウ 』</li><li>責任表示：前堂颯世 著</li><li>NDC(10)：919.5</li></ul>",
+      "toc": "Unknown",
+      "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034719794",
+      "status": "所蔵あり",
+      "libkey": {
+        "本館": "貸出可"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD19416961"
+    },
+    {
+      "isbn": "9784898052631",
+      "title": "清代初期中国琉球文人交流の研究 : 程順則と陳元輔を中心として",
+      "author": "季, 龍飛, 1988-",
+      "publisher": "榕樹書林",
+      "pubDate": 2026.3,
+      "category": "okinawa-ja",
+      "ndc": [
+        "琉球文学--歴史--1609-1879",
+        {
+          "#text": "KG855",
+          "@_xsi:type": "dcndl:NDLC"
+        },
+        {
+          "#text": 910.29,
+          "@_xsi:type": "dcndl:NDC10"
+        }
+      ],
+      "description": "<p>榕樹書林,2026,978-4-89805-263-1<p><ul><li>タイトル：清代初期中国琉球文人交流の研究 : 程順則と陳元輔を中心として</li><li>タイトル（読み）：シンダイ ショキ チュウゴク リュウキュウ ブンジン コウリュウ ノ ケンキュウ : テイ ジュンソク ト チン ゲンポ オ チュウシン ト シテ</li><li>責任表示：季龍飛 著</li><li>NDC(10)：910.29</li></ul>",
+      "toc": "Unknown",
+      "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034686684",
+      "status": "所蔵あり",
+      "libkey": {
+        "本館": "館内のみ"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD19814997"
+    },
+    {
+      "isbn": "9784898052662",
+      "title": "人頭税史論 : 年貢・織物からみた近世宮古八重山の社会・経済・民衆",
+      "author": "平良, 勝保, 1954-",
+      "publisher": "榕樹書林",
+      "pubDate": 2026.7,
+      "category": "okinawa-ja",
+      "ndc": [
+        "沖縄県--歴史--1609-1879",
+        {
+          "#text": "GC311",
+          "@_xsi:type": "dcndl:NDLC"
+        },
+        {
+          "#text": 219.905,
+          "@_xsi:type": "dcndl:NDC10"
+        }
+      ],
+      "description": "<p>榕樹書林,2026,978-4-89805-266-2<p><ul><li>タイトル：人頭税史論 : 年貢・織物からみた近世宮古八重山の社会・経済・民衆</li><li>タイトル（読み）：ジントウゼイ シロン : ネング ・ オリモノ カラ ミタ キンセイ ミヤコ ヤエヤマ ノ シャカイ ・ ケイザイ ・ ミンシュウ</li><li>責任表示：平良勝保 著</li><li>シリーズ名：沖縄学術研究双書 ; 24</li><li>シリーズ名（読み）：オキナワ ガクジュツ ケンキュウ ソウショ ; 24</li><li>NDC(10)：219.905</li></ul>",
+      "toc": "Unknown",
+      "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034928662",
+      "status": "所蔵あり",
+      "libkey": {
+        "本館": "貸出可"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD21369966"
+    },
+    {
+      "isbn": "9784898052655",
+      "title": "『羽地仕置』を読む : 現代語訳注と考察",
+      "author": "諸見, 友重",
+      "publisher": "榕樹書林",
+      "pubDate": 2026.6,
+      "category": "okinawa-ja",
+      "ndc": [
+        "沖縄県--歴史--1609-1879",
+        {
+          "#text": "GC311",
+          "@_xsi:type": "dcndl:NDLC"
+        },
+        {
+          "#text": 219.905,
+          "@_xsi:type": "dcndl:NDC10"
+        }
+      ],
+      "description": "<p>榕樹書林,2026,978-4-89805-265-5<p><ul><li>タイトル：『羽地仕置』を読む : 現代語訳注と考察</li><li>タイトル（読み）：『 ハネジ シオキ 』 オ ヨム : ゲンダイゴ ヤクチュウ ト コウサツ</li><li>責任表示：諸見友重 著</li><li>シリーズ名：沖縄学術研究双書 ; 23</li><li>シリーズ名（読み）：オキナワ ガクジュツ ケンキュウ ソウショ ; 23</li><li>NDC(10)：219.905</li></ul>",
+      "toc": "Unknown",
+      "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034823629",
+      "status": "未所蔵",
+      "libkey": {},
+      "reserveurl": ""
+    },
+    {
+      "isbn": "9784898052617",
+      "title": "琉球献上馬と倭寇・牧",
+      "author": "長濱, 幸男, 1946-",
+      "publisher": "榕樹書林",
+      "pubDate": 2026.1,
+      "category": "okinawa-ja",
+      "ndc": [
+        "馬--沖縄県--歴史--古琉球・グスク時代",
+        {
+          "#text": "DM434",
+          "@_xsi:type": "dcndl:NDLC"
+        },
+        {
+          "#text": 645.2,
+          "@_xsi:type": "dcndl:NDC10"
+        }
+      ],
+      "description": "<p>榕樹書林,2026,978-4-89805-261-7<p><ul><li>タイトル：琉球献上馬と倭寇・牧</li><li>タイトル（読み）：リュウキュウ ケンジョウバ ト ワコウ ・ マキ</li><li>責任表示：長濱幸男 著</li><li>シリーズ名：沖縄学術研究双書 ; 22</li><li>シリーズ名（読み）：オキナワ ガクジュツ ケンキュウ ソウショ ; 22</li><li>NDC(10)：645.2</li></ul>",
+      "toc": "Unknown",
+      "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034557821",
+      "status": "所蔵あり",
+      "libkey": {
+        "本館": "貸出可"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD1501317X"
+    },
+    {
       "isbn": "9784815812546",
       "title": "オスマン帝国の法廷とジェンダー",
       "author": "秋葉, 淳, 1970-",
@@ -2366,7 +2366,7 @@
         }
       ],
       "description": "<p>名古屋大学出版会,2026,978-4-8158-1254-6<p><ul><li>タイトル：オスマン帝国の法廷とジェンダー</li><li>タイトル（読み）：オスマン テイコク ノ ホウテイ ト ジェンダー</li><li>責任表示：秋葉淳 著</li><li>NDC(10)：322.27</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034980697",
       "status": "未所蔵",
       "libkey": {},
@@ -2391,7 +2391,7 @@
         }
       ],
       "description": "<p>名古屋大学出版会,2026,978-4-8158-1260-7<p><ul><li>タイトル：オルド自由主義 : その形成と展開</li><li>タイトル（読み）：オルド ジユウ シュギ</li><li>責任表示：小野清美 著</li><li>NDC(10)：309.1</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034954469",
       "status": "未所蔵",
       "libkey": {},
@@ -2416,7 +2416,7 @@
         }
       ],
       "description": "<p>名古屋大学出版会,2026,978-4-8158-1261-4<p><ul><li>タイトル：原子力の政治経済史 : 国際比較から現状理解へ</li><li>タイトル（読み）：ゲンシリョク ノ セイジ ケイザイシ : コクサイ ヒカク カラ ゲンジョウ リカイ エ</li><li>責任表示：中屋宏隆 編</li><li>NDC(10)：539.09</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034996477",
       "status": "未所蔵",
       "libkey": {},
@@ -2444,7 +2444,7 @@
         }
       ],
       "description": "<p>名古屋大学出版会,2026,978-4-8158-1256-0<p><ul><li>タイトル：佐多愛彦と「国家医学」の時代 : 医育統一・公衆衛生・日独交流</li><li>タイトル（読み）：サタ アイヒコ ト コッカ イガク ノ ジダイ : イイク トウイツ コウシュウ エイセイ ニチドク コウリュウ</li><li>責任表示：吉川卓治, 江頭智宏 著</li><li>NDC(10)：490.7</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034965430",
       "status": "未所蔵",
       "libkey": {},
@@ -2472,7 +2472,7 @@
         }
       ],
       "description": "<p>上,名古屋大学出版会,2026,978-4-8158-1263-8<p><ul><li>タイトル：トーマス・マン=ハインリヒ・マン往復書簡集</li><li>タイトル（読み）：トーマス マン ハインリヒ マン オウフク ショカンシュウ</li><li>責任表示：トーマス・マン, ハインリヒ・マン [著],三浦淳 訳</li><li>NDC(10)：945.7</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I035043040",
       "status": "未所蔵",
       "libkey": {},
@@ -2500,7 +2500,7 @@
         }
       ],
       "description": "<p>下,名古屋大学出版会,2026,978-4-8158-1264-5<p><ul><li>タイトル：トーマス・マン=ハインリヒ・マン往復書簡集</li><li>タイトル（読み）：トーマス マン ハインリヒ マン オウフク ショカンシュウ</li><li>責任表示：トーマス・マン, ハインリヒ・マン [著],三浦淳 訳</li><li>NDC(10)：945.7</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I035043041",
       "status": "未所蔵",
       "libkey": {},
@@ -2525,7 +2525,7 @@
         }
       ],
       "description": "<p>名古屋大学出版会,2026,978-4-8158-1258-4<p><ul><li>タイトル：日系人からラティーノへ : アメリカ移民の環太平洋史</li><li>タイトル（読み）：ニッケイジン カラ ラティーノ エ</li><li>責任表示：徳永悠 著</li><li>NDC(10)：334.45393</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034946224",
       "status": "未所蔵",
       "libkey": {},
@@ -2543,7 +2543,7 @@
       "category": "academic",
       "ndc": "華夷秩序",
       "description": "<p>名古屋大学出版会,2027-01-26,9784815812676<p><ul><li>タイトル：日本経済史講義 : 戦国から令和まで</li><li>タイトル（読み）：ニホンケイザイシコウギ : センゴクカラレイワマデ</li><li>責任表示：小堀聡 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784815812676",
       "status": "未所蔵",
       "libkey": {},
@@ -2561,7 +2561,7 @@
       "category": "academic",
       "ndc": "百年戦争",
       "description": "<p>名古屋大学出版会,2026-12-20,9784815812621<p><ul><li>タイトル：フランス中世史Ⅱ　ヴァロワ朝の再起</li><li>タイトル（読み）：フランスチュウセイシニヴァロワチョウノサイキ</li><li>責任表示：佐藤彰一 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784815812621",
       "status": "未所蔵",
       "libkey": {},
@@ -2579,7 +2579,7 @@
       "category": "academic",
       "ndc": "日本史",
       "description": "<p>名古屋大学出版会,2027-02-01,9784815812652<p><ul><li>タイトル：立憲国家の模索と西南戦争　上 : 岩倉・大久保・木戸・伊藤と明治天皇　1871～1878</li><li>タイトル（読み）：リッケンコッカノモサクトセイナンセンソウジョウ : イワクラオオクボキドイトウトメイジテンノウ</li><li>責任表示：伊藤之雄 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784815812652",
       "status": "未所蔵",
       "libkey": {},
@@ -2597,7 +2597,7 @@
       "category": "academic",
       "ndc": "日本史",
       "description": "<p>名古屋大学出版会,2027-02-01,9784815812669<p><ul><li>タイトル：立憲国家の模索と西南戦争　下 : 岩倉・大久保・木戸・伊藤と明治天皇　1871～1878</li><li>タイトル（読み）：リッケンコッカノモサクトセイナンセンソウゲ : イワクラオオクボキドイトウトメイジテンノウ</li><li>責任表示：伊藤之雄 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784815812669",
       "status": "未所蔵",
       "libkey": {},
@@ -2615,7 +2615,7 @@
       "category": "academic",
       "ndc": "日本教職員組合",
       "description": "<p>名古屋大学出版会,2026-12-01,9784815812690<p><ul><li>タイトル：歴史としての日教組　下 : 混迷と和解</li><li>タイトル（読み）：レキシトシテノニッキョウソゲ : コンメイトワカイ</li><li>責任表示：広田照幸 編集</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784815812690",
       "status": "未所蔵",
       "libkey": {},
@@ -2633,7 +2633,7 @@
       "category": "academic",
       "ndc": "日本教職員組合",
       "description": "<p>名古屋大学出版会,2026-12-01,9784815812683<p><ul><li>タイトル：歴史としての日教組　上 : 結成と模索</li><li>タイトル（読み）：レキシトシテノニッキョウソジョウ : ケッセイトモサク</li><li>責任表示：広田照幸 編集</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784815812683",
       "status": "未所蔵",
       "libkey": {},
@@ -2661,7 +2661,7 @@
         }
       ],
       "description": "<p>名古屋大学出版会,2026,978-4-8158-1259-1<p><ul><li>タイトル：ワクチン接種 : はしかの歴史は何を教えるか</li><li>タイトル（読み）：ワクチン セッシュ : ハシカ ノ レキシ ワ ナニ オ オシエルカ</li><li>責任表示：アダム・ラトナー 著,馬場礼三 訳</li><li>NDC(10)：498.6</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034954468",
       "status": "未所蔵",
       "libkey": {},
@@ -2686,7 +2686,7 @@
         }
       ],
       "description": "<p>慶應義塾大学出版会,2026,978-4-7664-3154-4<p><ul><li>タイトル：アートビジネスの事件簿 : 法廷が暴く〈美〉の素顔</li><li>タイトル（読み）：アート ビジネス ノ ジケンボ : ホウテイ ガ アバク ビ ノ スガオ</li><li>責任表示：島田真琴 著</li><li>NDC(10)：707.9</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034967941",
       "status": "未所蔵",
       "libkey": {},
@@ -2707,7 +2707,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>慶應義塾大学出版会,2026-12-21,9784766430172<p><ul><li>タイトル：インテリジェンス〔原著9版〕下</li><li>タイトル（読み）：インテリジェンスゲンチョキュウハンゲ</li><li>責任表示：マーク・M・ローエンタール 著・文・その他,小林良樹 翻訳</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784766430172",
       "status": "未所蔵",
       "libkey": {},
@@ -2732,7 +2732,7 @@
         }
       ],
       "description": "<p>慶應義塾大学出版会,2026,978-4-7664-3142-1<p><ul><li>タイトル：「エンジョイ・ベースボール」とは何か? : 慶應義塾と野球の社会史</li><li>タイトル（読み）：エンジョイ ベースボール トワ ナニカ</li><li>責任表示：七條義夫 著</li><li>NDC(10)：783.7</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034933936",
       "status": "未所蔵",
       "libkey": {},
@@ -2757,7 +2757,7 @@
         }
       ],
       "description": "<p>慶應義塾大学出版会,2026,978-4-7664-3150-6<p><ul><li>タイトル：教育と罰の日本近代 : 「児童を罰しうる学校」の成立史</li><li>タイトル（読み）：キョウイク ト バツ ノ ニホン キンダイ : ジドウ オ バッシウル ガッコウ ノ セイリツシ</li><li>責任表示：水谷智彦 著</li><li>NDC(10)：376.21</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034978856",
       "status": "未所蔵",
       "libkey": {},
@@ -2778,7 +2778,7 @@
         }
       ],
       "description": "<p>慶應義塾大学出版会,2026,978-4-7664-3164-3<p><ul><li>タイトル：巨嬰夢〈ジャイアント・ベイビーのゆめ〉 : 中国・改革開放の終焉と覇権への野望</li><li>タイトル（読み）：キョエイム ジャイアント ベイビー ノ ユメ : チュウゴク カイカク カイホウ ノ シュウエン ト ハケン エノ ヤボウ</li><li>責任表示：柯隆 著</li><li>NDC(10)：302.22</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I035054903",
       "status": "未所蔵",
       "libkey": {},
@@ -2796,7 +2796,7 @@
       "category": "academic",
       "ndc": "中央銀行バランスシート",
       "description": "<p>慶應義塾大学出版会,2026-12-25,9784766431582<p><ul><li>タイトル：検証・非伝統的金融政策 : 超低金利環境30年の経験</li><li>タイトル（読み）：ケンショウヒデントウテキキンユウセイサク : チョウテイキンリカンキョウサンジュウネンノケイケン</li><li>責任表示：白塚重典 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784766431582",
       "status": "未所蔵",
       "libkey": {},
@@ -2824,7 +2824,7 @@
         }
       ],
       "description": "<p>慶應義塾大学出版会,2026,978-4-7664-3143-8<p><ul><li>タイトル：現実をつくる政治学 : 性・言語・認識をめぐるフェミニズム理論</li><li>タイトル（読み）：ゲンジツ オ ツクル セイジガク : セイ ゲンゴ ニンシキ オ メグル フェミニズム リロン</li><li>責任表示：マリリン・フライ 著,井上太一 訳</li><li>NDC(10)：367.1</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034933937",
       "status": "未所蔵",
       "libkey": {},
@@ -2852,7 +2852,7 @@
         }
       ],
       "description": "<p>慶應義塾大学出版会,2026,978-4-7664-3153-7<p><ul><li>タイトル：効用とは何か : 限界革命から行動経済学まで</li><li>タイトル（読み）：コウヨウ トワ ナニカ : ゲンカイ カクメイ カラ コウドウ ケイザイガク マデ</li><li>責任表示：イヴァン・モスカーティ 著,小野滋 訳</li><li>NDC(10)：331.7</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034967940",
       "status": "未所蔵",
       "libkey": {},
@@ -2870,7 +2870,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>慶應義塾大学出版会,2026-12-25,9784766431629<p><ul><li>タイトル：サッチャー政権と危機の時代の外交 : 英米関係をめぐるイギリスの苦悩</li><li>タイトル（読み）：サッチャーセイケントキキノジダイノガイコウ : エイベイカンケイヲメグルイギリスノクノウ</li><li>責任表示：小南有紀 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784766431629",
       "status": "未所蔵",
       "libkey": {},
@@ -2888,7 +2888,7 @@
       "category": "academic",
       "ndc": "エシカル消費",
       "description": "<p>慶應義塾大学出版会,2026-12-25,9784766431612<p><ul><li>タイトル：持続可能な消費を経済の中心に置く : スイスに学ぶ法・市場・教育</li><li>タイトル（読み）：ジゾクカノウナショウヒヲケイザイノチュウシンニオク : スイスニマナブホウシジョウキョウイク</li><li>責任表示：橋長真紀⼦ 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784766431612",
       "status": "未所蔵",
       "libkey": {},
@@ -2909,7 +2909,7 @@
         }
       ],
       "description": "<p>慶應義塾大学出版会,2026,978-4-7664-3163-6<p><ul><li>タイトル：水産業世界の常識・日本の常識 : 魚が消えていく本当の理由と対策</li><li>タイトル（読み）：スイサンギョウ セカイ ノ ジョウシキ ニホン ノ ジョウシキ : サカナ ガ キエテ イク ホントウ ノ リユウ ト タイサク</li><li>責任表示：片野歩 著</li><li>NDC(10)：662</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I035054902",
       "status": "未所蔵",
       "libkey": {},
@@ -2927,7 +2927,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>慶應義塾大学出版会,2027-02-20,9784766431377<p><ul><li>タイトル：生成AIを活用した学びと研究の深め方</li><li>タイトル（読み）：セイセイエーアイヲカツヨウシタマナビトケンキュウノフカメカタ</li><li>責任表示：シン アンドリュー 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784766431377",
       "status": "未所蔵",
       "libkey": {},
@@ -2955,7 +2955,7 @@
         }
       ],
       "description": "<p>慶應義塾大学出版会,2026,978-4-7664-3152-0<p><ul><li>タイトル：制度と組織の経済学 : 行動ゲーム理論入門</li><li>タイトル（読み）：セイド ト ソシキ ノ ケイザイガク : コウドウ ゲーム リロン ニュモン</li><li>責任表示：トーレ・エリングセン 著,川越敏司 訳</li><li>NDC(10)：331.19</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034978858",
       "status": "未所蔵",
       "libkey": {},
@@ -2980,7 +2980,7 @@
         }
       ],
       "description": "<p>慶應義塾大学出版会,2026,978-4-7664-3151-3<p><ul><li>タイトル：戦後日本の朝鮮半島政策と「経済の論理」</li><li>タイトル（読み）：センゴ ニホン ノ チョウセン ハントウ セイサク ト ケイザイ ノ ロンリ</li><li>責任表示：谷京 著</li><li>NDC(10)：319.1021</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034978857",
       "status": "未所蔵",
       "libkey": {},
@@ -3011,7 +3011,7 @@
         }
       ],
       "description": "<p>慶應義塾大学法学研究会,2026,978-4-7664-3160-5<p><ul><li>タイトル：中小規模閉鎖会社の法規制と解釈</li><li>タイトル（読み）：チュウショウ キボ ヘイサ ガイシャ ノ ホウキセイ ト カイシャク</li><li>責任表示：鈴木千佳子 著</li><li>シリーズ名：慶應義塾大学法学研究会叢書 ; 100</li><li>シリーズ名（読み）：ケイオウ ギジュク ダイガク ホウガク ケンキュウカイ ソウショ ; 100</li><li>NDC(10)：325.2</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I035005584",
       "status": "未所蔵",
       "libkey": {},
@@ -3036,7 +3036,7 @@
         }
       ],
       "description": "<p>慶應義塾大学出版会,2026,978-4-7664-3144-5<p><ul><li>タイトル：データを「みる」力を養うための疫学基礎</li><li>タイトル（読み）：データ オ ミル チカラ オ ヤシナウ タメ ノ エキガク キソ</li><li>責任表示：杉山大典 著</li><li>NDC(10)：498.6</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034933938",
       "status": "未所蔵",
       "libkey": {},
@@ -3061,7 +3061,7 @@
         }
       ],
       "description": "<p>慶應義塾大学出版会,2026,978-4-7664-3149-0<p><ul><li>タイトル：特別支援教育から「ゆるく」考える</li><li>タイトル（読み）：トクベツ シエン キョウイク カラ ユルク カンガエル</li><li>責任表示：齋藤大地 著</li><li>NDC(10)：378</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034985150",
       "status": "未所蔵",
       "libkey": {},
@@ -3090,7 +3090,7 @@
         }
       ],
       "description": "<p>慶應義塾大学出版会,2026,978-4-7664-3145-2<p><ul><li>タイトル：都市はパンデミックに勝利したのか : 分断と闘う都市と医療の経済学</li><li>タイトル（読み）：トシ ワ パンデミック ニ ショウリ シタ ノカ : ブンダン ト タタカウ トシ ト イリョウ ノ ケイザイガク</li><li>責任表示：エドワード・グレイザー, デイヴィッド・カトラー 著,小坂恵理 訳</li><li>NDC(10)：361.78</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I035047785",
       "status": "未所蔵",
       "libkey": {},
@@ -3115,7 +3115,7 @@
         }
       ],
       "description": "<p>慶應義塾大学出版会,2026,978-4-7664-3155-1<p><ul><li>タイトル：入門講義内戦はなぜ起こるのか</li><li>タイトル（読み）：ニュウモン コウギ ナイセン ワ ナゼ オコル ノカ</li><li>責任表示：窪田悠一 著</li><li>NDC(10)：316.5</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I035019065",
       "status": "未所蔵",
       "libkey": {},
@@ -3143,7 +3143,7 @@
         }
       ],
       "description": "<p>慶應義塾大学出版会,2026,978-4-7664-3157-5<p><ul><li>タイトル：美とミソジニー : 美容行為の政治学</li><li>タイトル（読み）：ビ ト ミソジニー : ビヨウ コウイ ノ セイジガク</li><li>責任表示：シーラ・ジェフリーズ 著,GCジャパン翻訳グループ 訳</li><li>NDC(10)：367.2</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I035005583",
       "status": "未所蔵",
       "libkey": {},
@@ -3164,7 +3164,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>慶應義塾大学出版会,2026-12-25,9784766431087<p><ul><li>タイトル：福澤諭吉と『非暴力』</li><li>タイトル（読み）：フクザワユキチトヒボウリョク</li><li>責任表示：都倉武之 編集,横山寛 編集</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784766431087",
       "status": "未所蔵",
       "libkey": {},
@@ -3189,7 +3189,7 @@
         }
       ],
       "description": "<p>慶應義塾大学出版会,2026,978-4-7664-3148-3<p><ul><li>タイトル：不妊カウンセリング入門 : 葛藤に寄り添う心理臨床</li><li>タイトル（読み）：フニン カウンセリング ニュウモン : カットウ ニ ヨリソウ シンリ リンショウ</li><li>責任表示：増田健太郎 著</li><li>NDC(10)：495.48</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034958488",
       "status": "未所蔵",
       "libkey": {},
@@ -3218,7 +3218,7 @@
         }
       ],
       "description": "<p>慶應義塾大学出版会,2026,978-4-7664-3115-5<p><ul><li>タイトル：諭吉と熊楠 : 未完の二人</li><li>タイトル（読み）：ユキチ ト クマグス</li><li>責任表示：都倉武之, 志村真幸 編著</li><li>シリーズ名：慶應義塾史展示館図録シリーズ</li><li>シリーズ名（読み）：ケイオウ ギジュクシ テンジカン ズロク シリーズ</li><li>NDC(10)：121.6</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I035005582",
       "status": "未所蔵",
       "libkey": {},
@@ -3243,7 +3243,7 @@
         }
       ],
       "description": "<p>慶應義塾大学出版会,2026,978-4-7664-3147-6<p><ul><li>タイトル：和辻哲郎の「恋愛」 : 間柄の倫理を読み直す</li><li>タイトル（読み）：ワツジ テツロウ ノ レンアイ : アイダガラ ノ リンリ オ ヨミナオス</li><li>責任表示：木村純二 著</li><li>NDC(10)：121.65</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034985149",
       "status": "未所蔵",
       "libkey": {},
@@ -3261,7 +3261,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>法政大学出版局,2027-02-04,9784588410413<p><ul><li>タイトル：アウシュヴィッツの後の、甘美な映画</li><li>タイトル（読み）：アウシュヴィッツノアトノ カンビナエイガ</li><li>責任表示：四方田 犬彦 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784588410413",
       "status": "未所蔵",
       "libkey": {},
@@ -3279,7 +3279,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>法政大学出版局,2027-03-01,9784588410420<p><ul><li>タイトル：アメリカン・ミュージカルとは何か（仮） : その構造と形成</li><li>タイトル（読み）：アメリカンミュージカルトハナニカ : ソノコウゾウトケイセイ</li><li>責任表示：日比野 啓 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784588410420",
       "status": "未所蔵",
       "libkey": {},
@@ -3302,7 +3302,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>法政大学出版局,2027-01-27,9784588625589<p><ul><li>タイトル：井上哲次郎と国体論 : 国民国家の始発と終焉</li><li>タイトル（読み）：イノウエテツジロウトコクタイロン : コクミンコッカノシハツトシュウエン</li><li>責任表示：磯前 順一 編集,茢田 真司 編集,上村 静 編集,村島 健司 編集</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784588625589",
       "status": "未所蔵",
       "libkey": {},
@@ -3327,7 +3327,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>法政大学出版局,2026-12-25,9784588130519<p><ul><li>タイトル：カリスマ教師とその弟子たち : 20世紀思想における師弟関係・共同体・国家</li><li>タイトル（読み）：カリスマキョウシトソノデシタチ : ニジュウセイキシソウニオケルシテイカンケイ キョウドウタイ コッカ</li><li>責任表示：香田 芳樹 著・文・その他,馬場 智一 著・文・その他,宮下 みなみ 著・文・その他,稲葉 瑛志 著・文・その他,中村 徳仁 著・文・その他,小林 哲也 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784588130519",
       "status": "未所蔵",
       "libkey": {},
@@ -3360,7 +3360,7 @@
         }
       ],
       "description": "<p>法政大学出版局,2026,978-4-588-60386-0<p><ul><li>タイトル：共存の時代 : 宗派主義に抗う近代アラブ世界</li><li>タイトル（読み）：キョウゾン ノ ジダイ : シュウハ シュギ ニ アラガウ キンダイ アラブ セカイ</li><li>責任表示：ウサーマ・マクディシー 著,岡崎弘樹 監訳,早川英明 [ほか] 訳</li><li>シリーズ名：サピエンティア ; 86</li><li>シリーズ名（読み）：サピエンティア ; 86</li><li>NDC(10)：227</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I035000598",
       "status": "未所蔵",
       "libkey": {},
@@ -3385,7 +3385,7 @@
         }
       ],
       "description": "<p>法政大学出版局,2026,978-4-588-01211-2<p><ul><li>タイトル：技術・医療・倫理学 : 責任という原理の実践のために</li><li>タイトル（読み）：ギジュツ イリョウ リンリガク : セキニン ト イウ ゲンリ ノ ジッセン ノ タメ ニ</li><li>責任表示：ハンス・ヨーナス [著],品川哲彦 監訳,盛永審一郎 [ほか] 訳</li><li>シリーズ名：叢書・ウニベルシタス ; 1211</li><li>シリーズ名（読み）：ソウショ ウニベルシタス ; 1211</li><li>NDC(10)：490.15</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034985132",
       "status": "未所蔵",
       "libkey": {},
@@ -3406,7 +3406,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>法政大学出版局,2026-12-10,9784588012150<p><ul><li>タイトル：クラフト・ワーク : 壊れた世界で形を作る</li><li>タイトル（読み）：クラフト ワーク</li><li>責任表示：ロビン・ホルト 著・文・その他,遠藤 貴宏 翻訳</li><li>シリーズ名：叢書・ウニベルシタス ； 1215</li><li>シリーズ名（読み）：ソウショウニベルシタス</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784588012150",
       "status": "未所蔵",
       "libkey": {},
@@ -3424,7 +3424,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>法政大学出版局,2027-03-29,9784588151453<p><ul><li>タイトル：〈ケアの倫理〉の哲学 : 実践のための理論研究</li><li>タイトル（読み）：ケアノリンリノテツガク : ジッセンノタメノリロンケンキュウ</li><li>責任表示：安井 絢子 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784588151453",
       "status": "未所蔵",
       "libkey": {},
@@ -3442,7 +3442,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>法政大学出版局,2027-02-26,9784588460302<p><ul><li>タイトル：交渉する在日朝鮮人文学 : 〈ナラティブ・ライセンス〉とジェンダー</li><li>タイトル（読み）：コウショウスルザイニチチョウセンジンブンガク : ナラティブ ライセンス ト ジェンダー</li><li>責任表示：康 潤伊 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784588460302",
       "status": "未所蔵",
       "libkey": {},
@@ -3460,7 +3460,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>法政大学出版局,2027-02-12,9784588603877<p><ul><li>タイトル：聲なき言葉 : 植民地主義と闘う日本語文学</li><li>タイトル（読み）：コエナキコトバ : ショクミンチシュギトタタカウニホンゴブンガク</li><li>責任表示：原 佑介 著・文・その他</li><li>シリーズ名：サピエンティア ； 87</li><li>シリーズ名（読み）：サピエンティア</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784588603877",
       "status": "未所蔵",
       "libkey": {},
@@ -3483,7 +3483,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>法政大学出版局,2027-01-19,9784588012198<p><ul><li>タイトル：承認 : あるひとつの西洋思想史</li><li>タイトル（読み）：ショウニン : アル ヒトツ ノ セイヨウ シソウシ</li><li>責任表示：アクセル・ホネット 著・文・その他,宮本 真也 翻訳,出口 剛司 翻訳,成田 大起 翻訳</li><li>シリーズ名：叢書・ウニベルシタス ； 1219</li><li>シリーズ名（読み）：ソウショウニベルシタス</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784588012198",
       "status": "未所蔵",
       "libkey": {},
@@ -3504,7 +3504,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>法政大学出版局,2027-01-04,9784588012211<p><ul><li>タイトル：新タルムード講話 : 懲罰・国家・自制</li><li>タイトル（読み）：シンタルムードコウワ : チョウバツ コッカ ジセイ</li><li>責任表示：エマニュエル・レヴィナス 著・文・その他,松葉 類 翻訳</li><li>シリーズ名：叢書・ウニベルシタス ； 1221</li><li>シリーズ名（読み）：ソウショウニベルシタス</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784588012211",
       "status": "未所蔵",
       "libkey": {},
@@ -3525,7 +3525,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>法政大学出版局,2027-01-04,9784588012181<p><ul><li>タイトル：人格の哲学 : 主観性と道徳性の自己関係</li><li>タイトル（読み）：ジンカクノテツガク : シュカンセイトドウトクセイノジコカンケイ</li><li>責任表示：ディーター・シュトゥルマ 著・文・その他,加藤 泰史 監修,加藤 泰史 翻訳</li><li>シリーズ名：叢書・ウニベルシタス ； 1218</li><li>シリーズ名（読み）：ソウショウニベルシタス</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784588012181",
       "status": "未所蔵",
       "libkey": {},
@@ -3549,7 +3549,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>法政大学出版局,2027-03-01,9784588012228<p><ul><li>タイトル：スキゾをめぐる三者問答（仮） : ガタリのスキゾ分析実践</li><li>タイトル（読み）：スキゾヲメグルサンシャモンドウ : ガタリノスキゾブンセキジッセン</li><li>責任表示：フェリックス・ガタリ 著・文・その他,ジャン＝クロード・ポラック 著・文・その他,ダニエル・シヴァドン 著・文・その他,杉村 昌昭 翻訳,田中 佑樹 翻訳</li><li>シリーズ名：叢書・ウニベルシタス ； 1222</li><li>シリーズ名（読み）：ソウショウニベルシタス</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784588012228",
       "status": "未所蔵",
       "libkey": {},
@@ -3567,7 +3567,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>法政大学出版局,2027-02-24,9784588625596<p><ul><li>タイトル：戦後日本の防衛政策と文民統制 : 防衛力整備計画をめぐる政治過程  一九五三〜一九七六年</li><li>タイトル（読み）：センゴニホンノボウエイセイサクトブンミントウセイ : ボウエイリョクセイビケイカクヲメグルセイジカテイ</li><li>責任表示：荻 健瑠 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784588625596",
       "status": "未所蔵",
       "libkey": {},
@@ -3595,7 +3595,7 @@
         }
       ],
       "description": "<p>法政大学出版局,2026,978-4-588-01210-5<p><ul><li>タイトル：尊厳の臨床 : 尊厳はいかに毀損されているか?</li><li>タイトル（読み）：ソンゲン ノ リンショウ : ソンゲン ワ イカニ キソン サレテ イルカ</li><li>責任表示：シンティア・フルーリ [著],香川知晶 訳</li><li>シリーズ名：叢書・ウニベルシタス ; 1210</li><li>シリーズ名（読み）：ソウショ ウニベルシタス ; 1210</li><li>NDC(10)：316.1</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034974730",
       "status": "未所蔵",
       "libkey": {},
@@ -3616,7 +3616,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>法政大学出版局,2027-01-26,9784588012143<p><ul><li>タイトル：たとえば、ゲーテ</li><li>タイトル（読み）：タトエバ ゲーテ</li><li>責任表示：ハンス・ブルーメンベルク 著・文・その他,石原 あえか 翻訳</li><li>シリーズ名：叢書・ウニベルシタス ； 1214</li><li>シリーズ名（読み）：ソウショウニベルシタス</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784588012143",
       "status": "未所蔵",
       "libkey": {},
@@ -3641,7 +3641,7 @@
         }
       ],
       "description": "<p>法政大学出版局,2026,978-4-588-01212-9<p><ul><li>タイトル：ダンディズム論</li><li>タイトル（読み）：ダンディズムロン</li><li>責任表示：バルベー・ドールヴィイ, シャルル・ボードレール [著],中条省平 訳</li><li>シリーズ名：叢書・ウニベルシタス ; 1212</li><li>シリーズ名（読み）：ソウショ ウニベルシタス ; 1212</li><li>NDC(10)：701.1</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034967934",
       "status": "未所蔵",
       "libkey": {},
@@ -3659,7 +3659,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>法政大学出版局,2027-03-29,9784588012051<p><ul><li>タイトル：デラシヌマン : アルジェリアにおける伝統農業の危機</li><li>タイトル（読み）：デラシヌマン : アルジェリアニオケルデントウノウギョウノキキ</li><li>シリーズ名：叢書・ウニベルシタス ； 1205</li><li>シリーズ名（読み）：ソウショウニベルシタス</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784588012051",
       "status": "未所蔵",
       "libkey": {},
@@ -3687,7 +3687,7 @@
         }
       ],
       "description": "<p>法政大学出版局,2026,978-4-588-01217-4<p><ul><li>タイトル：遠くの自由 : チェーホフ試論</li><li>タイトル（読み）：トオク ノ ジユウ : チェーホフ シロン</li><li>責任表示：ジャック・ランシエール [著],髙山花子 訳</li><li>シリーズ名：叢書・ウニベルシタス ; 1217</li><li>シリーズ名（読み）：ソウショ ウニベルシタス ; 1217</li><li>NDC(10)：980.268</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I035028054",
       "status": "未所蔵",
       "libkey": {},
@@ -3708,7 +3708,7 @@
         }
       ],
       "description": "<p>法政大学出版局,2026,978-4-588-13050-2<p><ul><li>タイトル：特攻論 : 国家と戦争</li><li>タイトル（読み）：トッコウロン : コッカ ト センソウ</li><li>責任表示：伊藤益 著</li><li>NDC(10)：210.75</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I035030394",
       "status": "未所蔵",
       "libkey": {},
@@ -3740,7 +3740,7 @@
         }
       ],
       "description": "<p>法政大学出版局,2026,978-4-588-01208-2<p><ul><li>タイトル：ドイツ歴史主義の伝統</li><li>タイトル（読み）：ドイツ レキシ シュギ ノ デントウ</li><li>責任表示：フレデリック・C.バイザー [著],渡辺和典 [ほか] 訳</li><li>シリーズ名：叢書・ウニベルシタス ; 1208</li><li>シリーズ名（読み）：ソウショ ウニベルシタス ; 1208</li><li>NDC(10)：134</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034974729",
       "status": "未所蔵",
       "libkey": {},
@@ -3771,7 +3771,7 @@
         }
       ],
       "description": "<p>法政大学出版局,2026,978-4-588-01209-9<p><ul><li>タイトル：ドゥルーズ/ガタリと六八年五月革命</li><li>タイトル（読み）：ドゥルーズ ガタリ ト ロクジュウハチネン ゴガツ カクメイ</li><li>責任表示：マノラ・アントニオリ, フレデリック・アスティエ, オリヴィエ・フレサール 監修,杉村昌昭, 濱田力稀 訳</li><li>シリーズ名：叢書・ウニベルシタス ; 1209</li><li>シリーズ名（読み）：ソウショ ウニベルシタス ; 1209</li><li>NDC(10)：135.5</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034956699",
       "status": "未所蔵",
       "libkey": {},
@@ -3789,7 +3789,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>法政大学出版局,2027-03-29,9784588603815<p><ul><li>タイトル：どんな名前で呼ぼうとも、それは刑務所</li><li>タイトル（読み）：ドンナナマエデヨボウトモソレハケイムショ</li><li>シリーズ名：サピエンティア ； 81</li><li>シリーズ名（読み）：サピエンティア</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784588603815",
       "status": "未所蔵",
       "libkey": {},
@@ -3811,7 +3811,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>法政大学出版局,2026-12-23,9784588012204<p><ul><li>タイトル：ブルーメンベルク入門</li><li>タイトル（読み）：ブルーメンベルクニュウモン</li><li>責任表示：フランツ・ヨーゼフ・ヴェッツ 著・文・その他,下田 和宣 翻訳,村井 則夫 翻訳</li><li>シリーズ名：叢書・ウニベルシタス ； 1220</li><li>シリーズ名（読み）：ソウショウニベルシタス</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784588012204",
       "status": "未所蔵",
       "libkey": {},
@@ -3832,7 +3832,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>法政大学出版局,2027-01-27,9784588012167<p><ul><li>タイトル：ヨーロッパ : その文化の歴史</li><li>タイトル（読み）：ヨーロッパ : ソノブンカノレキシ</li><li>責任表示：ユルゲン・ヴェルトハイマー 著・文・その他,斎藤 成夫 翻訳</li><li>シリーズ名：叢書・ウニベルシタス ； 1216</li><li>シリーズ名（読み）：ソウショウニベルシタス</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784588012167",
       "status": "未所蔵",
       "libkey": {},
@@ -3847,7 +3847,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>岩波書店,2026-12-23,9784000229890<p><ul><li>タイトル：青い鳥行進曲 : ハンセン病と音楽を生きて</li><li>タイトル（読み）：アオイトリコウシンキョク : ハンセンビョウトオンガクヲイキテ</li><li>責任表示：野口 やよい 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784000229890",
       "status": "未所蔵",
       "libkey": {},
@@ -3862,7 +3862,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>岩波書店,2027-01-19,9784007610714<p><ul><li>タイトル：阿Q正伝・狂人日記 他十二篇 : 吶喊</li><li>タイトル（読み）：アキュウセイデンキョウジンニッキ</li><li>責任表示：竹内 好 翻訳</li><li>シリーズ名：大活字版岩波文庫 ； 赤25-2</li><li>シリーズ名（読み）：ダイカツジバンイワナミブンコ</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784007610714",
       "status": "未所蔵",
       "libkey": {},
@@ -3880,7 +3880,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>岩波書店,2027-01-27,9784000618021<p><ul><li>タイトル：アフリカの歴史はどこにあるのか : 「無文字社会」の文字史料を読み解く</li><li>タイトル（読み）：アフリカノレキシハドコニアルノカ : ムモジシャカイノモジシリョウヲヨミトク</li><li>責任表示：永原 陽子 著・文・その他,苅谷 康太 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784000618021",
       "status": "未所蔵",
       "libkey": {},
@@ -3907,7 +3907,7 @@
         }
       ],
       "description": "<p>岩波書店,2026,978-4-00-061777-2<p><ul><li>タイトル：石垣りん全詩集</li><li>タイトル（読み）：イシガキ リン ゼンシシュウ</li><li>責任表示：石垣りん 著,田中和雄 編</li><li>NDC(10)：911.56</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034946116",
       "status": "未所蔵",
       "libkey": {},
@@ -3925,7 +3925,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>岩波書店,2026-12-22,9784000617963<p><ul><li>タイトル：石たちの声 家族のアルバム</li><li>タイトル（読み）：イシタチノコエカゾクノアルバム</li><li>責任表示：早川 のばらカタリーナ 著・文・その他,村岡 直子 翻訳</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784000617963",
       "status": "未所蔵",
       "libkey": {},
@@ -3940,7 +3940,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>岩波書店,2027-01-15,9784003500293<p><ul><li>タイトル：一日一首 : 今日のあなたを励ます秀歌</li><li>タイトル（読み）：イチニチイッシュ : キョウノアナタヲハゲマスシュウカ</li><li>責任表示：永田 和宏 著・文・その他</li><li>シリーズ名：岩波文庫 ； 別冊26</li><li>シリーズ名（読み）：イワナミブンコ</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784003500293",
       "status": "未所蔵",
       "libkey": {},
@@ -3955,7 +3955,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>岩波書店,2026-12-10,9784007317125<p><ul><li>タイトル：「色」と「愛」の比較文化史</li><li>タイトル（読み）：イロトアイノヒカクブンカシ</li><li>責任表示：佐伯 順子 著・文・その他</li><li>シリーズ名：岩波オンデマンドブックス</li><li>シリーズ名（読み）：イワナミオンデマンドブックス</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784007317125",
       "status": "未所蔵",
       "libkey": {},
@@ -3981,7 +3981,7 @@
         }
       ],
       "description": "<p>第4巻,岩波書店,2026,978-4-00-011444-8<p><ul><li>タイトル：岩波講座社会学</li><li>タイトル（読み）：イワナミ コウザ シャカイガク</li><li>責任表示：北田暁大 [ほか] 編集委員</li><li>NDC(10)：361.08</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034946117",
       "status": "未所蔵",
       "libkey": {},
@@ -3996,7 +3996,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>岩波書店,2026-11-10,9784007317095<p><ul><li>タイトル：岩波セミナーブックス 憲法判例を読む</li><li>タイトル（読み）：イワナミセミナーブックスケンポウハンレイヲヨム</li><li>責任表示：芦󠄀部 信喜 著・文・その他</li><li>シリーズ名：岩波オンデマンドブックス</li><li>シリーズ名（読み）：イワナミオンデマンドブックス</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784007317095",
       "status": "未所蔵",
       "libkey": {},
@@ -4011,7 +4011,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>岩波書店,2026-12-18,9784005010233<p><ul><li>タイトル：生まれてきてくれてありがとう : 親に愛されなかった私が伝えたいこと</li><li>タイトル（読み）：ウマレテキテクレテアリガトウ : オヤニアイサレナカッタワタシガツタエタイコト</li><li>責任表示：山本 昌子 著・文・その他</li><li>シリーズ名：岩波ジュニア新書 ； 1023</li><li>シリーズ名（読み）：イワナミジュニアシンショ</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784005010233",
       "status": "未所蔵",
       "libkey": {},
@@ -4026,7 +4026,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>岩波書店,2026-12-10,9784007317132<p><ul><li>タイトル：鷗外留学始末</li><li>タイトル（読み）：オウガイリュウガクシマツ</li><li>責任表示：中井 義幸 著・文・その他</li><li>シリーズ名：岩波オンデマンドブックス</li><li>シリーズ名（読み）：イワナミオンデマンドブックス</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784007317132",
       "status": "未所蔵",
       "libkey": {},
@@ -4047,7 +4047,7 @@
         }
       ],
       "description": "<p>岩波書店,2026-12,978-4-00-027272-8<p><ul><li>タイトル：オスジカもつらいよ　：　シカの角から読みとく進化</li><li>タイトル（読み）：オスジカ モ ツライヨ　シカ ノ ツノ カラ ヨミトク シンカ</li><li>責任表示：高槻 成紀／著</li><li>シリーズ名：岩波ジュニアスタートブックス　：　ジュニスタ</li><li>シリーズ名（読み）：イワナミ ジュニア スタート ブックス　ジュニスタ</li><li>NDC(9)：489.86</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000001-I27211002000174388",
       "status": "未所蔵",
       "libkey": {},
@@ -4068,7 +4068,7 @@
         }
       ],
       "description": "<p>岩波書店,2026,978-4-00-027271-1<p><ul><li>タイトル：「男の子だから」「女の子だから」って誰が決めたの?</li><li>タイトル（読み）：オトコノコ ダカラ オンナノコ ダカラ ッテ ダレ ガ キメタノ</li><li>責任表示：堀内かおる 著</li><li>シリーズ名：岩波ジュニアスタートブックス</li><li>シリーズ名（読み）：イワナミ ジュニア スタート ブックス</li><li>NDC(10)：367.1</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034946108",
       "status": "未所蔵",
       "libkey": {},
@@ -4083,7 +4083,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>岩波書店,2027-01-15,9784006005092<p><ul><li>タイトル：買春する帝国 : 日本軍「慰安婦」問題の基底</li><li>タイトル（読み）：カイシュンスルテイコク : ニホングンイアンフモンダイノキテイ</li><li>責任表示：吉見 義明 著・文・その他</li><li>シリーズ名：岩波現代文庫 ； 学術509</li><li>シリーズ名（読み）：イワナミゲンダイブンコ</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784006005092",
       "status": "未所蔵",
       "libkey": {},
@@ -4098,7 +4098,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>岩波書店,2026-12-18,9784004321392<p><ul><li>タイトル：書き続けたい人の小説入門</li><li>タイトル（読み）：カキツヅケタイヒトノショウセツニュウモン</li><li>責任表示：長嶋 有 著・文・その他</li><li>シリーズ名：岩波新書 ； 新赤版 2139</li><li>シリーズ名（読み）：イワナミシンショ</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784004321392",
       "status": "未所蔵",
       "libkey": {},
@@ -4119,7 +4119,7 @@
         }
       ],
       "description": "<p>岩波書店,2026,978-4-00-026921-6<p><ul><li>タイトル：カルチュラル・スタディーズ</li><li>タイトル（読み）：カルチュラル スタディーズ</li><li>責任表示：吉見俊哉 著</li><li>シリーズ名：新装版●思考のフロンティア</li><li>シリーズ名（読み）：シンソウバン シコウ ノ フロンティア</li><li>NDC(10)：361.5</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034946101",
       "status": "未所蔵",
       "libkey": {},
@@ -4134,7 +4134,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>岩波書店,2026-12-08,9784000269261<p><ul><li>タイトル：環境</li><li>タイトル（読み）：カンキョウ</li><li>責任表示：諸富 徹 著・文・その他</li><li>シリーズ名：新装版 思考のフロンティア</li><li>シリーズ名（読み）：シンソウバンシコウノフロンティア</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784000269261",
       "status": "未所蔵",
       "libkey": {},
@@ -4149,7 +4149,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>岩波書店,2026-11-10,9784007317088<p><ul><li>タイトル：カントを読む : ポストモダニズム以降の批判哲学</li><li>タイトル（読み）：カントヲヨム : ポストモダニズムイコウノヒハンテキテツガク</li><li>責任表示：牧野 英二 著・文・その他</li><li>シリーズ名：岩波オンデマンドブックス</li><li>シリーズ名（読み）：イワナミオンデマンドブックス</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784007317088",
       "status": "未所蔵",
       "libkey": {},
@@ -4167,7 +4167,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>1,岩波書店,2027-01-15,9784003241363<p><ul><li>タイトル：完訳 グリム童話集</li><li>タイトル（読み）：カンヤクグリムドウワシュウ</li><li>責任表示：グリム兄弟 著・文・その他,酒寄 進一 翻訳</li><li>シリーズ名：岩波文庫 ； 赤413-6</li><li>シリーズ名（読み）：イワナミブンコ</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784003241363",
       "status": "未所蔵",
       "libkey": {},
@@ -4188,7 +4188,7 @@
         }
       ],
       "description": "<p>岩波書店,2026,978-4-00-432133-0<p><ul><li>タイトル：学習障害〈LD〉 : 見えにくい困難への支援</li><li>タイトル（読み）：ガクシュウ ショウガイ エルディー : ミエニクイ コンナン エノ シエン</li><li>責任表示：小貫悟 著</li><li>シリーズ名：岩波新書 新赤版 ; 2133</li><li>シリーズ名（読み）：イワナミ シンショ シンアカバン ; 2133</li><li>NDC(10)：378.8</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034946154",
       "status": "所蔵あり",
       "libkey": {
@@ -4211,7 +4211,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>岩波書店,2027-01-28,9784000618052<p><ul><li>タイトル：学問の自由 : 専門職規範から憲法上の権利へ</li><li>タイトル（読み）：ガクモンノジユウ : センモンショクキハンカラケンポウジョウノケンリヘ</li><li>責任表示：デイヴィッド・M．ラバン 著・文・その他,羽田 貴史 翻訳,木下 昌彦 翻訳,中富 公一 翻訳,宮田 由紀夫 翻訳</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784000618052",
       "status": "未所蔵",
       "libkey": {},
@@ -4226,7 +4226,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>岩波書店,2027-01-08,9784000269292<p><ul><li>タイトル：教育</li><li>タイトル（読み）：キョウイク</li><li>責任表示：広田 照幸 著・文・その他</li><li>シリーズ名：新装版 思考のフロンティア</li><li>シリーズ名（読み）：シンソウバンシコウノフロンティア</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784000269292",
       "status": "未所蔵",
       "libkey": {},
@@ -4241,7 +4241,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>岩波書店,2027-01-27,9784000618045<p><ul><li>タイトル：狂女記 : 世界がはっきり見えるから</li><li>タイトル（読み）：キョウジョキ : セカイガハッキリミエルカラ</li><li>責任表示：中村 佑子 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784000618045",
       "status": "未所蔵",
       "libkey": {},
@@ -4256,7 +4256,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>岩波書店,2026-12-10,9784007317163<p><ul><li>タイトル：近代日本の戦争と政治</li><li>タイトル（読み）：キンダイニホンノセンソウトセイジ</li><li>責任表示：三谷 太一郎 著・文・その他</li><li>シリーズ名：岩波オンデマンドブックス</li><li>シリーズ名（読み）：イワナミオンデマンドブックス</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784007317163",
       "status": "未所蔵",
       "libkey": {},
@@ -4271,7 +4271,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>岩波書店,2026-12-08,9784000269285<p><ul><li>タイトル：クイア・スタディーズ</li><li>タイトル（読み）：クイアスタディーズ</li><li>責任表示：河口 和也 著・文・その他</li><li>シリーズ名：新装版 思考のフロンティア</li><li>シリーズ名（読み）：シンソウバンシコウノフロンティア</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784000269285",
       "status": "未所蔵",
       "libkey": {},
@@ -4289,7 +4289,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>有斐閣,2026-12-30,9784641149670<p><ul><li>タイトル：アメリカと同盟 : ヨーロッパ、中東、アジア</li><li>タイトル（読み）：アメリカトドウメイ</li><li>責任表示：青野 利彦 編集</li><li>シリーズ名：単行本</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784641149670",
       "status": "未所蔵",
       "libkey": {},
@@ -4307,7 +4307,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>有斐閣,2027-02-25,9784641233973<p><ul><li>タイトル：慰謝料を見直す　　交通法研究　第54号</li><li>タイトル（読み）：イシャリョウヲミナオス　コウツウホウケンキュウ　ダイ５４ゴウ</li><li>責任表示：日本交通法学会 編集</li><li>シリーズ名：交通法研究</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784641233973",
       "status": "未所蔵",
       "libkey": {},
@@ -4325,7 +4325,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>有斐閣,2026-12-30,9784641126831<p><ul><li>タイトル：運送・物流法の実務と解法</li><li>タイトル（読み）：ウンソウブツリュウホウノジツムトカイホウ</li><li>責任表示：松永 博彬 著・文・その他</li><li>シリーズ名：単行本</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784641126831",
       "status": "未所蔵",
       "libkey": {},
@@ -4346,7 +4346,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>有斐閣,2027-04-30,9784641233539<p><ul><li>タイトル：解説 民法（家族法）改正のポイントⅡ : ２０２４年民法改正編</li><li>タイトル（読み）：カイセツ　ミンポウ　カゾクホウ　カイセイノポイントニ</li><li>責任表示：大村 敦志 編集,窪田 充見 編集</li><li>シリーズ名：単行本</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784641233539",
       "status": "未所蔵",
       "libkey": {},
@@ -4364,7 +4364,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>有斐閣,2027-02-10,9784641490406<p><ul><li>タイトル：環境社会学研究　第32号</li><li>タイトル（読み）：カンキョウシャカイガクケンキュウ　ダイサンジュウニゴウ</li><li>責任表示：環境社会学会 編集</li><li>シリーズ名：単行本</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784641490406",
       "status": "未所蔵",
       "libkey": {},
@@ -4386,7 +4386,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>有斐閣,2026-12-30,9784641175204<p><ul><li>タイトル：観まちメソッド : 地域からの大学再生</li><li>タイトル（読み）：カンマチメソッド</li><li>責任表示：西村 幸夫 編集,梅川 智也 編集,吉見 俊哉 編集</li><li>シリーズ名：単行本</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784641175204",
       "status": "未所蔵",
       "libkey": {},
@@ -4407,7 +4407,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>有斐閣,2026-11-30,9784641126787<p><ul><li>タイトル：官民連携の現在地と実務の基礎 : 官と民がスムーズに連携するためのヒント</li><li>タイトル（読み）：カンミンレンケイノキソトジツム</li><li>責任表示：寺﨑 玄 著・文・その他,寺﨑 玄 編集,山田 智希 著・文・その他,山田 智希 編集</li><li>シリーズ名：単行本</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784641126787",
       "status": "未所蔵",
       "libkey": {},
@@ -4430,7 +4430,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>有斐閣,2026-12-30,9784641139916<p><ul><li>タイトル：Q＆Aこども性暴力防止法 : 日本版ＤＢＳ法の理論と実務</li><li>タイトル（読み）：キューアンドエーコドモセイボウリョクボウシホウ</li><li>責任表示：光木 春太 著・文・その他,安藤 翔 著・文・その他,佐藤 重男 著・文・その他,西村 順一郎 著・文・その他</li><li>シリーズ名：単行本</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784641139916",
       "status": "未所蔵",
       "libkey": {},
@@ -4448,7 +4448,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>有斐閣,2026-11-30,9784641166721<p><ul><li>タイトル：近未来人材組織論 : マネジメント・コンセプト２５×２</li><li>タイトル（読み）：キンミライジンザイソシキロン</li><li>責任表示：島貫 智行 編集</li><li>シリーズ名：単行本</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784641166721",
       "status": "未所蔵",
       "libkey": {},
@@ -4466,7 +4466,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>有斐閣,2026-12-10,9784641233751<p><ul><li>タイトル：金融法務の理論と実践〔第2版〕 : 伝統的理解と先駆的視点</li><li>タイトル（読み）：キンユウホウムノリロントジッセンダイ２ハン</li><li>責任表示：片岡総合法律事務所 編集</li><li>シリーズ名：単行本</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784641233751",
       "status": "未所蔵",
       "libkey": {},
@@ -4484,7 +4484,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>有斐閣,2026-12-25,9784641229112<p><ul><li>タイトル：行政法概説Ⅰ　行政法総論〔第9版〕</li><li>タイトル（読み）：ギョウセイホウガイセツイチ　ギョウセイホウソウロン　ダイキュウハン</li><li>責任表示：宇賀 克也 著・文・その他</li><li>シリーズ名：単行本</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784641229112",
       "status": "未所蔵",
       "libkey": {},
@@ -4502,7 +4502,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>有斐閣,2027-02-25,9784641166813<p><ul><li>タイトル：グリーンインフラの経済学 : 自然を活かす防災・気候変動適応策</li><li>タイトル（読み）：グリーンインフラノケイザイガク</li><li>責任表示：大沼 あゆみ 著・文・その他</li><li>シリーズ名：単行本</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784641166813",
       "status": "未所蔵",
       "libkey": {},
@@ -4520,7 +4520,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>有斐閣,2026-12-20,9784641139886<p><ul><li>タイトル：経済刑法</li><li>タイトル（読み）：ケイザイケイホウ</li><li>責任表示：上嶌 一高 著・文・その他</li><li>シリーズ名：単行本</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784641139886",
       "status": "未所蔵",
       "libkey": {},
@@ -4543,7 +4543,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>有斐閣,2026-12-30,9784641139879<p><ul><li>タイトル：刑事訴訟法の時間</li><li>タイトル（読み）：ケイジソショウホウノジカン</li><li>責任表示：緑 大輔 著・文・その他,安井 哲章 著・文・その他,斎藤 司 著・文・その他,石田 倫識 著・文・その他</li><li>シリーズ名：単行本</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784641139879",
       "status": "未所蔵",
       "libkey": {},
@@ -4564,7 +4564,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>有斐閣,2026-12-30,9784641139930<p><ul><li>タイトル：刑事弁護の基礎知識〔第3版〕</li><li>タイトル（読み）：ケイジベンゴノキソチシキダイサンハン</li><li>責任表示：岡 慎一 著・文・その他,神山 啓史 著・文・その他</li><li>シリーズ名：単行本</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784641139930",
       "status": "未所蔵",
       "libkey": {},
@@ -4587,7 +4587,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>有斐閣,2026-12-20,9784641139947<p><ul><li>タイトル：刑法各論判例50！〔第2版〕</li><li>タイトル（読み）：ケイホウカクロンハンレイゴジュウ　　ダイニハン</li><li>責任表示：十河 太朗 著・文・その他,豊田 兼彦 著・文・その他,松尾 誠紀 著・文・その他,森永 真綱 著・文・その他</li><li>シリーズ名：START UP</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784641139947",
       "status": "未所蔵",
       "libkey": {},
@@ -4610,7 +4610,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>有斐閣,2027-02-26,9784641139763<p><ul><li>タイトル：刑法総論</li><li>タイトル（読み）：ケイホウソウロン</li><li>責任表示：小池 信太郎 著・文・その他,嶋矢 貴之 著・文・その他,杉本 一敏 著・文・その他,和田 俊憲 著・文・その他</li><li>シリーズ名：単行本</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784641139763",
       "status": "未所蔵",
       "libkey": {},
@@ -4632,7 +4632,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>有斐閣,2026-12-10,9784641229006<p><ul><li>タイトル：憲法学のポリフォニー : 長谷部恭男古稀記念論文集</li><li>タイトル（読み）：ケンポウガクノポリフォニー</li><li>責任表示：石川 健治 編集,宍戸 常寿 編集,小島 慎司 編集</li><li>シリーズ名：単行本</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784641229006",
       "status": "未所蔵",
       "libkey": {},
@@ -4653,7 +4653,7 @@
         }
       ],
       "description": "<p>有斐閣,2026,978-4-641-22862-7<p><ul><li>タイトル：憲法訴訟論の思考様式</li><li>タイトル（読み）：ケンポウ ソショウロン ノ シコウ ヨウシキ</li><li>責任表示：高橋和之 著</li><li>NDC(10)：327.01</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034954543",
       "status": "未所蔵",
       "libkey": {},
@@ -4674,7 +4674,7 @@
         }
       ],
       "description": "<p>有斐閣,2026,978-4-641-22906-8<p><ul><li>タイトル：憲法の時間</li><li>タイトル（読み）：ケンポウ ノ ジカン</li><li>責任表示：井上典之 編</li><li>NDC(10)：323.14</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034956668",
       "status": "所蔵あり",
       "libkey": {
@@ -4694,7 +4694,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>有斐閣,2026-12-20,9784641149663<p><ul><li>タイトル：公共政策 : 総論的アプローチ</li><li>タイトル（読み）：コウキョウセイサク</li><li>責任表示：真渕 勝 著・文・その他</li><li>シリーズ名：単行本</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784641149663",
       "status": "未所蔵",
       "libkey": {},
@@ -4712,7 +4712,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>有斐閣,2026-12-30,9784641139923<p><ul><li>タイトル：講義刑法学・総論〔第3版〕</li><li>タイトル（読み）：コウギケイホウガクソウロン　ダイサンハン</li><li>責任表示：井田 良 著・文・その他</li><li>シリーズ名：単行本</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784641139923",
       "status": "未所蔵",
       "libkey": {},
@@ -4730,7 +4730,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>有斐閣,2026-11-30,9784641126824<p><ul><li>タイトル：個人情報保護法に基づくインシデント対応の実務</li><li>タイトル（読み）：コジンジョウホウホゴホウニモトヅクインシンデントタイオウノジツム</li><li>責任表示：世古 修平 著・文・その他</li><li>シリーズ名：単行本</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784641126824",
       "status": "未所蔵",
       "libkey": {},
@@ -4751,7 +4751,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>有斐閣,2026-12-08,9784641200296<p><ul><li>タイトル：これからの国際経営 : 企業から，世界の「いま」を読み解く</li><li>タイトル（読み）：コレカラノコクサイケイエイ</li><li>責任表示：金 熙珍 著・文・その他,何 格尓 著・文・その他</li><li>シリーズ名：y-knot Musubu</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784641200296",
       "status": "未所蔵",
       "libkey": {},
@@ -4772,7 +4772,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>有斐閣,2026-12-10,9784641151550<p><ul><li>タイトル：サービス・マーケティング〔第2版〕 : コンサル会社のプロジェクト・ファイルから学ぶ</li><li>タイトル（読み）：サービスマーケティング　ダイニハン</li><li>責任表示：黒岩 健一郎 著・文・その他,浦野 寛子 著・文・その他</li><li>シリーズ名：有斐閣ストゥディア</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784641151550",
       "status": "未所蔵",
       "libkey": {},
@@ -4800,7 +4800,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>有斐閣,2027-02-20,9784641229082<p><ul><li>タイトル：災害法〔第2版〕</li><li>タイトル（読み）：サイガイホウ　ダイニハン</li><li>責任表示：大橋 洋一 著・文・その他,大橋 洋一 編集,巽 智彦 著・文・その他,原田 大樹 著・文・その他,田代 滉貴 著・文・その他,土井 翼 著・文・その他,野田 崇 著・文・その他,大脇 成昭 著・文・その他,松戸 浩 著・文・その他,飯島 淳子 著・文・その他</li><li>シリーズ名：単行本</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784641229082",
       "status": "未所蔵",
       "libkey": {},
@@ -4818,11 +4818,13 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>有斐閣,2026-12-11,9784641229150<p><ul><li>タイトル：最近の重要環境判例 　　環境法研究第51号</li><li>タイトル（読み）：サイキンノジュウヨウカンキョウハンレイ　カンキョウホウケンキュウダイゴジュウイチゴウ</li><li>責任表示：人間環境問題研究会 編集</li><li>シリーズ名：環境法研究</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784641229150",
-      "status": "未所蔵",
-      "libkey": {},
-      "reserveurl": ""
+      "status": "所蔵あり",
+      "libkey": {
+        "研究室": "蔵書あり"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD22141067"
     },
     {
       "isbn": "9784641149687",
@@ -4836,7 +4838,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>有斐閣,2026-12-08,9784641149687<p><ul><li>タイトル：司法を政治学する : 「この国のかたち」を問い直す</li><li>タイトル（読み）：シホウヲセイジガクスル</li><li>責任表示：浅羽 祐樹 著・文・その他</li><li>シリーズ名：単行本</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784641149687",
       "status": "未所蔵",
       "libkey": {},
@@ -4857,7 +4859,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>有斐閣,2027-01-30,9784641175129<p><ul><li>タイトル：主張が正しく伝わる英語論文の書き方・読み方 : 心理学論文の攻略術</li><li>タイトル（読み）：シュチョウガタダシクツタワルエイゴロンブンノカキカタカンガエカタ</li><li>責任表示：山口 真美 著・文・その他,河原 純一郎 著・文・その他</li><li>シリーズ名：単行本</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784641175129",
       "status": "未所蔵",
       "libkey": {},
@@ -4881,7 +4883,7 @@
         }
       ],
       "description": "<p>有斐閣,2026,978-4-641-23387-4<p><ul><li>タイトル：商法判例集</li><li>タイトル（読み）：ショウホウ ハンレイシュウ</li><li>責任表示：神作裕之, 藤田友敬 編</li><li>NDC(10)：325.098</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034946203",
       "status": "所蔵あり",
       "libkey": {
@@ -4908,7 +4910,7 @@
         }
       ],
       "description": "<p>吉川弘文館,2026,978-4-642-75649-5<p><ul><li>タイトル：飛鳥の宮と藤原京 : よみがえる古代王宮</li><li>タイトル（読み）：アスカ ノ ミヤ ト フジワラキョウ : ヨミガエル コダイ オウキュウ</li><li>責任表示：林部均</li><li>シリーズ名：歴史文化ライブラリー ; 249</li><li>シリーズ名（読み）：レキシ ブンカ ライブラリー ; 249</li><li>NDC(10)：210.33</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034975220",
       "status": "未所蔵",
       "libkey": {},
@@ -4933,7 +4935,7 @@
         }
       ],
       "description": "<p>吉川弘文館,2026,978-4-642-75851-2<p><ul><li>タイトル：出雲の中世 : 地域と国家のはざま</li><li>タイトル（読み）：イズモ ノ チュウセイ : チイキ ト コッカ ノ ハザマ</li><li>責任表示：佐伯徳哉</li><li>シリーズ名：歴史文化ライブラリー ; 451</li><li>シリーズ名（読み）：レキシ ブンカ ライブラリー ; 451</li><li>NDC(10)：217.304</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034975235",
       "status": "未所蔵",
       "libkey": {},
@@ -4948,7 +4950,7 @@
       "category": "academic",
       "ndc": "自由民権",
       "description": "<p>吉川弘文館,2027-02-18,9784642306614<p><ul><li>タイトル：(仮)板垣退助</li><li>タイトル（読み）：イタガキタイスケ</li><li>責任表示：村瀬　信一　 著・文・その他</li><li>シリーズ名：歴史文化ライブラリー ； 661</li><li>シリーズ名（読み）：レキシブンカライブラリー</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784642306614",
       "status": "未所蔵",
       "libkey": {},
@@ -4973,7 +4975,7 @@
         }
       ],
       "description": "<p>吉川弘文館,2026,978-4-642-75823-9<p><ul><li>タイトル：犬と鷹の江戸時代 : 〈犬公方〉綱吉と〈鷹将軍〉吉宗</li><li>タイトル（読み）：イヌ ト タカ ノ エド ジダイ : イヌクボウ ツナヨシ ト タカショウグン ヨシムネ</li><li>責任表示：根崎光男</li><li>シリーズ名：歴史文化ライブラリー ; 423</li><li>シリーズ名（読み）：レキシ ブンカ ライブラリー ; 423</li><li>NDC(10)：210.5</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034975224",
       "status": "未所蔵",
       "libkey": {},
@@ -5001,7 +5003,7 @@
         }
       ],
       "description": "<p>吉川弘文館,2026,978-4-642-77366-9<p><ul><li>タイトル：位牌祭祀と祖先観</li><li>タイトル（読み）：イハイ サイシ ト ソセンカン</li><li>責任表示：中込睦子 著</li><li>シリーズ名：日本歴史民俗叢書</li><li>シリーズ名（読み）：ニホン レキシ ミンゾク ソウショ</li><li>NDC(10)：385.6</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034921677",
       "status": "未所蔵",
       "libkey": {},
@@ -5019,7 +5021,7 @@
       "category": "academic",
       "ndc": "朝鮮半島",
       "description": "<p>吉川弘文館,2027-01-22,9784642087834<p><ul><li>タイトル：海がつなぐ日朝関係史 : 小さな交流、多様な営み</li><li>タイトル（読み）：ウミガツナグニッチョウカンケイシ : チイサナコウリュウタヨウナイトナミ</li><li>責任表示：松田　睦彦 編集,高田　貫太 編集</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784642087834",
       "status": "未所蔵",
       "libkey": {},
@@ -5044,7 +5046,7 @@
         }
       ],
       "description": "<p>吉川弘文館,2026,978-4-642-75886-4<p><ul><li>タイトル：海辺を行き交うお触れ書き : 浦触の語る徳川情報網</li><li>タイトル（読み）：ウミベ オ イキカウ オフレガキ : ウラブレ ノ カタル トクガワ ジョウホウモウ</li><li>責任表示：水本邦彦</li><li>シリーズ名：歴史文化ライブラリー ; 486</li><li>シリーズ名（読み）：レキシ ブンカ ライブラリー ; 486</li><li>NDC(10)：322.15</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034975244",
       "status": "未所蔵",
       "libkey": {},
@@ -5072,7 +5074,7 @@
         }
       ],
       "description": "<p>吉川弘文館,2026,978-4-642-73487-5<p><ul><li>タイトル：絵図と徳川社会 : 岡山藩池田家文庫絵図をよむ</li><li>タイトル（読み）：エズ ト トクガワ シャカイ : オカヤマハン イケダ ケ ブンコ エズ オ ヨム</li><li>責任表示：倉地克直 著</li><li>NDC(10)：217.505</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034921674",
       "status": "未所蔵",
       "libkey": {},
@@ -5097,7 +5099,7 @@
         }
       ],
       "description": "<p>吉川弘文館,2026,978-4-642-30652-2<p><ul><li>タイトル：江戸時代の鉄砲ビジネス : 銃砲史のなかの堺</li><li>タイトル（読み）：エド ジダイ ノ テッポウ ビジネス : テッポウシ ノ ナカ ノ サカイ</li><li>責任表示：藪田貫 著</li><li>シリーズ名：歴史文化ライブラリー ; 652</li><li>シリーズ名（読み）：レキシ ブンカ ライブラリー ; 652</li><li>NDC(10)：559.1</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I035026058",
       "status": "未所蔵",
       "libkey": {},
@@ -5122,7 +5124,7 @@
         }
       ],
       "description": "<p>吉川弘文館,2026,978-4-642-07838-2<p><ul><li>タイトル：江戸城と幕府政治</li><li>タイトル（読み）：エドジョウ ト バクフ セイジ</li><li>責任表示：深井雅海 著</li><li>シリーズ名：読みなおす日本史</li><li>シリーズ名（読み）：ヨミナオス ニホンシ</li><li>NDC(10)：210.5</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034962732",
       "status": "未所蔵",
       "libkey": {},
@@ -5147,7 +5149,7 @@
         }
       ],
       "description": "<p>吉川弘文館,2026,978-4-642-75856-7<p><ul><li>タイトル：江戸の出版統制 : 弾圧に翻弄された戯作者たち</li><li>タイトル（読み）：エド ノ シュッパン トウセイ : ダンアツ ニ ホンロウサレタ ゲサクシャタチ</li><li>責任表示：佐藤至子</li><li>シリーズ名：歴史文化ライブラリー ; 456</li><li>シリーズ名（読み）：レキシ ブンカ ライブラリー ; 456</li><li>NDC(10)：021.6</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034970411",
       "status": "未所蔵",
       "libkey": {},
@@ -5172,7 +5174,7 @@
         }
       ],
       "description": "<p>吉川弘文館,2026,978-4-642-04381-6<p><ul><li>タイトル：江戸の地震・台風・コレラ : 安政期連続複合災害下の都市社会</li><li>タイトル（読み）：エド ノ ジシン タイフウ コレラ : アンセイキ レンゾク フクゴウ サイガイカ ノ トシ シャカイ</li><li>責任表示：渡辺浩一 著</li><li>NDC(10)：210.58</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I035023870",
       "status": "未所蔵",
       "libkey": {},
@@ -5197,7 +5199,7 @@
         }
       ],
       "description": "<p>吉川弘文館,2026,978-4-642-75841-3<p><ul><li>タイトル：江戸の乳と子ども : いのちをつなぐ</li><li>タイトル（読み）：エド ノ チチ ト コドモ : イノチ オ ツナグ</li><li>責任表示：沢山美果子</li><li>シリーズ名：歴史文化ライブラリー ; 441</li><li>シリーズ名（読み）：レキシ ブンカ ライブラリー ; 441</li><li>NDC(10)：599.3</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034975231",
       "status": "未所蔵",
       "libkey": {},
@@ -5212,7 +5214,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>吉川弘文館,2027-02-19,9784642078610<p><ul><li>タイトル：江戸のナポレオン伝説 : 西洋英雄伝はどう読まれたか</li><li>タイトル（読み）：エドノナポレオンデンセツ : セイヨウエイユウデンハドウヨマレタカ</li><li>責任表示：岩下　哲典 著・文・その他</li><li>シリーズ名：読みなおす日本史</li><li>シリーズ名（読み）：ヨミナオスニホンシ</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784642078610",
       "status": "未所蔵",
       "libkey": {},
@@ -5240,7 +5242,7 @@
         }
       ],
       "description": "<p>吉川弘文館,2026,978-4-642-73426-4<p><ul><li>タイトル：江戸幕府放鷹制度の研究</li><li>タイトル（読み）：エド バクフ ホウヨウ セイド ノ ケンキュウ</li><li>責任表示：根崎光男 著</li><li>NDC(10)：210.5</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034884032",
       "status": "未所蔵",
       "libkey": {},
@@ -5268,7 +5270,7 @@
         }
       ],
       "description": "<p>吉川弘文館,2026,978-4-642-73363-2<p><ul><li>タイトル：江戸名所図会の世界 : 近世巨大都市の自画像</li><li>タイトル（読み）：エド メイショ ズエ ノ セカイ : キンセイ キョダイ トシ ノ ジガゾウ</li><li>責任表示：千葉正樹 著</li><li>NDC(10)：291.3602</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034921681",
       "status": "未所蔵",
       "libkey": {},
@@ -5296,7 +5298,7 @@
         }
       ],
       "description": "<p>吉川弘文館,2026,978-4-642-72497-5<p><ul><li>タイトル：王朝国家政務の研究</li><li>タイトル（読み）：オウチョウ コッカ セイム ノ ケンキュウ</li><li>責任表示：曽我良成 著</li><li>NDC(10)：210.37</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034884047",
       "status": "未所蔵",
       "libkey": {},
@@ -5321,7 +5323,7 @@
         }
       ],
       "description": "<p>吉川弘文館,2026,978-4-642-75819-2<p><ul><li>タイトル：大久保利通と東アジア : 国家構想と外交戦略</li><li>タイトル（読み）：オオクボ トシミチ ト ヒガシアジア : コッカ コウソウ ト ガイコウ センリャク</li><li>責任表示：勝田政治</li><li>シリーズ名：歴史文化ライブラリー ; 419</li><li>シリーズ名（読み）：レキシ ブンカ ライブラリー ; 419</li><li>NDC(10)：319.102</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034975223",
       "status": "未所蔵",
       "libkey": {},
@@ -5336,7 +5338,7 @@
       "category": "academic",
       "ndc": "大坂",
       "description": "<p>吉川弘文館,2026-12-18,9784642306553<p><ul><li>タイトル：大阪〈水の都〉の一五〇〇年 : 治水・物流・都市形成</li><li>タイトル（読み）：オオサカミズノミヤコノセンゴヒャクネン : チスイブツリュウトシケイセイ</li><li>責任表示：南　秀雄 著・文・その他</li><li>シリーズ名：歴史文化ライブラリー ； 655</li><li>シリーズ名（読み）：レキシブンカライブラリー</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784642306553",
       "status": "未所蔵",
       "libkey": {},
@@ -5361,7 +5363,7 @@
         }
       ],
       "description": "<p>吉川弘文館,2026,978-4-642-75868-0<p><ul><li>タイトル：沖縄からの本土爆撃 : 米軍出撃基地の誕生</li><li>タイトル（読み）：オキナワ カラノ ホンド バクゲキ : ベイグン シュツゲキ キチ ノ タンジョウ</li><li>責任表示：林博史</li><li>シリーズ名：歴史文化ライブラリー ; 468</li><li>シリーズ名（読み）：レキシ ブンカ ライブラリー ; 468</li><li>NDC(10)：210.75</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034975240",
       "status": "未所蔵",
       "libkey": {},
@@ -5386,7 +5388,7 @@
         }
       ],
       "description": "<p>吉川弘文館,2026,978-4-642-75857-4<p><ul><li>タイトル：織田信長と戦国の村 : 天下統一のための近江支配</li><li>タイトル（読み）：オダ ノブナガ ト センゴク ノ ムラ : テンカ トウイツ ノ タメノ オウミ シハイ</li><li>責任表示：深谷幸治</li><li>シリーズ名：歴史文化ライブラリー ; 457</li><li>シリーズ名（読み）：レキシ ブンカ ライブラリー ; 457</li><li>NDC(10)：216.104</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034975238",
       "status": "未所蔵",
       "libkey": {},
@@ -5414,7 +5416,7 @@
         }
       ],
       "description": "<p>吉川弘文館,2026,978-4-642-72737-2<p><ul><li>タイトル：絵画・木札・石造物に中世を読む</li><li>タイトル（読み）：カイガ キフダ セキゾウブツ ニ チュウセイ オ ヨム</li><li>責任表示：水藤真 著</li><li>NDC(10)：210.4</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034921668",
       "status": "未所蔵",
       "libkey": {},
@@ -5429,7 +5431,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>吉川弘文館,2027-02-19,9784642069090<p><ul><li>タイトル：海商の来航と交流</li><li>タイトル（読み）：カイショウノライコウトコウリュウ</li><li>責任表示：渡邊　誠 著・文・その他</li><li>シリーズ名：東アジアと古代日本 ； 8</li><li>シリーズ名（読み）：ヒガシアジアトコダイニホン</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784642069090",
       "status": "未所蔵",
       "libkey": {},
@@ -5454,7 +5456,7 @@
         }
       ],
       "description": "<p>吉川弘文館,2026,978-4-642-75878-9<p><ul><li>タイトル：海底に眠る蒙古襲来 : 水中考古学の挑戦</li><li>タイトル（読み）：カイテイ ニ ネムル モウコ シュウライ : スイチュウ コウコガク ノ チョウセン</li><li>責任表示：池田榮史</li><li>シリーズ名：歴史文化ライブラリー ; 478</li><li>シリーズ名（読み）：レキシ ブンカ ライブラリー ; 478</li><li>NDC(10)：210.43</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034975241",
       "status": "未所蔵",
       "libkey": {},
@@ -5469,7 +5471,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>吉川弘文館,2027-02-26,9784642086394<p><ul><li>タイトル：(仮)仮名(新装版)</li><li>タイトル（読み）：カナシンソウバン</li><li>責任表示：築島　裕 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784642086394",
       "status": "未所蔵",
       "libkey": {},
@@ -5497,7 +5499,7 @@
         }
       ],
       "description": "<p>第58号,鎌倉遺文研究会,2026-10,978-4-642-09703-1<p><ul><li>タイトル：鎌倉遺文研究</li><li>タイトル（読み）：カマクラ イブン ケンキュウ</li><li>責任表示：鎌倉遺文研究会／編集</li><li>NDC(10)：210.42</li><li>NDC(9)：210.42</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000001-I33111009812962363",
       "status": "未所蔵",
       "libkey": {},
@@ -5522,7 +5524,7 @@
         }
       ],
       "description": "<p>吉川弘文館,2026,978-4-642-07837-5<p><ul><li>タイトル：神々と肉食の古代史</li><li>タイトル（読み）：カミガミ ト ニクショク ノ コダイシ</li><li>責任表示：平林章仁 著</li><li>シリーズ名：読みなおす日本史</li><li>シリーズ名（読み）：ヨミナオス ニホンシ</li><li>NDC(10)：383.81</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034916027",
       "status": "未所蔵",
       "libkey": {},
@@ -5550,7 +5552,7 @@
         }
       ],
       "description": "<p>吉川弘文館,2026,978-4-642-77362-1<p><ul><li>タイトル：神と仏の民俗</li><li>タイトル（読み）：カミ ト ホトケ ノ ミンゾク</li><li>責任表示：鈴木正崇 著</li><li>シリーズ名：日本歴史民俗叢書</li><li>シリーズ名（読み）：ニホン レキシ ミンゾク ソウショ</li><li>NDC(10)：386.81</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034921679",
       "status": "未所蔵",
       "libkey": {},
@@ -5565,7 +5567,7 @@
       "category": "academic",
       "ndc": "銅鏡",
       "description": "<p>吉川弘文館,2027-01-29,9784642093736<p><ul><li>タイトル：漢鏡の研究</li><li>タイトル（読み）：カンキョウノケンキュウ</li><li>責任表示：岡村　秀典 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784642093736",
       "status": "未所蔵",
       "libkey": {},
@@ -5590,7 +5592,7 @@
         }
       ],
       "description": "<p>吉川弘文館,2026,978-4-642-75839-0<p><ul><li>タイトル：紀州藩主徳川吉宗 : 明君伝説・宝永地震・隠密御用</li><li>タイトル（読み）：キシュウ ハンシュ トクガワ ヨシムネ : メイクン デンセツ ・ ホウエイ ジシン ・ オンミツ ゴヨウ</li><li>責任表示：藤本清二郎</li><li>シリーズ名：歴史文化ライブラリー ; 439</li><li>シリーズ名（読み）：レキシ ブンカ ライブラリー ; 439</li><li>NDC(10)：289.1</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034965808",
       "status": "未所蔵",
       "libkey": {},
@@ -5610,7 +5612,7 @@
       "category": "academic",
       "ndc": "社会学 統計学 計量分析 確率論革命 韻が推論 社会階層論",
       "description": "<p>ミネルヴァ書房,2026-12-25,9784623095186<p><ul><li>タイトル：集まりの科学としての社会学</li><li>タイトル（読み）：アツマリノカガクトシテノシャカイガク</li><li>責任表示：ジョン・H・ゴールドソープ 著・文・その他,杉野　勇 翻訳,婁　静 翻訳,佐藤　俊樹 解説</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784623095186",
       "status": "未所蔵",
       "libkey": {},
@@ -5634,7 +5636,7 @@
         }
       ],
       "description": "<p>ミネルヴァ書房,2026,978-4-623-10066-8<p><ul><li>タイトル：アルプスの歴史 : ハンニバル進軍から環境保護運動まで</li><li>タイトル（読み）：アルプス ノ レキシ : ハンニバル シングン カラ カンキョウ ホゴ ウンドウ マデ</li><li>責任表示：ヨン・マテュー 著,服部良久 訳</li><li>NDC(10)：234.5</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I035047747",
       "status": "未所蔵",
       "libkey": {},
@@ -5659,7 +5661,7 @@
         }
       ],
       "description": "<p>ミネルヴァ書房,2026,978-4-623-10127-6<p><ul><li>タイトル：伊能忠敬 : 偽をせず孝弟忠信にして正直たるべし</li><li>タイトル（読み）：イノウ タダタカ : ギ オ セズ コウテイ チュウシン ニ シテ ショウジキ タルベシ</li><li>責任表示：星埜由尚 著</li><li>シリーズ名：ミネルヴァ日本評伝選</li><li>シリーズ名（読み）：ミネルヴァ ニホン ヒョウデンセン</li><li>NDC(10)：289.1</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034985068",
       "status": "未所蔵",
       "libkey": {},
@@ -5689,7 +5691,7 @@
         }
       ],
       "description": "<p>ミネルヴァ書房,2026,978-4-623-10139-9<p><ul><li>タイトル：インクルーシブな環境をつくることばと保育 : ソーシャルワークの視点に学びながら</li><li>タイトル（読み）：インクルーシブ ナ カンキョウ オ ツクル コトバ ト ホイク : ソーシャル ワーク ノ シテン ニ マナビナガラ</li><li>責任表示：立花直樹 [ほか] 編著</li><li>NDC(10)：376.158</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034967890",
       "status": "未所蔵",
       "libkey": {},
@@ -5704,7 +5706,7 @@
       "category": "academic",
       "ndc": "脊索動物 無性生殖 群体性 新種",
       "description": "<p>10,ミネルヴァ書房,2027-01-13,9784623101252<p><ul><li>タイトル：動かない動物・ホヤ : 貝でも植物でもない、実はヒトの遠い親戚</li><li>タイトル（読み）：ウゴカナイドウブツホヤ : カイデモショクブツデモナイジツハヒトノトオイシンセキ</li><li>責任表示：長谷川　尚弘 著・文・その他</li><li>シリーズ名：ミネルヴァ・サイエンスライブラリー</li><li>シリーズ名（読み）：ミネルヴァサイエンスライブラリー</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784623101252",
       "status": "未所蔵",
       "libkey": {},
@@ -5719,7 +5721,7 @@
       "category": "academic",
       "ndc": "障害児 障害児 知的障害 知的発達症 ICIDH ICF 国際障害分類 国際生活機能分類 発達障害 神経発達症 学習障害 LD 限局性学習症 SLD 注意欠陥多動性障害 ADHD 注意欠陥多動症 自閉スペクトラム症 ASD アスペルガー 行動観察",
       "description": "<p>1,ミネルヴァ書房,2027-01-30,9784623101894<p><ul><li>タイトル：エピソードでみる 障碍の理解と支援［第２版］</li><li>タイトル（読み）：エピソードデミルショウガイノリカイトシエンダイニハン</li><li>責任表示：菅原　伸康 著・文・その他</li><li>シリーズ名：障碍のある子どものための教育と保育</li><li>シリーズ名（読み）：ショウガイノアルコドモノタメノキョウイクトホイク</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784623101894",
       "status": "未所蔵",
       "libkey": {},
@@ -5744,7 +5746,7 @@
         }
       ],
       "description": "<p>こども家庭福祉編,ミネルヴァ書房,2026,978-4-623-10076-7<p><ul><li>タイトル：F-SOAIPの理論と実際</li><li>タイトル（読み）：エフソ アイピー ノ リロン ト ジッサイ</li><li>責任表示：F-SOAIP実践・教育研究所 監修,小嶋章吾, 嶌末憲子 編著</li><li>シリーズ名：F-SOAIP実務シリーズ ; 1</li><li>シリーズ名（読み）：エフソ アイピー ジツム シリーズ ; 1</li><li>NDC(10)：369.16</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I035054799",
       "status": "未所蔵",
       "libkey": {},
@@ -5769,7 +5771,7 @@
         }
       ],
       "description": "<p>ミネルヴァ書房,2026,978-4-623-10075-0<p><ul><li>タイトル：開化と教育の明治維新 : 「上からの近代化」を支えたもの</li><li>タイトル（読み）：カイカ ト キョウイク ノ メイジ イシン : ウエ カラ ノ キンダイカ オ ササエタ モノ</li><li>責任表示：湯川文彦 著</li><li>NDC(10)：210.61</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034976949",
       "status": "未所蔵",
       "libkey": {},
@@ -5787,7 +5789,7 @@
       "category": "academic",
       "ndc": "表現 保育内容 インクルーシブ教育 身体表現 音楽表現 造形表現",
       "description": "<p>ミネルヴァ書房,2027-02-28,9784623099436<p><ul><li>タイトル：感じる・気づく・考える　保育内容「表現」 : すべての子どもの表現を支えるために</li><li>タイトル（読み）：カンジルキヅクカンガエルホイクナイヨウヒョウゲン : スベテノコドモノヒョウゲンヲササエルタメニ</li><li>責任表示：島田　由紀子 編集,駒　久美子 編集</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784623099436",
       "status": "未所蔵",
       "libkey": {},
@@ -5802,7 +5804,7 @@
       "category": "academic",
       "ndc": "学力論 評価論 学力 戦後学力論争 中内敏夫 教育評価 通知表 内申書 高大接続 学籍簿 指導要録",
       "description": "<p>ミネルヴァ書房,2027-03-09,9784623101047<p><ul><li>タイトル：学力評価論の探究 : すべての子どもたちの学力保障をめざして</li><li>タイトル（読み）：ガクリョクヒョウカロンノタンキュウ</li><li>責任表示：田中　耕治 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784623101047",
       "status": "未所蔵",
       "libkey": {},
@@ -5831,7 +5833,7 @@
         }
       ],
       "description": "<p>ミネルヴァ書房,2026,978-4-623-09934-4<p><ul><li>タイトル：希望の居場所サードプレイス : 人を集め、地域とむすぶ「心地よい空間」の物語</li><li>タイトル（読み）：キボウ ノ イバショ サード プレイス : ヒト オ アツメ チイキ ト ムスブ ココチヨイ クウカン ノ モノガタリ</li><li>責任表示：レイ・オルデンバーグ 編著,渡辺深, 渡辺容子 訳</li><li>NDC(10)：361.7</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034985019",
       "status": "未所蔵",
       "libkey": {},
@@ -5856,7 +5858,7 @@
         }
       ],
       "description": "<p>ミネルヴァ書房,2026,978-4-623-10013-2<p><ul><li>タイトル：「ケア」に臨む哲学 : 受ける人/する人の「関係性」の育み方</li><li>タイトル（読み）：ケア ニ ノゾム テツガク : ウケル ヒト スル ヒト ノ カンケイセイ ノ ハグクミカタ</li><li>責任表示：大島寿美子 著</li><li>NDC(10)：369.26</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034985121",
       "status": "未所蔵",
       "libkey": {},
@@ -5881,7 +5883,7 @@
         }
       ],
       "description": "<p>ミネルヴァ書房,2026,978-4-623-10171-9<p><ul><li>タイトル：現代中国の政府間財政関係論 : 分税制改革後の制度設計と再編</li><li>タイトル（読み）：ゲンダイ チュウゴク ノ セイフカン ザイセイ カンケイロン : ブンゼイセイ カイカクゴ ノ セイド セッケイ ト サイヘン</li><li>責任表示：徐一睿 著</li><li>シリーズ名：MINERVA人文・社会科学叢書 ; 264</li><li>シリーズ名（読み）：ミネルヴァ ジンブン シャカイ カガク ソウショ ; 264</li><li>NDC(10)：342.22</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034985124",
       "status": "未所蔵",
       "libkey": {},
@@ -5911,7 +5913,7 @@
         }
       ],
       "description": "<p>20,ミネルヴァ書房,2026,978-4-623-08630-6<p><ul><li>タイトル：公認心理師スタンダードテキストシリーズ</li><li>タイトル（読み）：コウニン シンリシ スタンダード テキスト シリーズ</li><li>責任表示：下山晴彦, 佐藤隆夫, 本郷一夫 監修</li><li>NDC(10)：146.89</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034910670",
       "status": "未所蔵",
       "libkey": {},
@@ -5936,7 +5938,7 @@
         }
       ],
       "description": "<p>ミネルヴァ書房,2026,978-4-623-10129-0<p><ul><li>タイトル：コメ政策と日本人 : 劇場化への警告</li><li>タイトル（読み）：コメ セイサク ト ニホンジン : ゲキジョウカ エノ ケイコク</li><li>責任表示：神門善久 著</li><li>NDC(10)：611.33</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034939055",
       "status": "未所蔵",
       "libkey": {},
@@ -5954,7 +5956,7 @@
       "category": "academic",
       "ndc": "保育士 保育所保育指針 幼稚園教育要領 認定こども園 こども家庭庁 こども基本法 児童福祉法 医療的ケア児支援法",
       "description": "<p>ミネルヴァ書房,2027-01-30,9784623101689<p><ul><li>タイトル：最新保育小六法・資料集2027</li><li>タイトル（読み）：サイシンホイクショウロッポウシリョウシュウニセンニジュウナナ</li><li>責任表示：大豆生田　啓友 編集,三谷　大紀 編集</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784623101689",
       "status": "未所蔵",
       "libkey": {},
@@ -5969,7 +5971,7 @@
       "category": "academic",
       "ndc": "産学協同 産学官 大学 研究者 外部資金 大学闘争 人的資源 東大 東大闘争 バブル 米国 知的財産 科学技術 イノベーション 学術",
       "description": "<p>ミネルヴァ書房,2027-01-30,9784623101979<p><ul><li>タイトル：産学連携の戦後史 : 社会の期待に大学はどう応えるか</li><li>タイトル（読み）：サンガクレンケイノセンゴシ : シャカイノキタイニダイガクハドウコタエルカ</li><li>責任表示：杉山　滋郎 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784623101979",
       "status": "未所蔵",
       "libkey": {},
@@ -5984,7 +5986,7 @@
       "category": "academic",
       "ndc": "海外子女教育 日本人学校 補習授業校 派遣教師 未来戦略",
       "description": "<p>ミネルヴァ書房,2027-02-10,9784623101603<p><ul><li>タイトル：在外教育が変える日本の教育の未来</li><li>タイトル（読み）：ザイガイキョウイクガカエルニホンノキョウイクノミライ</li><li>責任表示：公益財団法人海外子女教育振興財団 編集</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784623101603",
       "status": "未所蔵",
       "libkey": {},
@@ -6002,7 +6004,7 @@
       "category": "academic",
       "ndc": "経済学入門 仕組みが見える経済学 仕組みがみえる経済学 しくみがみえる経済学",
       "description": "<p>ミネルヴァ書房,2027-02-01,9784623101764<p><ul><li>タイトル：しくみが見える経済学 : 身の回りから大局へ</li><li>タイトル（読み）：シクミガミエルケイザイガク : ミノマワリカラタイキョクヘ</li><li>責任表示：米本　清 編集,宇都宮　仁 編集</li><li>シリーズ名：ミネルヴァ・カルティヴァ ライブラリー</li><li>シリーズ名（読み）：ミネルヴァカルティヴァライブラリー</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784623101764",
       "status": "未所蔵",
       "libkey": {},
@@ -6020,7 +6022,7 @@
       "category": "academic",
       "ndc": "しくみがみえる憲法学 仕組みが見える憲法学 仕組みがみえる憲法学 憲法ナビ 憲法入門",
       "description": "<p>ミネルヴァ書房,2026-12-25,9784623101733<p><ul><li>タイトル：しくみが見える憲法学 : 日常の憲法問題を掘り起こす</li><li>タイトル（読み）：シクミガミエルケンポウガク : ニチジョウノケンポウモンダイヲホリオコス</li><li>責任表示：大林　啓吾 編集,小林　祐紀 編集</li><li>シリーズ名：ミネルヴァ・カルティヴァ ライブラリー</li><li>シリーズ名（読み）：ミネルヴァカルティヴァライブラリー</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784623101733",
       "status": "未所蔵",
       "libkey": {},
@@ -6038,7 +6040,7 @@
       "category": "academic",
       "ndc": "しくみがみえる法学 仕組みが見える法学 仕組みがみえる法学 法学ナビ 法学入門",
       "description": "<p>ミネルヴァ書房,2026-12-25,9784623101740<p><ul><li>タイトル：しくみが見える法学 : くらしに法を透かし見る</li><li>タイトル（読み）：シクミガミエルホウガク : クラシニホウヲスカシミル</li><li>責任表示：大林　啓吾 編集,手塚　崇聡 編集</li><li>シリーズ名：ミネルヴァ・カルティヴァ ライブラリー</li><li>シリーズ名（読み）：ミネルヴァカルティヴァライブラリー</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784623101740",
       "status": "未所蔵",
       "libkey": {},
@@ -6063,7 +6065,7 @@
         }
       ],
       "description": "<p>ミネルヴァ書房,2026,978-4-623-10137-5<p><ul><li>タイトル：質的分析の方法 : インタビューと語りのディスコース分析</li><li>タイトル（読み）：シツテキ ブンセキ ノ ホウホウ</li><li>責任表示：佐藤哲彦 著</li><li>NDC(10)：361.9</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034985020",
       "status": "未所蔵",
       "libkey": {},
@@ -6081,7 +6083,7 @@
       "category": "academic",
       "ndc": "架け橋プログラム 保幼小連携 幼保小連携 接続期 架け橋期",
       "description": "<p>ミネルヴァ書房,2027-01-10,9784623101405<p><ul><li>タイトル：質の高い学びをつなぐ 「架け橋プログラム」展開と深化のための実践ガイド</li><li>タイトル（読み）：シツノタカイマナビヲツナグカケハシプログラムテンカイトシンカノタメノジッセンガイド</li><li>責任表示：山下　文一 編集,神長　美津子 編集</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784623101405",
       "status": "未所蔵",
       "libkey": {},
@@ -6100,7 +6102,7 @@
       "category": "academic",
       "ndc": "公益 文化創造",
       "description": "<p>8,ミネルヴァ書房,2027-03-01,9784623101467<p><ul><li>タイトル：渋沢栄一による文化の継承と創造 : 心豊かに生活できる社会をめざす</li><li>タイトル（読み）：シブサワエイイチニヨルブンカノケイショウトソウゾウ : ココロユタカニセイカツデキルシャカイヲメザス</li><li>責任表示：見城　悌治 著・文・その他,飯森　明子 著・文・その他,井上　潤 著・文・その他</li><li>シリーズ名：渋沢栄一と「フィランソロピー」</li><li>シリーズ名（読み）：シブサワエイイチトフィランソロピー</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784623101467",
       "status": "未所蔵",
       "libkey": {},
@@ -6115,7 +6117,7 @@
       "category": "academic",
       "ndc": "法令 三福祉士国家試験 コンパクト 必携版 最新改正",
       "description": "<p>ミネルヴァ書房,2027-01-15,9784623101917<p><ul><li>タイトル：社会福祉小六法2027［令和9年版］</li><li>タイトル（読み）：シャカイフクシショウロッポウニセンニジュウナナレイワキュウネンバン</li><li>責任表示：社会福祉小六法編集委員会 編集</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784623101917",
       "status": "未所蔵",
       "libkey": {},
@@ -6146,7 +6148,7 @@
         }
       ],
       "description": "<p>ミネルヴァ書房,2026,978-4-623-10106-1<p><ul><li>タイトル：食と健康の医療社会学 : 心・身体・暮らしの視点</li><li>タイトル（読み）：ショク ト ケンコウ ノ イリョウ シャカイガク : ココロ シンタイ クラシ ノ シテン</li><li>責任表示：佐藤純一 [ほか] 編著</li><li>シリーズ名：MINERVA社会学叢書 ; 74</li><li>シリーズ名（読み）：ミネルヴァ シャカイガク ソウショ ; 74</li><li>NDC(10)：498.5</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034976950",
       "status": "所蔵あり",
       "libkey": {
@@ -6167,7 +6169,7 @@
       "category": "academic",
       "ndc": "児童家庭支援センター パーマネンシー 家庭養育 在宅支援",
       "description": "<p>ミネルヴァ書房,2027-02-01,9784623101474<p><ul><li>タイトル：児童家庭支援センターによる在宅支援 : 社会的養護から地域の社会的養育へ</li><li>タイトル（読み）：ジドウカテイシエンセンターニヨルザイタクシエン : シャカイテキヨウゴカラチイキノシャカイテキヨウイクヘ</li><li>責任表示：橋本達昌 編集,小木曽　宏 編集,佐藤　まゆみ 編集</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784623101474",
       "status": "未所蔵",
       "libkey": {},
@@ -6192,7 +6194,7 @@
         }
       ],
       "description": "<p>4,ミネルヴァ書房,2026,978-4-623-10074-3<p><ul><li>タイトル：児童文化の伝統と現在</li><li>タイトル（読み）：ジドウ ブンカ ノ デントウ ト ゲンザイ</li><li>責任表示：京都女子大学児童文化学会 編</li><li>NDC(10)：371.45</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I035022458",
       "status": "未所蔵",
       "libkey": {},
@@ -6207,7 +6209,7 @@
       "category": "academic",
       "ndc": "若年がん がん AYA世代 進学 就職",
       "description": "<p>76,ミネルヴァ書房,2027-02-20,9784623101931<p><ul><li>タイトル：若年がん患者の社会学 : 病いをめぐる自立と主体性</li><li>タイトル（読み）：ジャクネンガンカンジャノシャカイガク : ヤマイヲメグルジリツトシュタイセイ</li><li>責任表示：笠井　敬太 著・文・その他</li><li>シリーズ名：MINERVA 社会学叢書</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784623101931",
       "status": "未所蔵",
       "libkey": {},
@@ -6227,7 +6229,7 @@
       "category": "academic",
       "ndc": "スピリチュアル・キャピタル ソーシャル・キャピタル キャリア論 社会正義 スピリチュアリティ 霊性キャリア心理学 キャリア支援 キャリア・カウンセリング 生涯学習",
       "description": "<p>75,ミネルヴァ書房,2027-02-10,9784623100118<p><ul><li>タイトル：スピリチュアル・キャピタル : 教育・キャリアからみる現代社会の精神性資本</li><li>タイトル（読み）：スピリチュアルキャピタル : キョウイクキャリアカラミルゲンダイシャカイノセイシンセイシホン</li><li>責任表示：前田信彦 著・文・その他,加藤　美紀 著・文・その他,下村　英雄 著・文・その他,岩崎　久美子 著・文・その他</li><li>シリーズ名：MINERVA 社会学叢書</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784623100118",
       "status": "未所蔵",
       "libkey": {},
@@ -6242,7 +6244,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>勁草書房,2027-01-06,9784326303694<p><ul><li>タイトル：アジア地域主義のロジック : 主導権と排除をめぐる国際関係</li><li>タイトル（読み）：アジアチイキシュギノロジック : シュドウケントハイジョヲメグルコクサイカンケイ</li><li>責任表示：浜中　慎太郎 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784326303694",
       "status": "未所蔵",
       "libkey": {},
@@ -6273,7 +6275,7 @@
         }
       ],
       "description": "<p>勁草書房,2026,978-4-326-10364-5<p><ul><li>タイトル：意識の辺縁 : 意識障害、胎児、脳オルガノイド、動物、AIのための倫理学</li><li>タイトル（読み）：イシキ ノ ヘンエン : イシキ ショウガイ タイジ ノウ オルガノイド ドウブツ エーアイ ノ タメ ノ リンリガク</li><li>責任表示：ジョナサン・バーチ 著,篠崎大河 [ほか] 訳</li><li>NDC(10)：150</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034987202",
       "status": "未所蔵",
       "libkey": {},
@@ -6288,7 +6290,7 @@
       "category": "academic",
       "ndc": "ピグマリオン",
       "description": "<p>勁草書房,2027-02-02,9784326654598<p><ul><li>タイトル：イライザはお風呂が嫌い : エドワード朝下層女性労働者の衛生と衣服</li><li>タイトル（読み）：イライザハオフロガキライ : エドワードチョウカソウジョセイロウドウシャノエイセイトイフク</li><li>責任表示：坂井　妙子 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784326654598",
       "status": "未所蔵",
       "libkey": {},
@@ -6303,7 +6305,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>勁草書房,2026-12-21,9784326550951<p><ul><li>タイトル：AI時代を生き抜くための経済学</li><li>タイトル（読み）：エーアイジダイヲイキヌクタメノケイザイガク</li><li>責任表示：安達　貴教 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784326550951",
       "status": "未所蔵",
       "libkey": {},
@@ -6337,7 +6339,7 @@
         }
       ],
       "description": "<p>勁草書房,2026,978-4-326-10366-9<p><ul><li>タイトル：科学のレシピ : 方法・推理・目的から科学を読み解く</li><li>タイトル（読み）：カガク ノ レシピ : ホウホウ スイリ モクテキ カラ カガク オ ヨミトク</li><li>責任表示：アンジェラ・ポトチュニク, マッテオ・コロンボ, コリー・ライト 著,森元良太 [ほか] 訳</li><li>NDC(10)：401</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I035038324",
       "status": "未所蔵",
       "libkey": {},
@@ -6357,7 +6359,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>勁草書房,2027-02-02,9784326155064<p><ul><li>タイトル：機械という問題 : ロボット・AI は道徳的存在になりうるか</li><li>タイトル（読み）：キカイトイウモンダイ : ロボットエーアイハドウトクテキソンザイニナリウルカ</li><li>責任表示：デイヴィッド・J・ガンケル 著・文・その他,久木田　水生 翻訳,西條　玲奈 翻訳,竹下　至 翻訳</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784326155064",
       "status": "未所蔵",
       "libkey": {},
@@ -6372,7 +6374,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>勁草書房,2027-02-01,9784326404773<p><ul><li>タイトル：金銭債権の法務</li><li>タイトル（読み）：キンセンサイケンノホウム</li><li>責任表示：喜多村　勝德 著・文・その他</li><li>シリーズ名：勁草法律実務シリーズ</li><li>シリーズ名（読み）：ケイソウホウリツジツムシリーズ</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784326404773",
       "status": "未所蔵",
       "libkey": {},
@@ -6387,7 +6389,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>勁草書房,2027-01-29,9784326103683<p><ul><li>タイトル：技術と人間の相互構成 : ラトゥールの「代理」概念をめぐる哲学的考察</li><li>タイトル（読み）：ギジュツトニンゲンノソウゴコウセイ : ラトゥールノダイリガイネンヲメグルテツガクテキコウサツ</li><li>責任表示：柿﨑　慎也 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784326103683",
       "status": "未所蔵",
       "libkey": {},
@@ -6419,7 +6421,7 @@
         }
       ],
       "description": "<p>2,勁草書房,2026,978-4-326-65457-4<p><ul><li>タイトル：現代メディア・イベント論</li><li>タイトル（読み）：ゲンダイ メディア イベントロン</li><li>責任表示：立石祥子, 飯田豊 編著</li><li>NDC(10)：361.453</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034987203",
       "status": "未所蔵",
       "libkey": {},
@@ -6437,7 +6439,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>勁草書房,2026-12-15,9784326603930<p><ul><li>タイトル：〈高卒〉高収入者のリアリティ : 学歴社会におけるもう１つの道</li><li>タイトル（読み）：コウソツコウシュウニュウシャノリアリティ : ガクレキシャカイニオケルモウヒトツノミチ</li><li>責任表示：有田　伸 編集,平沢　和司 編集</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784326603930",
       "status": "未所蔵",
       "libkey": {},
@@ -6452,7 +6454,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>勁草書房,2027-02-02,9784326603985<p><ul><li>タイトル：子どもの貧困対策は、なぜ空転するのか : 市民社会と新自由主義の共振メカニズム</li><li>タイトル（読み）：コドモノヒンコンタイサクハナゼクウテンスルノカ : シミンシャカイトシンジユウシュギノキョウシンメカニズム</li><li>責任表示：糸数　温子 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784326603985",
       "status": "未所蔵",
       "libkey": {},
@@ -6467,7 +6469,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>勁草書房,2027-01-29,9784326505197<p><ul><li>タイトル：災害財政制度発展史 : インフラ復旧の確立と被災者支援の課題</li><li>タイトル（読み）：サイガイザイセイセイドハッテンシ : インフラフッキュウノカクリツトヒサイシャシエンノカダイ</li><li>責任表示：今井　太志 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784326505197",
       "status": "未所蔵",
       "libkey": {},
@@ -6482,7 +6484,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>勁草書房,2027-02-02,9784326654604<p><ul><li>タイトル：「授かる・育つ」から「産む・育てる」へ : 近代日本における子ども観の転換</li><li>タイトル（読み）：サズカルソダツカラウムソダテルヘ : キンダイニホンニオケルコドモカンノテンカン</li><li>責任表示：小山　静子 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784326654604",
       "status": "未所蔵",
       "libkey": {},
@@ -6497,7 +6499,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>勁草書房,2026-12-21,9784326103676<p><ul><li>タイトル：宗教を統治する共和国 : フランスとライシテの近現代史</li><li>タイトル（読み）：シュウキョウヲトウチスルキョウワコク : フランストライシテノキンゲンダイシ</li><li>責任表示：田中　浩喜 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784326103676",
       "status": "未所蔵",
       "libkey": {},
@@ -6512,7 +6514,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>勁草書房,2026-12-28,9784326701391<p><ul><li>タイトル：終末期の治療中止の意思決定 : 患者の権利と尊厳を守る仕組みの構築に向けて</li><li>タイトル（読み）：シュウマツキノチリョウチュウシノイシケッテイ : カンジャノケンリトソンゲンヲマモルシクミノコウチクニムケテ</li><li>責任表示：田中　美穂 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784326701391",
       "status": "未所蔵",
       "libkey": {},
@@ -6537,7 +6539,7 @@
         }
       ],
       "description": "<p>勁草書房,2026,978-4-326-40471-1<p><ul><li>タイトル：信用の基本構造</li><li>タイトル（読み）：シンヨウ ノ キホン コウゾウ</li><li>責任表示：木庭顕 著</li><li>NDC(10)：338.01</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034985112",
       "status": "未所蔵",
       "libkey": {},
@@ -6552,7 +6554,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>勁草書房,2027-01-06,9784326603954<p><ul><li>タイトル：児童養護施設と医療化 : 子どもの「問題行動」と薬物療法をめぐる社会学</li><li>タイトル（読み）：ジドウヨウゴシセツトイリョウカ : コドモノモンダイコウドウトヤクブツリョウホウヲメグルシャカイガク</li><li>責任表示：吉田　耕平 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784326603954",
       "status": "未所蔵",
       "libkey": {},
@@ -6577,7 +6579,7 @@
         }
       ],
       "description": "<p>勁草書房,2026,978-4-326-15505-7<p><ul><li>タイトル：自由エネルギー原理を哲学する : 身体・意識・AIをつなぐ「大統一理論」の射程</li><li>タイトル（読み）：ジユウ エネルギー ゲンリ オ テツガク スル</li><li>責任表示：佐藤亮司 著</li><li>NDC(10)：491.371</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034985111",
       "status": "未所蔵",
       "libkey": {},
@@ -6592,7 +6594,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>勁草書房,2027-01-25,9784326404766<p><ul><li>タイトル：重過失の歴史と構造 : 二元的性質論の形成と民法の錯誤への展開</li><li>タイトル（読み）：ジュウカシツノレキシトコウゾウ : ニゲンテキセイシツロンノケイセイトミンポウノサクゴノヘノテンカイ</li><li>責任表示：星山　琳 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784326404766",
       "status": "未所蔵",
       "libkey": {},
@@ -6617,7 +6619,7 @@
         }
       ],
       "description": "<p>勁草書房,2026,978-4-326-29943-0<p><ul><li>タイトル：対話でゆるくサバイバル : 世渡り下手なボクらの居場所</li><li>タイトル（読み）：タイワ デ ユルク サバイバル : ヨワタリベタ ナ ボクラ ノ イバショ</li><li>責任表示：山本真実 著</li><li>NDC(10)：361.454</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I035038241",
       "status": "未所蔵",
       "libkey": {},
@@ -6636,7 +6638,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>勁草書房,2027-01-29,9784326603978<p><ul><li>タイトル：地域コミュニティをよみとく・つくる : 持続可能な地域への共創的アプローチ</li><li>タイトル（読み）：チイキコミュニティヲヨミトクツクル : ジゾクカノウナチイキヘノキョウソウテキアプローチ</li><li>責任表示：荻野　亮吾 編集,似内　遼一 編集,菅原　育子 編集</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784326603978",
       "status": "未所蔵",
       "libkey": {},
@@ -6664,7 +6666,7 @@
         }
       ],
       "description": "<p>勁草書房,2026,978-4-326-10363-8<p><ul><li>タイトル：知識とは何だろうか : 認識論入門</li><li>タイトル（読み）：チシキ トワ ナンダロウカ : ニンシキロン ニュウモン</li><li>責任表示：ダンカン・プリチャード 著,笠木雅史 訳</li><li>NDC(10)：115</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034980652",
       "status": "未所蔵",
       "libkey": {},
@@ -6679,7 +6681,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>勁草書房,2027-01-18,9784326603992<p><ul><li>タイトル：通信制高校生の学校経験 : 問題の個人化と生きのびる実践</li><li>タイトル（読み）：ツウシンセイコウコウセイノガッコウケイケン : モンダイノコジンカトイキノビルジッセン</li><li>責任表示：大久保　遥 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784326603992",
       "status": "未所蔵",
       "libkey": {},
@@ -6704,7 +6706,7 @@
         }
       ],
       "description": "<p>勁草書房,2026,978-4-326-10365-2<p><ul><li>タイトル：闘争・ケア・コミュニケーションの社会哲学 : いまハーバーマスを読む</li><li>タイトル（読み）：トウソウ ケア コミュニケーション ノ シャカイ テツガク : イマ ハーバーマス オ ヨム</li><li>責任表示：稲葉振一郎 著</li><li>NDC(10)：361.234</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034980653",
       "status": "未所蔵",
       "libkey": {},
@@ -6719,7 +6721,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>勁草書房,2027-01-18,9784326505203<p><ul><li>タイトル：都市の知識循環エコシステム</li><li>タイトル（読み）：トシノチシキジュンカンエコシステム</li><li>責任表示：藤塚　和弘 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784326505203",
       "status": "未所蔵",
       "libkey": {},
@@ -6744,7 +6746,7 @@
         }
       ],
       "description": "<p>勁草書房,2026,978-4-326-40470-4<p><ul><li>タイトル：動産の法務</li><li>タイトル（読み）：ドウサン ノ ホウム</li><li>責任表示：喜多村勝德 著</li><li>シリーズ名：勁草法律実務シリーズ</li><li>シリーズ名（読み）：ケイソウ ホウリツ ジツム シリーズ</li><li>NDC(10)：324.2</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034980654",
       "status": "未所蔵",
       "libkey": {},
@@ -6769,7 +6771,7 @@
         }
       ],
       "description": "<p>勁草書房,2026,978-4-326-75063-4<p><ul><li>タイトル：ドキュメント年金改革 : 2025年制度改正はどこへ向かうのか</li><li>タイトル（読み）：ドキュメント ネンキン カイカク : ニセンニジュウゴネン セイド カイセイ ワ ドコ エ ムカウ ノカ</li><li>責任表示：内田泰 著</li><li>NDC(10)：364.6</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I035023795",
       "status": "未所蔵",
       "libkey": {},
@@ -6790,7 +6792,7 @@
         }
       ],
       "description": "<p>勁草書房,2026,978-4-326-85209-3<p><ul><li>タイトル：美学・芸術学の歴史 : 〈感性の目覚め〉を追う</li><li>タイトル（読み）：ビガク ゲイジュツガク ノ レキシ : カンセイ ノ メザメ オ オウ</li><li>責任表示：桑島秀樹 著</li><li>NDC(10)：701.1</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I035063189",
       "status": "未所蔵",
       "libkey": {},
@@ -6805,7 +6807,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>勁草書房,2026-12-28,9784326404759<p><ul><li>タイトル：フランスにおける信託的な遺贈の生成と展開 : 被相続人の意思と相続人の自由の相克</li><li>タイトル（読み）：フランスニオケルシンタクテキナイゾウノセイセイトテンカイ : ヒソウゾクニンノイシトソウゾクニンノジユウノソウコク</li><li>責任表示：足立　公志朗 著・文・その他</li><li>シリーズ名：神戸学院大学法学研究叢書</li><li>シリーズ名（読み）：コウベガクインダイガクホウガクケンキュウソウショ</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784326404759",
       "status": "未所蔵",
       "libkey": {},
@@ -6820,7 +6822,7 @@
       "category": "academic",
       "ndc": "Unknown",
       "description": "<p>勁草書房,2026-12-21,9784326505180<p><ul><li>タイトル：分業と競争 : アダム・スミスへのゲーム論的研究</li><li>タイトル（読み）：ブンギョウトキョウソウ : アダムスミスヘノゲームロンテキケンキュウ</li><li>責任表示：皆川　正 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784326505180",
       "status": "未所蔵",
       "libkey": {},
@@ -6849,7 +6851,7 @@
         }
       ],
       "description": "<p>丸善出版,2026,978-4-621-31327-5<p><ul><li>タイトル：医学生のための研究倫理</li><li>タイトル（読み）：イガクセイ ノ タメ ノ ケンキュウ リンリ</li><li>責任表示：浅井篤, 高野忠夫, 大北全俊 編</li><li>NDC(10)：490.15</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034978820",
       "status": "未所蔵",
       "libkey": {},
@@ -6867,7 +6869,7 @@
       "category": "academic",
       "ndc": "メンデル",
       "description": "<p>丸善出版,2027-02-15,9784621313589<p><ul><li>タイトル：遺伝学160年の歴史 : 遺伝子・DNA・ゲノムをめぐる生命科学の系譜</li><li>タイトル（読み）：イデンガクヒャクロクジュウネンノレキシ : イデンシディーエヌエーゲノムヲメグルセイメイカガクノケイフ</li><li>責任表示：中村　千春 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784621313589",
       "status": "未所蔵",
       "libkey": {},
@@ -6885,7 +6887,7 @@
       "category": "academic",
       "ndc": "知的財産",
       "description": "<p>丸善出版,2027-01-29,9784621313695<p><ul><li>タイトル：医薬グローバルライセンスと事業開発の実務 : 英文契約書の作成と対価の決め方</li><li>タイトル（読み）：イヤクグローバルライセンストジギョウカイハツノジツム : エイブンケイヤクショノサクセイトタイカノキメカタ</li><li>責任表示：山﨑　基寛 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784621313695",
       "status": "未所蔵",
       "libkey": {},
@@ -6910,7 +6912,7 @@
       "category": "academic",
       "ndc": "生化学",
       "description": "<p>丸善出版,2027-01-26,9784621313473<p><ul><li>タイトル：イラストレイテッド生化学　原書9版</li><li>タイトル（読み）：イラストレイテッドセイカガク　ゲンショキュウハン</li><li>責任表示：石崎　泰樹 監修,石崎　泰樹 翻訳,南　康博 監修,南　康博 翻訳,Emine Ercikan Abali 著・文・その他,Susan D. Cline 著・文・その他,David S. Franklin 著・文・その他,Susan M. Viselli 著・文・その他</li><li>シリーズ名：リッピンコットシリーズ</li><li>シリーズ名（読み）：リッピンコットシリーズ</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784621313473",
       "status": "未所蔵",
       "libkey": {},
@@ -6931,7 +6933,7 @@
       "category": "academic",
       "ndc": "公衆衛⽣",
       "description": "<p>丸善出版,2026-12-28,9784621313343<p><ul><li>タイトル：疫学倫理序説 : 健康リスクをめぐる科学と倫理</li><li>タイトル（読み）：エキガクリンリジョセツ : ケンコウリスクヲメグルカガクトリンリ</li><li>責任表示：井上　悠輔 監修,井上　悠輔 翻訳,大北　全俊 監修,大北　全俊 翻訳</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784621313343",
       "status": "未所蔵",
       "libkey": {},
@@ -6959,7 +6961,7 @@
         }
       ],
       "description": "<p>丸善出版,2026,978-4-621-31326-8<p><ul><li>タイトル：Excelで操る!ここまでできる科学技術計算</li><li>タイトル（読み）：エクセル デ アヤツル ココマデ デキル カガク ギジュツ ケイサン</li><li>責任表示：神足史人, 神足悟史 著</li><li>NDC(10)：418.1</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034985134",
       "status": "未所蔵",
       "libkey": {},
@@ -6989,7 +6991,7 @@
         }
       ],
       "description": "<p>丸善プラネット,2026,978-4-86345-593-1<p><ul><li>タイトル：おじさんとおんぶバッタ</li><li>タイトル（読み）：オジサン ト オンブバッタ</li><li>責任表示：てらくらいくこ さく,こばやしゆき え</li><li>NDC(10)：726.6</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034976930",
       "status": "未所蔵",
       "libkey": {},
@@ -7011,7 +7013,7 @@
       "category": "academic",
       "ndc": "カキ",
       "description": "<p>丸善出版,2027-02-02,9784621313770<p><ul><li>タイトル：カキのすべて : 人類を魅了してきた貝の過去・現在・未来</li><li>タイトル（読み）：カキノスベテ : ジンルイヲミリョウシテキタカイノカコゲンザイミライ</li><li>責任表示：ダン・マルティーノ 著・文・その他,赤繁　悟 翻訳,海野　徹也 翻訳</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784621313770",
       "status": "未所蔵",
       "libkey": {},
@@ -7029,7 +7031,7 @@
       "category": "academic",
       "ndc": "サイオ出版",
       "description": "<p>サイオ出版,2027-01-04,9784867490419<p><ul><li>タイトル：看護学生のための楽しく学ぶ病態生理</li><li>タイトル（読み）：カンゴガクセイノタメノタノシクマナブビョウタイセイリ</li><li>責任表示：山田幸宏 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784867490419",
       "status": "未所蔵",
       "libkey": {},
@@ -7047,7 +7049,7 @@
       "category": "academic",
       "ndc": "サイオ出版",
       "description": "<p>サイオ出版,2027-01-28,9784867490389<p><ul><li>タイトル：看護理論と実践をつなぐ関わりナビ : 体験とリフレクションでひらくヒューマンケアリング</li><li>タイトル（読み）：カンゴリロントジッセンヲツナグカカワリナビ : タイケントリフレクションデヒラクヒューマンケアリング</li><li>責任表示：本江　朝美 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784867490389",
       "status": "未所蔵",
       "libkey": {},
@@ -7072,7 +7074,7 @@
         }
       ],
       "description": "<p>丸善出版,2026,978-4-621-31312-1<p><ul><li>タイトル：外国出願のための特許翻訳英文作成教本</li><li>タイトル（読み）：ガイコク シュツガン ノ タメ ノ トッキョ ホンヤク エイブン サクセイ キョウホン</li><li>責任表示：中山裕木子 著</li><li>NDC(10)：507.23</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I035043121",
       "status": "未所蔵",
       "libkey": {},
@@ -7090,7 +7092,7 @@
       "category": "academic",
       "ndc": "オーセンティックシップ",
       "description": "<p>クルーズトラベラーカンパニー,2027-01-19,9784908514463<p><ul><li>タイトル：CRUISE Traveller Winter 2027 : オーセンティックシップ愛Ⅱ。</li><li>タイトル（読み）：クルーズトラベラー　ウィンター　ニセンニジュウナナ : オーセンティックシップアイツー</li><li>責任表示：クルーズトラベラー編集部 編集</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784908514463",
       "status": "未所蔵",
       "libkey": {},
@@ -7113,7 +7115,7 @@
       "category": "academic",
       "ndc": "電磁気学",
       "description": "<p>丸善出版,2027-02-01,9784621313459<p><ul><li>タイトル：グリフィス 電磁気学 I　原書5版</li><li>タイトル（読み）：グリフィス デンジキガクイチ　ゲンショゴハン</li><li>責任表示：満田　節生 翻訳,坂田　英明 翻訳,二国　徹郎 翻訳,徳永　英司 翻訳</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784621313459",
       "status": "未所蔵",
       "libkey": {},
@@ -7134,7 +7136,7 @@
       "category": "academic",
       "ndc": "群論",
       "description": "<p>丸善出版,2026-12-25,9784621313626<p><ul><li>タイトル：群論パズル : 有限群で遊んで学ぶ抽象代数学入門</li><li>タイトル（読み）：グンロンパズル : ユウゲングンデアソンデマナブチュウショウダイスウガクニュウモン</li><li>責任表示：David　Nacin 著・文・その他,川辺　治之 翻訳</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784621313626",
       "status": "未所蔵",
       "libkey": {},
@@ -7152,7 +7154,7 @@
       "category": "academic",
       "ndc": "効率",
       "description": "<p>追手門学院大学出版会,2027-01-26,9784907574505<p><ul><li>タイトル：経済学が示す効率と公平：望ましい社会を考えるための理論と実践</li><li>タイトル（読み）：ケイザイガクガシメスコウリツトコウヘイノゾマシイシャカイヲカンガエルタメノリロントジッセン</li><li>責任表示：細井　雅代 編集</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784907574505",
       "status": "未所蔵",
       "libkey": {},
@@ -7170,7 +7172,7 @@
       "category": "academic",
       "ndc": "臨床検査",
       "description": "<p>丸善出版,2027-02-02,9784621313404<p><ul><li>タイトル：血液検査技術教本　第3版</li><li>タイトル（読み）：ケツエキケンサギジュツキョウホン　ダイサンハン</li><li>責任表示：一般社団法人 日本臨床衛生検査技師会 監修</li><li>シリーズ名：JAMT技術教本シリーズ</li><li>シリーズ名（読み）：ジャムトギジュツキョウホンシリーズ</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784621313404",
       "status": "未所蔵",
       "libkey": {},
@@ -7195,7 +7197,7 @@
         }
       ],
       "description": "<p>丸善出版,2026,978-4-621-31332-9<p><ul><li>タイトル：ゲノムインフォマティクス入門</li><li>タイトル（読み）：ゲノム インフォマティクス ニュウモン</li><li>責任表示：重信秀治 著</li><li>NDC(10)：467.3</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I035032573",
       "status": "未所蔵",
       "libkey": {},
@@ -7217,7 +7219,7 @@
       "category": "academic",
       "ndc": "原子力発電所",
       "description": "<p>丸善出版,2026-12-28,9784621313633<p><ul><li>タイトル：原子力安全文化の形成と発展 : ―スリーマイル島事故と米国原子力産業の変容―</li><li>タイトル（読み）：ゲンシリョクアンゼンブンカノケイセイトハッテン : スリーマイルトウジコトベイコクゲンシリョクサンギョウノヘンヨウ</li><li>責任表示：Joseph V. Rees 著・文・その他,青木　孝行 翻訳,堂﨑　浩二 翻訳</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784621313633",
       "status": "未所蔵",
       "libkey": {},
@@ -7235,7 +7237,7 @@
       "category": "academic",
       "ndc": "現代的自己",
       "description": "<p>丸善出版,2027-02-02,9784621313787<p><ul><li>タイトル：現代的自己の争点とAIの時代 : 私化・心理化から新たなつながりへ</li><li>タイトル（読み）：ゲンダイテキジコノソウテントエーアイノジダイ : シカシンリカカラアラタナツナガリヘ</li><li>責任表示：片桐　雅隆 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784621313787",
       "status": "未所蔵",
       "libkey": {},
@@ -7260,7 +7262,7 @@
         }
       ],
       "description": "<p>丸善出版,2026,978-4-621-31328-2<p><ul><li>タイトル：高齢者診療テキスト:日本版5Ms実践ガイド</li><li>タイトル（読み）：コウレイシャ シンリョウ テキスト ニホンバン ファイヴエムズ ジッセン ガイド</li><li>責任表示：日本老年医学会 監修,日本老年医学会CGA・5Ms最適化・普及ワーキンググループ 編</li><li>NDC(10)：493.185</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I035043122",
       "status": "未所蔵",
       "libkey": {},
@@ -7288,7 +7290,7 @@
         }
       ],
       "description": "<p>2027,国際開発ジャーナル社,2026,978-4-87539-823-3<p><ul><li>タイトル：国際協力キャリアガイド</li><li>タイトル（読み）：コクサイ キョウリョク キャリア ガイド</li><li>NDC(10)：333.8</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034958494",
       "status": "未所蔵",
       "libkey": {},
@@ -7306,7 +7308,7 @@
       "category": "academic",
       "ndc": "社会学",
       "description": "<p>丸善出版,2027-02-02,9784621313497<p><ul><li>タイトル：産業と労働の社会学事典</li><li>タイトル（読み）：サンギョウトロウドウノシャカイガクジテン</li><li>責任表示：産業と労働の社会学事典編集委員会 編集</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784621313497",
       "status": "未所蔵",
       "libkey": {},
@@ -7328,7 +7330,7 @@
       "category": "academic",
       "ndc": "構造デザイン",
       "description": "<p>丸善出版,2026-12-25,9784621313541<p><ul><li>タイトル：C#による建築構造デザイン</li><li>タイトル（読み）：シーシャープニヨルケンチクコウゾウデザイン</li><li>責任表示：藤井　大地 著・文・その他,眞鍋　匡利 著・文・その他,平原　朋樹 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784621313541",
       "status": "未所蔵",
       "libkey": {},
@@ -7353,7 +7355,7 @@
         }
       ],
       "description": "<p>丸善出版,2026,978-4-621-31323-7<p><ul><li>タイトル：昭和基地今昔物語 : 南極観測の70年をたどる</li><li>タイトル（読み）：ショウワ キチ コンジャク モノガタリ : ナンキョク カンソク ノ ナナジュウネン オ タドル</li><li>責任表示：神沼克伊 著</li><li>NDC(10)：402.979</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034989222",
       "status": "未所蔵",
       "libkey": {},
@@ -7376,7 +7378,7 @@
       "category": "academic",
       "ndc": "敦煌",
       "description": "<p>丸善出版,2027-02-02,9784621313800<p><ul><li>タイトル：知られざる敦煌</li><li>タイトル（読み）：シラレザルトンコウ</li><li>責任表示：広島大学総合科学部 編集,荒見　泰史 著・文・その他,荒見　泰史 編集,楊　柳 著・文・その他,玉素甫　艾沙 著・文・その他</li><li>シリーズ名：叢書インテグラーレ ； 25</li><li>シリーズ名（読み）：ソウショインテグラーレ</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784621313800",
       "status": "未所蔵",
       "libkey": {},
@@ -7398,7 +7400,7 @@
       "category": "academic",
       "ndc": "深層学習",
       "description": "<p>丸善出版,2027-02-02,9784621313299<p><ul><li>タイトル：深層学習　下 : 基礎と概念</li><li>タイトル（読み）：シンソウガクシュウ　ゲ : キソトガイネン</li><li>責任表示：Christopher M. Bishop 著・文・その他,Hugh Bishop 著・文・その他,神嶌　敏弘 翻訳</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784621313299",
       "status": "未所蔵",
       "libkey": {},
@@ -7416,7 +7418,7 @@
       "category": "academic",
       "ndc": "ICP-OES",
       "description": "<p>丸善出版,2027-02-01,9784621313381<p><ul><li>タイトル：実用ICP発光分析　原書2版 : 原理・装置構成から操作手順・測定事例まで</li><li>タイトル（読み）：ジツヨウアイシーピーハッコウブンセキ　ゲンショニハン : ゲンリソウチコウセイカラソウサテジュンソクテイジレイマデ</li><li>責任表示：Joachim Nölte 著・文・その他,上本　道久 翻訳</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784621313381",
       "status": "未所蔵",
       "libkey": {},
@@ -7434,7 +7436,7 @@
       "category": "academic",
       "ndc": "サイオ出版",
       "description": "<p>サイオ出版,2027-01-04,9784867490396<p><ul><li>タイトル：ステップアップ解剖生理学ノート　第３版</li><li>タイトル（読み）：ステップアップカイボウセイリガクノートダイサンハン</li><li>責任表示：増田敦子 監修</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784867490396",
       "status": "未所蔵",
       "libkey": {},
@@ -7455,7 +7457,7 @@
         }
       ],
       "description": "<p>朝倉書店,2026,978-4-254-51076-8<p><ul><li>タイトル：挨拶の事典</li><li>タイトル（読み）：アイサツ ノ ジテン</li><li>責任表示：荻野綱男 編</li><li>NDC(10)：809.4</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I035030456",
       "status": "未所蔵",
       "libkey": {},
@@ -7480,7 +7482,7 @@
         }
       ],
       "description": "<p>朝倉書店,2026,978-4-254-17208-9<p><ul><li>タイトル：生き物とリズムの事典</li><li>タイトル（読み）：イキモノ ト リズム ノ ジテン</li><li>責任表示：日本時間生物学会 編集</li><li>NDC(10)：463.9</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034998583",
       "status": "未所蔵",
       "libkey": {},
@@ -7508,7 +7510,7 @@
         }
       ],
       "description": "<p>朝倉書店,2026,978-4-254-17213-3<p><ul><li>タイトル：一寸の虫にもラブの魂 : 求愛と交尾に学ぶ昆虫の生存戦略</li><li>タイトル（読み）：イッスン ノ ムシ ニモ ラブ ノ タマシイ : キュウアイ ト コウビ ニ マナブ コンチュウ ノ セイゾン センリャク</li><li>責任表示：宮竹貴久, 日室千尋 編</li><li>NDC(10)：486.1</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034978878",
       "status": "未所蔵",
       "libkey": {},
@@ -7534,7 +7536,7 @@
       "category": "academic",
       "ndc": "TV : 農業と農業経営",
       "description": "<p>朝倉書店,2027-01-01,9784254400274<p><ul><li>タイトル：いも類の百科事典</li><li>タイトル（読み）：イモルイノヒャッカジテン</li><li>責任表示：矢野　哲男 編集,小巻　克巳 編集,甲斐　由美 編集,森　元幸 編集,林　一也 編集,志和地　弘信 編集,遠城　道雄 編集</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784254400274",
       "status": "未所蔵",
       "libkey": {},
@@ -7552,7 +7554,7 @@
       "category": "academic",
       "ndc": "PSC : 発生生物学",
       "description": "<p>朝倉書店,2027-02-01,9784254103137<p><ul><li>タイトル：色知覚の脳科学</li><li>タイトル（読み）：イロチカクノノウカガク</li><li>責任表示：栗木　一郎 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784254103137",
       "status": "未所蔵",
       "libkey": {},
@@ -7577,7 +7579,7 @@
         }
       ],
       "description": "<p>朝倉書店,2026,978-4-254-11165-1<p><ul><li>タイトル：AI・データサイエンスのための数学入門</li><li>タイトル（読み）：エーアイ データ サイエンス ノ タメ ノ スウガク ニュウモン</li><li>責任表示：小沢誠 著</li><li>NDC(10)：410</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034906434",
       "status": "エラー",
       "libkey": {},
@@ -7602,7 +7604,7 @@
       "category": "academic",
       "ndc": "CF : 言語学",
       "description": "<p>朝倉書店,2027-02-05,9784254516968<p><ul><li>タイトル：江戸時代の日本語</li><li>タイトル（読み）：エドジダイノニホンゴ</li><li>責任表示：久保田　篤 著・文・その他,久保田　篤 編集,市村　太郎 著・文・その他,岡部　嘉幸 著・文・その他,木村　一 著・文・その他,櫻井　豪人 著・文・その他,矢島　正浩 著・文・その他</li><li>シリーズ名：日本語ライブラリー</li><li>シリーズ名（読み）：ニホンゴライブラリー</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784254516968",
       "status": "未所蔵",
       "libkey": {},
@@ -7627,7 +7629,7 @@
         }
       ],
       "description": "<p>朝倉書店,2026,978-4-254-29033-2<p><ul><li>タイトル：基礎から体系的にわかるはじめてのファイナンス理論 : キャッシュフローで読み解く投資・企業価値・デリバティブズ</li><li>タイトル（読み）：キソ カラ タイケイテキ ニ ワカル ハジメテ ノ ファイナンス リロン : キャッシュ フロー デ ヨミトク トウシ キギョウ カチ デリバティブズ</li><li>責任表示：鈴木輝好 著</li><li>NDC(10)：338.01</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I035000697",
       "status": "未所蔵",
       "libkey": {},
@@ -7652,7 +7654,7 @@
         }
       ],
       "description": "<p>朝倉書店,2026,978-4-254-52307-2<p><ul><li>タイトル：経済と心理からみるソーシャルメディア : 広告・推薦・共有から生成AIまで</li><li>タイトル（読み）：ケイザイ ト シンリ カラ ミル ソーシャル メディア : コウコク スイセン キョウユウ カラ セイセイ エーアイ マデ</li><li>責任表示：藤本和則 著</li><li>NDC(10)：007.353</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034906435",
       "status": "未所蔵",
       "libkey": {},
@@ -7677,7 +7679,7 @@
       "category": "academic",
       "ndc": "TN : 土木工学、測量&建築",
       "description": "<p>朝倉書店,2027-02-01,9784254266535<p><ul><li>タイトル：高層建築の事典</li><li>タイトル（読み）：コウソウケンチクノジテン</li><li>責任表示：和田　章 編集,斎藤　公男 編集,布野　修司 編集,亀井　忠夫 編集,岩井　光男 編集,中井　政義 編集</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784254266535",
       "status": "未所蔵",
       "libkey": {},
@@ -7705,7 +7707,7 @@
         }
       ],
       "description": "<p>朝倉書店,2026,978-4-254-20187-1<p><ul><li>タイトル：最適化・最適設計事典</li><li>タイトル（読み）：サイテキカ サイテキ セッケイ ジテン</li><li>責任表示：寒野善博, 北山哲士 編集代表</li><li>NDC(10)：531.9</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I035050500",
       "status": "未所蔵",
       "libkey": {},
@@ -7730,7 +7732,7 @@
         }
       ],
       "description": "<p>朝倉書店,2026,978-4-254-11876-6<p><ul><li>タイトル：最適輸送理論</li><li>タイトル（読み）：サイテキ ユソウ リロン</li><li>責任表示：高津飛鳥 著</li><li>シリーズ名：朝倉数学ライブラリー</li><li>シリーズ名（読み）：アサクラ スウガク ライブラリー</li><li>NDC(10)：417</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034989347",
       "status": "未所蔵",
       "libkey": {},
@@ -7755,7 +7757,7 @@
         }
       ],
       "description": "<p>朝倉書店,2026,978-4-254-10314-4<p><ul><li>タイトル：色覚のメカニズム</li><li>タイトル（読み）：シキカク ノ メカニズム</li><li>責任表示：内川惠二 著</li><li>NDC(10)：491.374</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I035000695",
       "status": "未所蔵",
       "libkey": {},
@@ -7784,7 +7786,7 @@
         }
       ],
       "description": "<p>朝倉書店,2026,978-4-254-16826-6<p><ul><li>タイトル：自然地理学概論</li><li>タイトル（読み）：シゼン チリガク ガイロン</li><li>責任表示：高橋日出男, 澤田康徳, 青木久 編著,赤坂郁美 [ほか] 著</li><li>シリーズ名：地理学基礎シリーズ ; 2</li><li>シリーズ名（読み）：チリガク キソ シリーズ ; 2</li><li>NDC(10)：450.9</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034915976",
       "status": "未所蔵",
       "libkey": {},
@@ -7812,7 +7814,7 @@
         }
       ],
       "description": "<p>朝倉書店,2026,978-4-254-17211-9<p><ul><li>タイトル：植物とくらしの図鑑</li><li>タイトル（読み）：ショクブツ ト クラシ ノ ズカン</li><li>責任表示：福田健二 監修,久保山京子 著</li><li>NDC(10)：471.9</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034939076",
       "status": "エラー",
       "libkey": {},
@@ -7841,7 +7843,7 @@
         }
       ],
       "description": "<p>3,朝倉書店,2026,978-4-254-16086-4<p><ul><li>タイトル：シリーズ災害と情報</li><li>タイトル（読み）：シリーズ サイガイ ト ジョウホウ</li><li>責任表示：東京大学大学院情報学環総合防災情報研究センター 監修</li><li>NDC(10)：369.3</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034918578",
       "status": "エラー",
       "libkey": {},
@@ -7870,7 +7872,7 @@
         }
       ],
       "description": "<p>4,朝倉書店,2026,978-4-254-16087-1<p><ul><li>タイトル：シリーズ災害と情報</li><li>タイトル（読み）：シリーズ サイガイ ト ジョウホウ</li><li>責任表示：東京大学大学院情報学環総合防災情報研究センター 監修</li><li>NDC(10)：369.3</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034918579",
       "status": "エラー",
       "libkey": {},
@@ -7898,7 +7900,7 @@
         }
       ],
       "description": "<p>1,朝倉書店,2026,978-4-254-12314-2<p><ul><li>タイトル：深層学習を理解する</li><li>タイトル（読み）：シンソウ ガクシュウ オ リカイ スル</li><li>責任表示：Simon J.D.Prince 著,黒川利明 訳</li><li>NDC(10)：007.13</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034912796",
       "status": "未所蔵",
       "libkey": {},
@@ -7926,7 +7928,7 @@
         }
       ],
       "description": "<p>2,朝倉書店,2026,978-4-254-12315-9<p><ul><li>タイトル：深層学習を理解する</li><li>タイトル（読み）：シンソウ ガクシュウ オ リカイ スル</li><li>責任表示：Simon J.D.Prince 著,黒川利明 訳</li><li>NDC(10)：007.13</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034912797",
       "status": "未所蔵",
       "libkey": {},
@@ -7951,7 +7953,7 @@
         }
       ],
       "description": "<p>朝倉書店,2026,978-4-254-20186-4<p><ul><li>タイトル：図解エネルギーの事典 : しくみと技術から環境・政策まで</li><li>タイトル（読み）：ズカイ エネルギー ノ ジテン : シクミ ト ギジュツ カラ カンキョウ セイサク マデ</li><li>責任表示：日本エネルギー学会「エネルギー学」部会 編集</li><li>NDC(10)：501.6</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034985199",
       "status": "未所蔵",
       "libkey": {},
@@ -7979,7 +7981,7 @@
         }
       ],
       "description": "<p>動物編,朝倉書店,2026,978-4-254-17209-6<p><ul><li>タイトル：図説日本の絶滅危惧種 : 100種から見る日本の自然</li><li>タイトル（読み）：ズセツ ニホン ノ ゼツメツ キグシュ : ヒャクシュ カラ ミル ニホン ノ シゼン</li><li>責任表示：宮下直, 西廣淳 監修</li><li>NDC(10)：462.1</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034933873",
       "status": "エラー",
       "libkey": {},
@@ -8007,7 +8009,7 @@
         }
       ],
       "description": "<p>植物編,朝倉書店,2026,978-4-254-17210-2<p><ul><li>タイトル：図説日本の絶滅危惧種 : 100種から見る日本の自然</li><li>タイトル（読み）：ズセツ ニホン ノ ゼツメツ キグシュ : ヒャクシュ カラ ミル ニホン ノ シゼン</li><li>責任表示：西廣淳, 宮下直 監修</li><li>NDC(10)：462.1</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034933874",
       "status": "エラー",
       "libkey": {},
@@ -8038,7 +8040,7 @@
         }
       ],
       "description": "<p>朝倉書店,2026,978-4-254-18072-5<p><ul><li>タイトル：図説日本の草原 : 人と自然が織りなす58の景観と営み</li><li>タイトル（読み）：ズセツ ニホン ノ ソウゲン : ヒト ト シゼン ガ オリナス ゴジュウハチ ノ ケイカン ト イトナミ</li><li>責任表示：高橋佳孝 [ほか] 編</li><li>NDC(10)：454.65</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034976975",
       "status": "未所蔵",
       "libkey": {},
@@ -8059,7 +8061,7 @@
         }
       ],
       "description": "<p>朝倉書店,2026,978-4-254-17188-4<p><ul><li>タイトル：節足動物の事典</li><li>タイトル（読み）：セッソク ドウブツ ノ ジテン</li><li>責任表示：島野智之 [ほか] 編</li><li>NDC(10)：485.036</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I035063318",
       "status": "未所蔵",
       "libkey": {},
@@ -8077,7 +8079,7 @@
       "category": "academic",
       "ndc": "PS : 生物学、生命科学",
       "description": "<p>朝倉書店,2027-01-01,9784254172126<p><ul><li>タイトル：冬眠のはなし : 生き物に学ぶ低温適応のしくみ</li><li>タイトル（読み）：トウミンノハナシ : イキモノニマナブテイオンテキオウノシクミ</li><li>責任表示：山口　良文 編集</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784254172126",
       "status": "未所蔵",
       "libkey": {},
@@ -8102,7 +8104,7 @@
         }
       ],
       "description": "<p>朝倉書店,2026,978-4-254-16282-0<p><ul><li>タイトル：日本産鉱物大百科</li><li>タイトル（読み）：ニホンサン コウブツ ダイヒャッカ</li><li>責任表示：松原聰 著</li><li>NDC(10)：459.21</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034943668",
       "status": "未所蔵",
       "libkey": {},
@@ -8131,7 +8133,7 @@
         }
       ],
       "description": "<p>朝倉書店,2026,978-4-254-12320-3<p><ul><li>タイトル：ヘルスデータサイエンスのためのデータアーキテクチャ入門</li><li>タイトル（読み）：ヘルス データ サイエンス ノ タメ ノ データ アーキテクチャ ニュウモン</li><li>責任表示：山本景一, 深津吉聡, 手良向聡 編集</li><li>NDC(10)：498.019</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034912798",
       "status": "未所蔵",
       "libkey": {},
@@ -8161,7 +8163,7 @@
       "category": "academic",
       "ndc": "恐竜学",
       "description": "<p>朝倉書店,2026-12-01,9784254162875<p><ul><li>タイトル：ベントン　古脊椎動物学（全3巻） 【3冊セット】</li><li>タイトル（読み）：ベントンコセキツイドウブツガクゼンサンカン</li><li>責任表示：Michael J. Benton 著・文・その他,倉谷　滋 監修,倉谷　滋 翻訳,鈴木　大地 翻訳,東山　大毅 翻訳,平沢　達矢 翻訳,小薮　大輔 翻訳,久保　孝太 翻訳,朝倉　侑也 翻訳,宇野　友里花 翻訳,野尻　太郎 翻訳,富澤　佑真 翻訳</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784254162875",
       "status": "未所蔵",
       "libkey": {},
@@ -8189,7 +8191,7 @@
         }
       ],
       "description": "<p>1,朝倉書店,2026,978-4-254-16283-7<p><ul><li>タイトル：ベントン古脊椎動物学</li><li>タイトル（読み）：ベントン コセキツイ ドウブツガク</li><li>責任表示：Michael J.Benton 著,倉谷滋 日本語版監修,鈴木大地 [ほか] 訳</li><li>NDC(10)：457.8</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I035045793",
       "status": "未所蔵",
       "libkey": {},
@@ -8217,7 +8219,7 @@
         }
       ],
       "description": "<p>2,朝倉書店,2026,978-4-254-16284-4<p><ul><li>タイトル：ベントン古脊椎動物学</li><li>タイトル（読み）：ベントン コセキツイ ドウブツガク</li><li>責任表示：Michael J.Benton 著,倉谷滋 日本語版監修,鈴木大地 [ほか] 訳</li><li>NDC(10)：457.8</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I035045794",
       "status": "未所蔵",
       "libkey": {},
@@ -8235,7 +8237,7 @@
       "category": "academic",
       "ndc": "UB : IT(情報技術)：一般",
       "description": "<p>共立出版,2027-02-03,9784320125995<p><ul><li>タイトル：医療・保健・福祉系のための情報リテラシー : Windows11・Office365</li><li>タイトル（読み）：イリョウホケンフクシケイノタメノジョウホウリテラシー : ウィンドウズイレブン オフィスサンロクゴ</li><li>責任表示：寺島 和浩 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784320125995",
       "status": "未所蔵",
       "libkey": {},
@@ -8260,7 +8262,7 @@
         }
       ],
       "description": "<p>共立出版,2026,978-4-320-11613-9<p><ul><li>タイトル：完全WKB解析入門</li><li>タイトル（読み）：カンゼン ダブリューケービー カイセキ ニュウモン</li><li>責任表示：青木貴史 著</li><li>NDC(10)：413.6</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034954512",
       "status": "未所蔵",
       "libkey": {},
@@ -8289,7 +8291,7 @@
         }
       ],
       "description": "<p>共立出版,2026,978-4-320-05853-8<p><ul><li>タイトル：教養としての心</li><li>タイトル（読み）：キョウヨウ ト シテ ノ ココロ</li><li>責任表示：坂上雅道, 小松英彦, 武藤ゆみ子 編</li><li>NDC(10)：140</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034972405",
       "status": "未所蔵",
       "libkey": {},
@@ -8314,7 +8316,7 @@
         }
       ],
       "description": "<p>共立出版,2026,978-4-320-11280-3<p><ul><li>タイトル：金融データの解析 : 高頻度観測によるボラティリティ分析</li><li>タイトル（読み）：キンユウ データ ノ カイセキ</li><li>責任表示：森本孝之 著</li><li>シリーズ名：統計学One Point ; 29</li><li>シリーズ名（読み）：トウケイガク ワン ポイント ; 29</li><li>NDC(10)：338.01</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034987263",
       "status": "未所蔵",
       "libkey": {},
@@ -8337,7 +8339,7 @@
       "category": "academic",
       "ndc": "PBK : 微積分＆数学的解析",
       "description": "<p>共立出版,2027-01-25,9784320115231<p><ul><li>タイトル：計算代数とモデリング</li><li>タイトル（読み）：ケイサンダイスウトモデリング</li><li>責任表示：高山 信毅 著・文・その他,高山 信毅 編集,小松 瑞果 著・文・その他,松原＝許  宰榮 著・文・その他,濱田 龍義 編集</li><li>シリーズ名：コンピュータが育む数学の展開</li><li>シリーズ名（読み）：コンピュータガハグクムスウガクノテンカイ</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784320115231",
       "status": "未所蔵",
       "libkey": {},
@@ -8362,7 +8364,7 @@
         }
       ],
       "description": "<p>共立出版,2026,978-4-320-03657-4<p><ul><li>タイトル：新結晶成長ハンドブック</li><li>タイトル（読み）：シン ケッショウ セイチョウ ハンドブック</li><li>責任表示：日本結晶成長学会「新結晶成長ハンドブック」編集委員会 編</li><li>NDC(10)：459.97</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I035021390",
       "status": "未所蔵",
       "libkey": {},
@@ -8380,7 +8382,7 @@
       "category": "academic",
       "ndc": "PBP : 位相数学",
       "description": "<p>共立出版,2026-12-23,9784320116221<p><ul><li>タイトル：新装版 位相幾何学 : ホモロジー論</li><li>タイトル（読み）：シンソウバンイソウキカガク : ホモロジーロン</li><li>責任表示：中岡 稔 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784320116221",
       "status": "未所蔵",
       "libkey": {},
@@ -8405,7 +8407,7 @@
         }
       ],
       "description": "<p>共立出版,2026,978-4-320-11281-0<p><ul><li>タイトル：情報幾何 : 推定と予測の漸近理論</li><li>タイトル（読み）：ジョウホウ キカ</li><li>責任表示：清智也 著</li><li>シリーズ名：統計学One Point ; 30</li><li>シリーズ名（読み）：トウケイガク ワン ポイント ; 30</li><li>NDC(10)：417.6</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034987264",
       "status": "未所蔵",
       "libkey": {},
@@ -8426,7 +8428,7 @@
         }
       ],
       "description": "<p>共立出版,2026,978-4-320-11620-7<p><ul><li>タイトル：数理論理学</li><li>タイトル（読み）：スウリ ロンリガク</li><li>責任表示：松本和夫 著</li><li>NDC(10)：410.96</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I035058482",
       "status": "未所蔵",
       "libkey": {},
@@ -8460,7 +8462,7 @@
         }
       ],
       "description": "<p>共立出版,2026,978-4-320-12672-5<p><ul><li>タイトル：生活支援ロボットのつくり方 : @ホームで学ぶハードウェアからAIまで</li><li>タイトル（読み）：セイカツ シエン ロボット ノ ツクリカタ</li><li>責任表示：岡田浩之, 浅田稔 編,萩原良信 [ほか] 著</li><li>シリーズ名：ロボカップ公式ガイド</li><li>シリーズ名（読み）：ロボカップ コウシキ ガイド</li><li>NDC(10)：548.3</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I035021389",
       "status": "未所蔵",
       "libkey": {},
@@ -8481,7 +8483,7 @@
         }
       ],
       "description": "<p>共立出版,2026,978-4-320-11282-7<p><ul><li>タイトル：生成モデルで解く統計的推論 : フローマッチングと2重機械学習</li><li>タイトル（読み）：セイセイ モデル デ トク トウケイテキ スイロン</li><li>責任表示：江口真透 著</li><li>シリーズ名：統計学One Point ; 31</li><li>シリーズ名（読み）：トウケイガク ワン ポイント ; 31</li><li>NDC(10)：417</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I035058483",
       "status": "未所蔵",
       "libkey": {},
@@ -8512,7 +8514,7 @@
         }
       ],
       "description": "<p>共立出版,2026,978-4-320-05852-1<p><ul><li>タイトル：竹の世界をめぐる : 生態の不思議と日本文化としての姿</li><li>タイトル（読み）：タケ ノ セカイ オ メグル</li><li>責任表示：後藤晋, 久本洋子 編著,小林慧人, 岩松文代, 大谷悠巴 著</li><li>NDC(10)：479.343</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034954513",
       "status": "未所蔵",
       "libkey": {},
@@ -8534,7 +8536,7 @@
       "category": "academic",
       "ndc": "PBF : 代数",
       "description": "<p>共立出版,2027-02-03,9784320116863<p><ul><li>タイトル：多元環の表現論 : 群環を例として</li><li>タイトル（読み）：タゲンカンノヒョウゲンロン : グンカンヲレイトシテ</li><li>責任表示：宇野 勝博 著・文・その他,有木 進 編集,西山 享 編集</li><li>シリーズ名：表現論の礎 ； 6</li><li>シリーズ名（読み）：ヒョウゲンロンノイシズエ</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784320116863",
       "status": "未所蔵",
       "libkey": {},
@@ -8558,7 +8560,7 @@
         }
       ],
       "description": "<p>共立出版,2026,978-4-320-11619-1<p><ul><li>タイトル：楕円曲線からはじまる数理暗号講義</li><li>タイトル（読み）：ダエン キョクセン カラ ハジマル スウリ アンゴウ コウギ</li><li>責任表示：相川勇輔, 安田雅哉 著</li><li>NDC(10)：007.37</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I035058481",
       "status": "未所蔵",
       "libkey": {},
@@ -8588,7 +8590,7 @@
         }
       ],
       "description": "<p>共立出版,2026,978-4-320-12611-4<p><ul><li>タイトル：データサイエンティスト、キャリアを語る : 過酷なAI時代の楽しい歩き方</li><li>タイトル（読み）：データ サイエンティスト キャリア オ カタル : カコク ナ エーアイ ジダイ ノ タノシイ アルキカタ</li><li>責任表示：大城信晃 [ほか] 編,江川智啓 [ほか] 著</li><li>NDC(10)：336.17</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I035021391",
       "status": "未所蔵",
       "libkey": {},
@@ -8617,7 +8619,7 @@
         }
       ],
       "description": "<p>共立出版,2026,978-4-320-03511-9<p><ul><li>タイトル：電磁気学 : ベクトル解析を用いてマクスウェル方程式を学ぶ</li><li>タイトル（読み）：デンジキガク</li><li>責任表示：岡真 著</li><li>シリーズ名：フロー式物理演習シリーズ ; 12</li><li>シリーズ名（読み）：フローシキ ブツリ エンシュウ シリーズ ; 12</li><li>NDC(10)：427</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034941632",
       "status": "未所蔵",
       "libkey": {},
@@ -8642,7 +8644,7 @@
         }
       ],
       "description": "<p>共立出版,2026,978-4-320-11397-8<p><ul><li>タイトル：特異点理論</li><li>タイトル（読み）：トクイテン リロン</li><li>責任表示：福井敏純 著</li><li>シリーズ名：数学のかんどころ ; 44</li><li>シリーズ名（読み）：スウガク ノ カンドコロ ; 44</li><li>NDC(10)：414</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034972403",
       "status": "未所蔵",
       "libkey": {},
@@ -8660,7 +8662,7 @@
       "category": "academic",
       "ndc": "TBC :  工学：一般",
       "description": "<p>共立出版,2026-12-23,9784320072060<p><ul><li>タイトル：はじめよう　自動・自律実験 : マテリアル研究における問題設定からフィジカルAI活用まで</li><li>タイトル（読み）：ハジメヨウ ジドウ ジリツジッケン : マテリアルケンキュウニオケルモンダイセッテイカラフィジカルエーアイカツヨウマデ</li><li>責任表示：小野 寛太 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784320072060",
       "status": "未所蔵",
       "libkey": {},
@@ -8678,7 +8680,7 @@
       "category": "academic",
       "ndc": "PH : 物理学",
       "description": "<p>共立出版,2027-01-07,9784320036581<p><ul><li>タイトル：物理の事件簿 : 気分はエレメンタリー！</li><li>タイトル（読み）：ブツリノジケンボ : キブンハエレメンタリー</li><li>責任表示：太田 浩一 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784320036581",
       "status": "未所蔵",
       "libkey": {},
@@ -8706,7 +8708,7 @@
         }
       ],
       "description": "<p>共立出版,2026,978-4-320-08653-1<p><ul><li>タイトル：補足と例題で理解が深まる電気回路入門</li><li>タイトル（読み）：ホソク ト レイダイ デ リカイ ガ フカマル デンキ カイロ ニュウモン</li><li>責任表示：門脇一則, 井堀春生 著</li><li>NDC(10)：541.1</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034967913",
       "status": "未所蔵",
       "libkey": {},
@@ -8724,7 +8726,7 @@
       "category": "academic",
       "ndc": "UB : IT(情報技術)：一般",
       "description": "<p>共立出版,2027-01-12,9784320126008<p><ul><li>タイトル：モダン・ソフトウェア品質保証 : レガシー／アジャイル／生成AIでの戦略の立て方</li><li>タイトル（読み）：モダンソフトウェアヒンシツホショウ : レガシーアジャイルセイセイエーアイデノセンリャクノタテカタ</li><li>責任表示：佐藤 孝司 著・文・その他</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784320126008",
       "status": "未所蔵",
       "libkey": {},
@@ -8747,7 +8749,7 @@
       "category": "academic",
       "ndc": "PHF : 材料/物質の状態",
       "description": "<p>共立出版,2027-01-12,9784320035638<p><ul><li>タイトル：有機結晶の物理</li><li>タイトル（読み）：ユウキケッショウノブツリ</li><li>責任表示：森 初果 著・文・その他,鹿野田 一司 著・文・その他,須藤 彰三 監修,岡 真 監修</li><li>シリーズ名：基本法則から読み解く物理学最前線 ； 43</li><li>シリーズ名（読み）：キホンホウソクカラヨミトクブツリガクサイゼンセン</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784320035638",
       "status": "未所蔵",
       "libkey": {},
@@ -8769,7 +8771,7 @@
       "category": "academic",
       "ndc": "PBF : 代数",
       "description": "<p>共立出版,2027-01-15,9784320116856<p><ul><li>タイトル：有限群とコンパクト群の表現入門</li><li>タイトル（読み）：ユウゲングントコンパクトグンノヒョウゲンニュウモン</li><li>責任表示：榎本 直也 著・文・その他,有木 進 編集,西山 享 編集</li><li>シリーズ名：表現論の礎 ； 5</li><li>シリーズ名（読み）：ヒョウゲンロンノイシズエ</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784320116856",
       "status": "未所蔵",
       "libkey": {},
@@ -8798,7 +8800,7 @@
         }
       ],
       "description": "<p>共立出版,2026,978-4-320-03562-1<p><ul><li>タイトル：量子ドット : 閉じ込めと開放の物理学</li><li>タイトル（読み）：リョウシ ドット</li><li>責任表示：勝本信吾 著</li><li>シリーズ名：基本法則から読み解く物理学最前線 ; 42</li><li>シリーズ名（読み）：キホン ホウソク カラ ヨミトク ブツリガク サイゼンセン ; 42</li><li>NDC(10)：421.3</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034941631",
       "status": "未所蔵",
       "libkey": {},
@@ -8822,7 +8824,7 @@
         }
       ],
       "description": "<p>集英社,2026,978-4-08-770036-7<p><ul><li>タイトル：外の世界の話を聞かせて</li><li>タイトル（読み）：ソト ノ セカイ ノ ハナシ オ キカセテ</li><li>責任表示：江國香織 著</li><li>NDC(10)：913.6</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034562418",
       "status": "未所蔵",
       "libkey": {},
@@ -8851,7 +8853,7 @@
         }
       ],
       "description": "<p>ダイヤモンド社,2026,978-4-478-12392-8<p><ul><li>タイトル：新ピクサー流創造するちから</li><li>タイトル（読み）：シン ピクサーリュウ ソウゾウ スル チカラ</li><li>責任表示：エド・キャットムル, エイミー・ワラス 著,石原薫 訳</li><li>NDC(10)：778.77</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034980689",
       "status": "未所蔵",
       "libkey": {},
@@ -8876,7 +8878,7 @@
         }
       ],
       "description": "<p>岩波書店,2025,978-4-00-061698-0<p><ul><li>タイトル：アウトサイダー・ポリティクス : ポピュリズム時代の民主主義</li><li>タイトル（読み）：アウトサイダー ポリティクス</li><li>責任表示：水島治郎 編</li><li>NDC(10)：312</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034053597",
       "status": "所蔵あり",
       "libkey": {
@@ -8903,7 +8905,7 @@
         }
       ],
       "description": "<p>成文堂,2006,4-7923-1740-1<p><ul><li>タイトル：因果関係と刑事責任</li><li>タイトル（読み）：インガ カンケイ ト ケイジ セキニン</li><li>責任表示：吉岡一男 著</li><li>NDC(9)：326.1</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I000008348386",
       "status": "未所蔵",
       "libkey": {},
@@ -8927,7 +8929,7 @@
         }
       ],
       "description": "<p>ホンイクチュルパンサ,2011,9788970652665<p><ul><li>タイトル：１７歳泣くな／韓国文字図書</li><li>タイトル（読み）：ジュウシチサイ　ナクナ　カンコク　モジ　トショ</li><li>責任表示：ノギョンシル 著</li><li>NDC(9)：929.1</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000001-I45111101702657",
       "status": "未所蔵",
       "libkey": {},
@@ -8952,7 +8954,7 @@
         }
       ],
       "description": "<p>平凡社,2026,978-4-582-84014-8<p><ul><li>タイトル：カウボーイとアメリカ : 映画・音楽・政治・ファッション</li><li>タイトル（読み）：カウボーイ ト アメリカ</li><li>責任表示：川本徹 著</li><li>NDC(10)：382.53</li></ul>",
-      "toc": "",
+      "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034970238",
       "status": "未所蔵",
       "libkey": {},
@@ -9879,9 +9881,11 @@
       "description": "<p>有斐閣,2026-11-30,9784641233843<p><ul><li>タイトル：契約法〔第3版〕</li><li>タイトル（読み）：ケイヤクホウ　ダイサンハン</li><li>責任表示：中田 裕康 著・文・その他</li><li>シリーズ名：単行本</li></ul>",
       "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784641233843",
-      "status": "未所蔵",
-      "libkey": {},
-      "reserveurl": ""
+      "status": "所蔵あり",
+      "libkey": {
+        "研究室": "蔵書あり"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD22074618"
     },
     {
       "isbn": "9784641229136",
@@ -10528,7 +10532,7 @@
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034736855",
       "status": "所蔵あり",
       "libkey": {
-        "本館": "館内のみ"
+        "本館": "貸出可"
       },
       "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD1957442X"
     },
@@ -13935,7 +13939,8 @@
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034581143",
       "status": "所蔵あり",
       "libkey": {
-        "本館": "館内のみ"
+        "本館": "館内のみ",
+        "研究室": "蔵書あり"
       },
       "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD15070796"
     },
@@ -14191,7 +14196,7 @@
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034611564",
       "status": "所蔵あり",
       "libkey": {
-        "本館": "貸出可"
+        "本館": "館内のみ"
       },
       "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD18279311"
     },
@@ -16066,7 +16071,7 @@
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034892917",
       "status": "所蔵あり",
       "libkey": {
-        "本館": "貸出可"
+        "本館": "貸出中"
       },
       "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD21021886"
     },
@@ -16319,7 +16324,7 @@
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034870663",
       "status": "所蔵あり",
       "libkey": {
-        "本館": "貸出中"
+        "本館": "貸出可"
       },
       "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD20514356"
     },
@@ -17309,9 +17314,11 @@
       "description": "<p>有斐閣,2026-11-10,9784641222694<p><ul><li>タイトル：経済法〔第10版〕 : 独占禁止法と競争政策</li><li>タイトル（読み）：ケイザイホウ　ダイジュッハン</li><li>責任表示：岸井 大太郎 著・文・その他,中川 晶比兒 著・文・その他,大槻 文俊 著・文・その他,川島 富士雄 著・文・その他,稗貫 俊文 著・文・その他,伊藤 隆史 著・文・その他,栗田 誠 著・文・その他</li><li>シリーズ名：有斐閣アルマSpecialized</li></ul>",
       "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784641222694",
-      "status": "未所蔵",
-      "libkey": {},
-      "reserveurl": ""
+      "status": "所蔵あり",
+      "libkey": {
+        "研究室": "蔵書あり"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD21775763"
     },
     {
       "isbn": "9784642306584",
@@ -18612,9 +18619,11 @@
       "description": "<p>東京大学出版会,2026,978-4-13-010170-7<p><ul><li>タイトル：イメージ論の冒険者たち : Twenty-Four Key Thinkers</li><li>タイトル（読み）：イメージロン ノ ボウケンシャタチ</li><li>責任表示：前川修, 佐藤守弘, 増田展大 編</li><li>NDC(10)：701</li></ul>",
       "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034877002",
-      "status": "未所蔵",
-      "libkey": {},
-      "reserveurl": ""
+      "status": "所蔵あり",
+      "libkey": {
+        "本館": "貸出可"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD20661805"
     },
     {
       "isbn": "9784130562508",
@@ -18695,9 +18704,11 @@
       "description": "<p>東京大学出版会,2026,978-4-13-060774-2<p><ul><li>タイトル：地震波動伝播の数値シミュレーション : 差分法の基礎からOpenSWPCによる実践まで</li><li>タイトル（読み）：ジシン ハドウ デンパ ノ スウチ シミュレーション : サブンホウ ノ キソ カラ オープン エスダブリューピーシー ニ ヨル ジッセン マデ</li><li>責任表示：前田拓人, 武村俊介, 古村孝志 著</li><li>NDC(10)：453.12</li></ul>",
       "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034886244",
-      "status": "未所蔵",
-      "libkey": {},
-      "reserveurl": ""
+      "status": "所蔵あり",
+      "libkey": {
+        "本館": "貸出可"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD20664654"
     },
     {
       "isbn": "9784815812515",
@@ -18778,9 +18789,11 @@
       "description": "<p>慶應義塾大学出版会,2026,978-4-7664-3128-5<p><ul><li>タイトル：音楽都市パリの誕生 : ロマン派を魅了した時代</li><li>タイトル（読み）：オンガク トシ パリ ノ タンジョウ : ロマンハ オ ミリョウ シタ ジダイ</li><li>責任表示：エマニュエル・レベル 著,大岩昌子 訳</li><li>NDC(10)：762.35</li></ul>",
       "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034833102",
-      "status": "未所蔵",
-      "libkey": {},
-      "reserveurl": ""
+      "status": "所蔵あり",
+      "libkey": {
+        "本館": "貸出可"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD2014673X"
     },
     {
       "isbn": "9784766431179",
@@ -18808,9 +18821,11 @@
       "description": "<p>慶應義塾大学出版会,2026,978-4-7664-3117-9<p><ul><li>タイトル：基本と実践から学ぶ子どもの発達 : 「気になること」のしくみと支援</li><li>タイトル（読み）：キホン ト ジッセン カラ マナブ コドモ ノ ハッタツ : キ ニ ナル コト ノ シクミ ト シエン</li><li>責任表示：実藤和佳子 [ほか] 編著</li><li>NDC(10)：376.11</li></ul>",
       "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034853869",
-      "status": "未所蔵",
-      "libkey": {},
-      "reserveurl": ""
+      "status": "所蔵あり",
+      "libkey": {
+        "本館": "貸出可"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD20485633"
     },
     {
       "isbn": "9784766431339",
@@ -18833,9 +18848,11 @@
       "description": "<p>慶應義塾大学出版会,2026,978-4-7664-3133-9<p><ul><li>タイトル：仕事とリスクの経済学 : キャリア形成の理想と現実</li><li>タイトル（読み）：シゴト ト リスク ノ ケイザイガク : キャリア ケイセイ ノ リソウ ト ゲンジツ</li><li>責任表示：阿部正浩 著</li><li>NDC(10)：366.29</li></ul>",
       "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034843441",
-      "status": "未所蔵",
-      "libkey": {},
-      "reserveurl": ""
+      "status": "所蔵あり",
+      "libkey": {
+        "本館": "貸出可"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD20268511"
     },
     {
       "isbn": "9784766431353",
@@ -18858,9 +18875,11 @@
       "description": "<p>慶應義塾大学出版会,2026,978-4-7664-3135-3<p><ul><li>タイトル：大学生のための日本国憲法入門</li><li>タイトル（読み）：ダイガクセイ ノ タメ ノ ニホンコク ケンポウ ニュウモン</li><li>責任表示：吉田成利 著</li><li>NDC(10)：323.14</li></ul>",
       "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034853870",
-      "status": "未所蔵",
-      "libkey": {},
-      "reserveurl": ""
+      "status": "所蔵あり",
+      "libkey": {
+        "本館": "貸出可"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD20463324"
     },
     {
       "isbn": "9784766431308",
@@ -19006,9 +19025,11 @@
       "description": "<p>法政大学出版局,2026,978-4-588-60385-3<p><ul><li>タイトル：ただの言葉 : スピーチと隠れた害について</li><li>タイトル（読み）：タダ ノ コトバ : スピーチ ト カクレタ ガイ ニ ツイテ</li><li>責任表示：M.K.マクゴーワン 著,池田喬, 堀田義太郎, 八重樫徹 訳</li><li>シリーズ名：サピエンティア ; 85</li><li>シリーズ名（読み）：サピエンティア ; 85</li><li>NDC(10)：361.4</li></ul>",
       "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034878908",
-      "status": "未所蔵",
-      "libkey": {},
-      "reserveurl": ""
+      "status": "所蔵あり",
+      "libkey": {
+        "本館": "貸出可"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD2052060X"
     },
     {
       "isbn": "9784588012075",
@@ -20543,9 +20564,11 @@
       "description": "<p>東京大学出版会,2026,978-4-13-060610-3<p><ul><li>タイトル：水面波の理論的解析</li><li>タイトル（読み）：スイメンハ ノ リロンテキ カイセキ</li><li>責任表示：船越満明 著</li><li>NDC(10)：423.84</li></ul>",
       "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034868136",
-      "status": "未所蔵",
-      "libkey": {},
-      "reserveurl": ""
+      "status": "所蔵あり",
+      "libkey": {
+        "本館": "貸出可"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD20486239"
     },
     {
       "isbn": "9784000299732",
@@ -20970,7 +20993,7 @@
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784642306515",
       "status": "所蔵あり",
       "libkey": {
-        "本館": "貸出可"
+        "本館": "貸出中"
       },
       "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD21926960"
     },
@@ -21567,9 +21590,11 @@
       "description": "<p>東京大学出版会,2026,978-4-13-003392-3<p><ul><li>タイトル：英語で本を出したくて : 日英博論出版奮闘記</li><li>タイトル（読み）：エイゴ デ ホン オ ダシタクテ</li><li>責任表示：向山直佑 著</li><li>NDC(10)：377.5</li></ul>",
       "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034819775",
-      "status": "エラー",
-      "libkey": {},
-      "reserveurl": ""
+      "status": "所蔵あり",
+      "libkey": {
+        "本館": "貸出可"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/xc/search/%2A?os[title]=&os[auth]=&os[pub]=&os[pubYearFrom]=&os[pubYearTo]=&os[isbn]=4130033921&os[keys]=&sort=date_max_sdt%20desc&rows=50"
     },
     {
       "isbn": "9784130611473",
@@ -21592,9 +21617,11 @@
       "description": "<p>東京大学出版会,2026,978-4-13-061147-3<p><ul><li>タイトル：固体連続体力学の基礎とモデリング</li><li>タイトル（読み）：コタイ レンゾクタイ リキガク ノ キソ ト モデリング</li><li>責任表示：堀宗朗 著</li><li>NDC(10)：501.3</li></ul>",
       "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034838650",
-      "status": "エラー",
-      "libkey": {},
-      "reserveurl": ""
+      "status": "所蔵あり",
+      "libkey": {
+        "本館": "貸出可"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/xc/search/%2A?os[title]=&os[auth]=&os[pub]=&os[pubYearFrom]=&os[pubYearTo]=&os[isbn]=413061147X&os[keys]=&sort=date_max_sdt%20desc&rows=50"
     },
     {
       "isbn": "9784130634120",
@@ -21644,9 +21671,11 @@
       "description": "<p>東京大学出版会,2026,978-4-13-083087-4<p><ul><li>タイトル：ゾウに乗る : 見世物・サーカス・動物園</li><li>タイトル（読み）：ゾウ ニ ノル : ミセモノ サーカス ドウブツエン</li><li>責任表示：木下直之 著</li><li>NDC(10)：489.7</li></ul>",
       "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034855707",
-      "status": "未所蔵",
-      "libkey": {},
-      "reserveurl": ""
+      "status": "所蔵あり",
+      "libkey": {
+        "本館": "貸出可"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD20464666"
     },
     {
       "isbn": "9784815812508",
@@ -21669,9 +21698,11 @@
       "description": "<p>名古屋大学出版会,2026,978-4-8158-1250-8<p><ul><li>タイトル：旧ソ連圏の分離紛争 : なぜ起こるのか、どう管理するのか</li><li>タイトル（読み）：キュウソレンケン ノ ブンリ フンソウ : ナゼ オコル ノカ ドウ カンリ スル ノカ</li><li>責任表示：松里公孝 著</li><li>NDC(10)：312.39</li></ul>",
       "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034797181",
-      "status": "未所蔵",
-      "libkey": {},
-      "reserveurl": ""
+      "status": "所蔵あり",
+      "libkey": {
+        "本館": "貸出可"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD19793795"
     },
     {
       "isbn": "9784815812485",
@@ -21755,9 +21786,11 @@
       "description": "<p>名古屋大学出版会,2026,978-4-8158-1247-8<p><ul><li>タイトル：テック業界で仕事する人のための倫理学</li><li>タイトル（読み）：テック ギョウカイ デ シゴト スル ヒト ノ タメ ノ リンリガク</li><li>責任表示：マーク・スティーン 著,久木田水生 監訳,兼松宏明, 福原慶 訳</li><li>NDC(10)：007.3</li></ul>",
       "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034809798",
-      "status": "未所蔵",
-      "libkey": {},
-      "reserveurl": ""
+      "status": "所蔵あり",
+      "libkey": {
+        "本館": "貸出可"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD19898002"
     },
     {
       "isbn": "9784815812393",
@@ -21843,9 +21876,11 @@
       "description": "<p>慶應義塾大学出版会,2026,978-4-7664-3125-4<p><ul><li>タイトル：慶應義塾の槇文彦 : 建築とアーバニズム思想</li><li>タイトル（読み）：ケイオウ ギジュク ノ マキ フミヒコ : ケンチク ト アーバニズム シソウ</li><li>責任表示：池田靖史 [ほか] 編</li><li>NDC(10)：523.1</li></ul>",
       "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034794323",
-      "status": "エラー",
-      "libkey": {},
-      "reserveurl": ""
+      "status": "所蔵あり",
+      "libkey": {
+        "本館": "貸出可"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/xc/search/%2A?os[title]=&os[auth]=&os[pub]=&os[pubYearFrom]=&os[pubYearTo]=&os[isbn]=4766431251&os[keys]=&sort=date_max_sdt%20desc&rows=50"
     },
     {
       "isbn": "9784766431261",
@@ -21874,9 +21909,11 @@
       "description": "<p>慶應義塾大学出版会,2026,978-4-7664-3126-1<p><ul><li>タイトル：生成AI時代の情報検索入門</li><li>タイトル（読み）：セイセイ エーアイ ジダイ ノ ジョウホウ ケンサク ニュウモン</li><li>責任表示：上岡真紀子 編著,保坂睦 [ほか] 著</li><li>シリーズ名：AI for Learning</li><li>NDC(10)：007.58</li></ul>",
       "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034812715",
-      "status": "エラー",
-      "libkey": {},
-      "reserveurl": ""
+      "status": "所蔵あり",
+      "libkey": {
+        "本館": "貸出可"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/xc/search/%2A?os[title]=&os[auth]=&os[pub]=&os[pubYearFrom]=&os[pubYearTo]=&os[isbn]=476643126X&os[keys]=&sort=date_max_sdt%20desc&rows=50"
     },
     {
       "isbn": "9784766431247",
@@ -21926,9 +21963,11 @@
       "description": "<p>慶應義塾大学出版会,2026,978-4-7664-3123-0<p><ul><li>タイトル：データと経済学で解き明かす北海道</li><li>タイトル（読み）：データ ト ケイザイガク デ トキアカス ホッカイドウ</li><li>責任表示：遠藤正寛 著</li><li>NDC(10)：332.11</li></ul>",
       "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034794321",
-      "status": "エラー",
-      "libkey": {},
-      "reserveurl": ""
+      "status": "所蔵あり",
+      "libkey": {
+        "本館": "貸出可"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/xc/search/%2A?os[title]=&os[auth]=&os[pub]=&os[pubYearFrom]=&os[pubYearTo]=&os[isbn]=4766431235&os[keys]=&sort=date_max_sdt%20desc&rows=50"
     },
     {
       "isbn": "9784588130496",
@@ -21947,9 +21986,11 @@
       "description": "<p>法政大学出版局,2026,978-4-588-13049-6<p><ul><li>タイトル：ショーペンハウアー新論</li><li>タイトル（読み）：ショーペンハウアー シンロン</li><li>責任表示：齋藤智志 著</li><li>NDC(10)：134.6</li></ul>",
       "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034853860",
-      "status": "未所蔵",
-      "libkey": {},
-      "reserveurl": ""
+      "status": "所蔵あり",
+      "libkey": {
+        "本館": "貸出可"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD20463958"
     },
     {
       "isbn": "9784588012068",
@@ -22005,9 +22046,11 @@
       "description": "<p>法政大学出版局,2026,978-4-588-49042-2<p><ul><li>タイトル：息子の言い分 : アウグスト・フォン・ゲーテ伝</li><li>タイトル（読み）：ムスコ ノ イイブン : アウグスト フォン ゲーテ デン</li><li>責任表示：シュテファン・オスヴァルト 著,佐藤正樹 訳</li><li>NDC(10)：289.3</li></ul>",
       "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034825295",
-      "status": "未所蔵",
-      "libkey": {},
-      "reserveurl": ""
+      "status": "所蔵あり",
+      "libkey": {
+        "本館": "貸出可"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD20004225"
     },
     {
       "isbn": "9784003203231",
@@ -23576,9 +23619,11 @@
       "description": "<p>東京大学出版会,2026,978-4-13-053040-8<p><ul><li>タイトル：大学病院 : 日本の医療の要は再興できるか</li><li>タイトル（読み）：ダイガク ビョウイン : ニホン ノ イリョウ ノ カナメ ワ サイコウ デキルカ</li><li>責任表示：吉村健佑 著</li><li>NDC(10)：498.16</li></ul>",
       "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034878957",
-      "status": "未所蔵",
-      "libkey": {},
-      "reserveurl": ""
+      "status": "所蔵あり",
+      "libkey": {
+        "本館": "貸出可"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD20632705"
     },
     {
       "isbn": "9784766431193",
@@ -23603,9 +23648,11 @@
       "description": "<p>慶應義塾大学出版会,2026,978-4-7664-3119-3<p><ul><li>タイトル：僕は裏切らない : アジア系アメリカ人の青春</li><li>タイトル（読み）：ボク ワ ウラギラナイ : アジアケイ アメリカジン ノ セイシュン</li><li>責任表示：フア・シュー 著,池田年穂 訳</li><li>NDC(10)：934.7</li></ul>",
       "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034794320",
-      "status": "エラー",
-      "libkey": {},
-      "reserveurl": ""
+      "status": "所蔵あり",
+      "libkey": {
+        "本館": "貸出可"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/xc/search/%2A?os[title]=&os[auth]=&os[pub]=&os[pubYearFrom]=&os[pubYearTo]=&os[isbn]=4766431197&os[keys]=&sort=date_max_sdt%20desc&rows=50"
     },
     {
       "isbn": "9784641229020",
@@ -24909,9 +24956,11 @@
       "description": "<p>ボーダーインク,2025,978-4-89982-494-7<p><ul><li>タイトル：琉楽・三味線</li><li>タイトル（読み）：リュウガク ・ サミセン</li><li>責任表示：池宮喜輝 著</li><li>シリーズ名：池宮喜輝著作集 ; 2</li><li>シリーズ名（読み）：イケミヤ キキ チョサクシュウ ; 2</li><li>NDC(10)：762.199</li></ul>",
       "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034355881",
-      "status": "未所蔵",
-      "libkey": {},
-      "reserveurl": ""
+      "status": "所蔵あり",
+      "libkey": {
+        "本館": "館内のみ"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD13958677"
     },
     {
       "isbn": "9784910055176",
@@ -25007,9 +25056,11 @@
       "description": "<p>東京大学出版会,2026,978-4-13-062933-1<p><ul><li>タイトル：縦断データ分析 : 構造方程式モデリングによるアプローチ</li><li>タイトル（読み）：ジュウダン データ ブンセキ : コウゾウ ホウテイシキ モデリング ニ ヨル アプローチ</li><li>責任表示：宇佐美慧 著</li><li>NDC(10)：417</li></ul>",
       "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034780964",
-      "status": "エラー",
-      "libkey": {},
-      "reserveurl": ""
+      "status": "所蔵あり",
+      "libkey": {
+        "本館": "貸出可"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/xc/search/%2A?os[title]=&os[auth]=&os[pub]=&os[pubYearFrom]=&os[pubYearTo]=&os[isbn]=4130629336&os[keys]=&sort=date_max_sdt%20desc&rows=50"
     },
     {
       "isbn": "9784815812416",
@@ -25085,9 +25136,11 @@
       "description": "<p>名古屋大学出版会,2026,978-4-8158-1236-2<p><ul><li>タイトル：図像論争 : ゲーテのニュートン批判を再考する</li><li>タイトル（読み）：ズゾウ ロンソウ : ゲーテ ノ ニュートン ヒハン オ サイコウ スル</li><li>責任表示：濱中春 著</li><li>NDC(10)：425.7</li></ul>",
       "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034763337",
-      "status": "未所蔵",
-      "libkey": {},
-      "reserveurl": ""
+      "status": "所蔵あり",
+      "libkey": {
+        "本館": "貸出可"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD19535993"
     },
     {
       "isbn": "9784815812423",
@@ -25135,9 +25188,11 @@
       "description": "<p>名古屋大学出版会,2026,978-4-8158-1238-6<p><ul><li>タイトル：帝国日本の経営史 : 戦時工業化と現地企業</li><li>タイトル（読み）：テイコク ニホン ノ ケイエイシ</li><li>責任表示：沢井実 著</li><li>NDC(10)：509.221</li></ul>",
       "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034731812",
-      "status": "未所蔵",
-      "libkey": {},
-      "reserveurl": ""
+      "status": "所蔵あり",
+      "libkey": {
+        "本館": "貸出可"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD19279135"
     },
     {
       "isbn": "9784815812430",
@@ -25213,9 +25268,11 @@
       "description": "<p>名古屋大学出版会,2026,978-4-8158-1246-1<p><ul><li>タイトル：フランス・アカデミーの時代</li><li>タイトル（読み）：フランス アカデミー ノ ジダイ</li><li>責任表示：隠岐さや香, 栗田秀法 編</li><li>NDC(10)：061</li></ul>",
       "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034745534",
-      "status": "未所蔵",
-      "libkey": {},
-      "reserveurl": ""
+      "status": "所蔵あり",
+      "libkey": {
+        "本館": "貸出可"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD19322008"
     },
     {
       "isbn": "9784766431216",
@@ -25241,9 +25298,11 @@
       "description": "<p>慶應義塾大学出版会,2026,978-4-7664-3121-6<p><ul><li>タイトル：死の形而上学 : この世界からいなくなることについて</li><li>タイトル（読み）：シ ノ ケイジジョウガク</li><li>責任表示：吉沢文武, 柏端達也 著</li><li>NDC(10)：114.2</li></ul>",
       "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034761047",
-      "status": "エラー",
-      "libkey": {},
-      "reserveurl": ""
+      "status": "所蔵あり",
+      "libkey": {
+        "本館": "貸出可"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/xc/search/%2A?os[title]=&os[auth]=&os[pub]=&os[pubYearFrom]=&os[pubYearTo]=&os[isbn]=4766431219&os[keys]=&sort=date_max_sdt%20desc&rows=50"
     },
     {
       "isbn": "9784766431186",
@@ -25350,9 +25409,11 @@
       "description": "<p>法政大学出版局,2026,978-4-588-78015-8<p><ul><li>タイトル：海からみる江戸東京 : 東京湾の過去・現在・未来</li><li>タイトル（読み）：ウミ カラ ミル エド トウキョウ</li><li>責任表示：米家志乃布, 陣内秀信, 小林ふみ子 監修,法政大学江戸東京研究センター 編</li><li>シリーズ名：EToS叢書 ; 5</li><li>シリーズ名（読み）：エトス ソウショ ; 5</li><li>NDC(10)：213.6105</li></ul>",
       "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034773949",
-      "status": "未所蔵",
-      "libkey": {},
-      "reserveurl": ""
+      "status": "所蔵あり",
+      "libkey": {
+        "本館": "貸出可"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD19628697"
     },
     {
       "isbn": "9784588603839",
@@ -25378,9 +25439,11 @@
       "description": "<p>法政大学出版局,2026,978-4-588-60383-9<p><ul><li>タイトル：岐路に立つ民主主義 : 政治思想史的考察</li><li>タイトル（読み）：キロ ニ タツ ミンシュ シュギ</li><li>責任表示：古賀敬太, 長谷川一年 編</li><li>シリーズ名：サピエンティア ; 83</li><li>シリーズ名（読み）：サピエンティア ; 83</li><li>NDC(10)：311.7</li></ul>",
       "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034714731",
-      "status": "未所蔵",
-      "libkey": {},
-      "reserveurl": ""
+      "status": "所蔵あり",
+      "libkey": {
+        "本館": "貸出可"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD19101392"
     },
     {
       "isbn": "9784588012006",
@@ -25494,9 +25557,11 @@
       "description": "<p>法政大学出版局,2026,978-4-588-42024-5<p><ul><li>タイトル：ながい窖</li><li>タイトル（読み）：ナガイ アナ</li><li>責任表示：手塚治虫 著</li><li>NDC(10)：726.101</li></ul>",
       "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034724746",
-      "status": "未所蔵",
-      "libkey": {},
-      "reserveurl": ""
+      "status": "所蔵あり",
+      "libkey": {
+        "本館": "貸出可"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD19199499"
     },
     {
       "isbn": "9784588603846",
@@ -25522,9 +25587,11 @@
       "description": "<p>法政大学出版局,2026,978-4-588-60384-6<p><ul><li>タイトル：南の認識論 : 不在の社会学と正義</li><li>タイトル（読み）：ミナミ ノ ニンシキロン : フザイ ノ シャカイガク ト セイギ</li><li>責任表示：B.デ・ソウザ・サントス 著,北野収 訳</li><li>シリーズ名：サピエンティア ; 84</li><li>シリーズ名（読み）：サピエンティア ; 84</li><li>NDC(10)：361.5</li></ul>",
       "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034740987",
-      "status": "未所蔵",
-      "libkey": {},
-      "reserveurl": ""
+      "status": "所蔵あり",
+      "libkey": {
+        "本館": "貸出可"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD19320603"
     },
     {
       "isbn": "9784004321149",
@@ -26109,7 +26176,7 @@
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034812719",
       "status": "所蔵あり",
       "libkey": {
-        "本館": "貸出可"
+        "本館": "貸出中"
       },
       "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD19934569"
     },
@@ -26815,9 +26882,11 @@
       "description": "<p>朝倉書店,2026,978-4-254-51656-2<p><ul><li>タイトル：日本語の文章・文体</li><li>タイトル（読み）：ニホンゴ ノ ブンショウ ブンタイ</li><li>責任表示：山崎誠 編,山崎誠 [ほか] 著</li><li>シリーズ名：コーパスで学ぶ日本語学</li><li>シリーズ名（読み）：コーパス デ マナブ ニホンゴガク</li><li>NDC(10)：816</li></ul>",
       "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034694392",
-      "status": "エラー",
-      "libkey": {},
-      "reserveurl": ""
+      "status": "所蔵あり",
+      "libkey": {
+        "本館": "貸出可"
+      },
+      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/xc/search/%2A?os[title]=&os[auth]=&os[pub]=&os[pubYearFrom]=&os[pubYearTo]=&os[isbn]=4254516568&os[keys]=&sort=date_max_sdt%20desc&rows=50"
     },
     {
       "isbn": "9784320125940",
@@ -26936,11 +27005,9 @@
       "description": "<p>共立出版,2026,978-4-320-11681-8<p><ul><li>タイトル：表現論序説</li><li>タイトル（読み）：ヒョウゲンロン ジョセツ</li><li>責任表示：有木進, 西山享 著</li><li>シリーズ名：表現論の礎 ; 1</li><li>シリーズ名（読み）：ヒョウゲンロン ノ イシズエ ; 1</li><li>NDC(10)：411.62</li></ul>",
       "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034738961",
-      "status": "所蔵あり",
-      "libkey": {
-        "本館": "貸出中"
-      },
-      "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BD19315104"
+      "status": "調査中",
+      "libkey": {},
+      "reserveurl": ""
     },
     {
       "isbn": "9784478122426",
@@ -26962,7 +27029,7 @@
       "description": "<p>ダイヤモンド社,2026,978-4-478-12242-6<p><ul><li>タイトル：暮らしの信じ方</li><li>タイトル（読み）：クラシ ノ シンジカタ</li><li>責任表示：古賀及子 著</li><li>NDC(10)：914.6</li></ul>",
       "toc": "Unknown",
       "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034782999",
-      "status": "未所蔵",
+      "status": "調査中",
       "libkey": {},
       "reserveurl": ""
     },
@@ -27007,7 +27074,7 @@
       "sourceUrl": "https://openlibrary.org/works/OL20240862W",
       "status": "所蔵あり",
       "libkey": {
-        "本館": "館内のみ"
+        "本館": "貸出可"
       },
       "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BB21143619"
     },
@@ -27493,7 +27560,7 @@
       "sourceUrl": "https://openlibrary.org/works/OL20240862W",
       "status": "所蔵あり",
       "libkey": {
-        "本館": "館内のみ"
+        "本館": "貸出可"
       },
       "reserveurl": "https://opac.lib.u-ryukyu.ac.jp/opc/recordID/catalog.bib/BB21143619"
     },
